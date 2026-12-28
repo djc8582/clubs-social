@@ -44,7 +44,7 @@ if __name__=='__main__' and MODE!='audio':
             while len(ims)%c: ims.append(ims[0]*0)
             cv2.imwrite('sheet.jpg',np.vstack([np.hstack(ims[k:k+c]) for k in range(0,len(ims),c)]),[1,90])
         else:
-            f=subprocess.Popen('ffmpeg -y -v error -f rawvideo -pix_fmt bgr24 -s 1080x1920 -r 30 -i - -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -crf 18 -preset veryfast -colorspace bt709 -color_primaries bt709 -color_trc bt709 silent.tmp.mp4'.split(),stdin=subprocess.PIPE);s=time.time()
+            f=subprocess.Popen('ffmpeg -y -v error -f rawvideo -pix_fmt bgr24 -s 1080x1920 -r 30 -i - -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -crf 21 -maxrate 6M -bufsize 12M -preset veryfast -colorspace bt709 -color_primaries bt709 -color_trc bt709 silent.tmp.mp4'.split(),stdin=subprocess.PIPE);s=time.time()
             for k in range(int(D*30)): f.stdin.write(fr(k/30).tobytes())
             f.stdin.close();assert f.wait()==0;os.replace('silent.tmp.mp4','silent.mp4');print('rendered',round(time.time()-s),'s')
         b.close()

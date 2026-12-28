@@ -1,0 +1,23 @@
+name: tick
+# Reads Telegram and posts what is approved and due.
+on:
+  workflow_dispatch:
+  schedule: [{cron: "4,14,24,34,44,54 * * * *"}]
+  push:
+    paths: [bot/tick.py, .github/workflows/tick.yml]
+permissions:
+  contents: write
+concurrency: repo
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+          IG_TOKEN_NICKBENAKCASTING: ${{ secrets.IG_TOKEN_NICKBENAKCASTING }}
+        run: python3 -u bot/tick.py

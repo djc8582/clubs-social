@@ -5,3 +5,5 @@ sheet.jpg
 silent.mp4
 *.raw
 .env*
+media/
+*/job.json
