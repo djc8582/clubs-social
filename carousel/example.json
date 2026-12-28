@@ -1,0 +1,51 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Casting",
+   "photo": "assets/example-photo-cc0.jpg",
+   "text": "NYC Comedy Short\n‘The Shadow Boxer’\nSeeks Lead Actor\nand Crew."
+  },
+  {
+   "type": "intro",
+   "kicker": "Casting",
+   "text": "A New York comedy short is looking for a lead actor and a small crew. _The plan is to make it way too cinematic._"
+  },
+  {
+   "type": "photo",
+   "kicker": "The project",
+   "photo": "assets/example-photo-cc0.jpg",
+   "text": "A comedy shot like an epic. _The joke lands at the very end._"
+  },
+  {
+   "type": "body",
+   "paras": [
+    "The project: a comedy short with an over-the-top cinematic look\nLooking for: lead actor, DP and sound\nIn post: editor, color grade and score\nThe shoot: about half a day\nLocation: NYC, in an apartment, the streets, the subway and a park",
+    "*Ask for the screenplay. It’s only a few pages.*"
+   ]
+  },
+  {
+   "type": "photo",
+   "kicker": "How to join",
+   "photo": "assets/example-photo-cc0.jpg",
+   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._"
+  },
+  {
+   "type": "body",
+   "paras": [
+    "On your phone: download Clubs, search “The Shadow Boxer” and tap Apply.",
+    "On the web: go to clubsapp.org and search the same name.",
+    "Have your own short film? You can post it on Clubs for free too.",
+    "*Comment CREATE and we’ll DM you the link.*"
+   ]
+  },
+  {
+   "type": "fixed",
+   "file": "fixed-follow.jpg"
+  },
+  {
+   "type": "fixed",
+   "file": "fixed-download.jpg"
+  }
+ ]
+}

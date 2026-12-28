@@ -1,0 +1,7 @@
+__pycache__/
+node_modules/
+*.tmp.mp4
+sheet.jpg
+silent.mp4
+*.raw
+.env*
