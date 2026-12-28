@@ -1,6 +1,20 @@
 {
-"read": "2026-12-28T23:14",
+"read": "2026-12-28T23:24",
 "rows": [
+{
+"id": "poouwop6",
+"title": "Olivia",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actor",
+"indie projects",
+"student projects"
+],
+"posted": "2026-12-28",
+"about": "Amateur actor (with a corporate job) looking to support student and indie projects.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a0e17825-d21c-4b2c-aefa-5f75f026a983/f661bddb-12c1-4aff-9bc6-497c56017ae6.jpg?width=1200&resize=contain&quality=75"
+},
 {
 "id": "9czgoafo",
 "title": "ISO Short Film Actors",
@@ -13,7 +27,7 @@
 ],
 "posted": "2026-12-27",
 "about": "As I’m writing new scripts, would love to meet actors I could connect with in the future!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/0be9059e-c496-4408-970d-5d36b25f42d9/65c607d3-6cca-4a51-bc8b-ff3e20468389.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "snuorhf1",
@@ -29,7 +43,7 @@
 ],
 "posted": "2026-12-27",
 "about": "Creating original cinematic characters through SFX makeup, prosthetics, and practical effects. Looking to collaborate with filmmakers and creative artists.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5a2e0865-19c1-4843-8281-fe1c4dee8a44/b64a4156-c832-4276-8890-9ef05efef33f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "w4rr9cno",
@@ -44,6 +58,23 @@
 ],
 "posted": "2026-12-27",
 "about": "Let’s Chat About Broadway and Sip Matcha!",
+"cover": ""
+},
+{
+"id": "wfk1plj8",
+"title": "Jamahl",
+"place": "FAU",
+"format": "Hybrid",
+"tags": [
+"experimenting",
+"fau",
+"filmmakers",
+"short films",
+"voice actors",
+"voice-over"
+],
+"posted": "2026-12-26",
+"about": "Join me for a series of short voice-over film projects exploring different genres. Ideal for filmmakers and voice actors looking to experiment.",
 "cover": ""
 },
 {
@@ -1387,23 +1418,6 @@
 "cover": ""
 },
 {
-"id": "mt6xuez0",
-"title": "Creators Club in Amsterdam",
-"place": "De Kwekerij Amsterdam",
-"format": "Hybrid",
-"tags": [
-"artists",
-"community building",
-"content creation",
-"meetup",
-"mental health",
-"writers"
-],
-"posted": "2026-11-19",
-"about": "Launch a creative club focuses on mental health and community building in Amsterdam. Join a monthly meetup to collaborate work together in an inspiring environment right in the city center. Ideal for artist, writers, content creators… and maybe you too! Connect and leave with fresh ideas.",
-"cover": ""
-},
-{
 "id": "2b0bvqpf",
 "title": "I Love You, More",
 "place": "Maryland",
@@ -1433,20 +1447,6 @@
 ],
 "posted": "2026-11-18",
 "about": "Need dedicated filmmakers who want to be apart of the process in creating a music video. Shooting will begin mid December! LOW STAKES, 2 Days of shooting! \nEquipment: please bring own \nLocation: Downtown Brooklyn, NY \nShooting date: Mid-end of December",
-"cover": ""
-},
-{
-"id": "stxqhvz0",
-"title": "Scripting stories",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"storytelling",
-"writer",
-"writing"
-],
-"posted": "2026-11-18",
-"about": "Someone who can write stories with me or give their opinion",
 "cover": ""
 },
 {
