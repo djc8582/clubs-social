@@ -111,6 +111,8 @@ def main():
 def deliver():
     """After the videos are on the media branch: send what the group has not seen."""
     s = state.load()
+    if not s['chat']:
+        import tick; tick.read(s); state.save(s, True, 'read the group')
     if not s['chat']: raise SystemExit('the bot does not know the group yet')
     for q in s['queue']:
         if q['status'] != 'new' or q.get('msg'): continue
