@@ -43,7 +43,7 @@ def save(s, push=False, why='state'):
     d = os.path.dirname(F); keep = {f: open(os.path.join(d, f), 'rb').read() for f in os.listdir(d) if f != 'state.json' and git('status', '--porcelain', 'data/' + f).stdout.strip()}
     for i in range(8):
         if git('fetch', '-q', 'origin', 'main').returncode == 0:
-            git('reset', '-q', '--hard', 'FETCH_HEAD'); theirs = dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {})); m = merge(_base, s, theirs); write(m)
+            git('reset', '-q', '--hard', 'FETCH_HEAD'); theirs = dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {})); theirs['chat'] = theirs['chat'] or s['chat']; m = merge(_base, s, theirs); write(m)
             for f, b in keep.items(): open(os.path.join(d, f), 'wb').write(b)
             git('add', 'data')
             if git('diff', '--cached', '--quiet').returncode == 0: ok = True
