@@ -1,0 +1,33 @@
+/sitemap-projects.xml HTTPError 404
+/sitemap-projects 421
+/find/new-york 94
+/find/brooklyn 30
+/find/bushwick 6
+/find/manhattan 2
+/find/queens 1
+/find/los-angeles 57
+/find/acting 32
+/find/film 87
+/find/short-film 73
+/find/theater 10
+/find/theatre 10
+/find/comedy 51
+/find/improv 12
+/find/sketch 12
+/find/music 57
+/find/band 26
+/find/jazz 15
+/find/voice-acting 6
+/find/voiceover 0
+/find/screenwriting 2
+/find/directing 1
+/find/animation 8
+/find/photography 58
+/find/dance 16
+projects listed 422
+read 421 recent 261
+without a title 37
+without a title 37
+without a title 37
+/home/runner/work/clubs-social/clubs-social/bot/scan.py:57: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  os.makedirs(os.path.dirname(OUT), exist_ok=True); json.dump(dict(read=dt.datetime.utcnow().isoformat()[:16], rows=rows), open(OUT, 'w'), indent=0, ensure_ascii=False)
