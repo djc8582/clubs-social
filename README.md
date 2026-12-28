@@ -1,6 +1,6 @@
 # clubs-social
 
-Automatic Instagram posting for @clubs.create and @nickbenakcasting. **Nothing posts yet.** The plan is in `docs/plan.md`.
+Automatic Instagram posting for @clubs.create and @nickbenakcasting. **Nothing posts to Instagram yet.** The plan is in `docs/plan.md`.
 
 - `casting-list/`, `casting-ps2/`: the two casting reel templates (@nickbenakcasting)
 - `carousel/`: the @clubs.create slide template (drafts only)

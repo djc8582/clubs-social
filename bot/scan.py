@@ -33,7 +33,7 @@ def page(code):
 def main():
     codes = []
     for p in ['/sitemap-projects.xml', '/sitemap-projects'] + ['/find/' + t for t in TOPICS]:
-        try: h = get(p)
+        try: h = get(p)  # a missing page is skipped
         except Exception as e: print(p, type(e).__name__, getattr(e, 'code', '')); continue
         c = re.findall(r'/p/([A-Za-z0-9]{4,16})\b', h); print(p, len(c)); codes += c
     codes = list(dict.fromkeys(codes)); print('projects listed', len(codes)); old = (dt.date.today() - dt.timedelta(days=KEEP_DAYS)).isoformat()
