@@ -1,7 +1,6 @@
 {
  "live": true,
  "paused": false,
- "auto": false,
  "chat": -5189635571,
  "offset": 0,
  "used": {},
@@ -23,7 +22,7 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-29-nyc-casting-0.mp4",
    "caption": "5 NYC casting calls open on Clubs right now:\n\n1. Short Film with a Twist: actors, filmmakers (New York, hybrid)\n2. Existential Short: actors (New York, hybrid)\n3. Comedy Sketch Anthology Film: actors, writers, filmmakers (Brooklyn, hybrid)\n4. Actors & crew for genre microseries: actors, crew (New York, hybrid)\n5. Digital Comedy Skit: actors, comedians, DPs (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\n\n#nyccasting #castingcall #nycactors #shortfilm",
    "status": "dropped",
-   "msg": 3,
+   "msg": null,
    "head": "@nickbenakcasting, Tue Dec 29 at 12:00 PM New York time"
   },
   {
@@ -61,6 +60,7 @@
   }
  ],
  "keys_made": "2026-12-28",
+ "auto": false,
  "stories_done": [
   "story-room-712",
   "story-the-building"
