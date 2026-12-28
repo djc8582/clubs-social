@@ -1,0 +1,67 @@
+"""Instagram (Instagram login, graph.instagram.com). Posts one video as a trial reel.
+    python bot/ig.py check        who each key belongs to, and one trial reel uploaded but NOT published
+Keys come from the secrets IG_TOKEN_CLUBS_CREATE and IG_TOKEN_NICKBENAKCASTING and are never printed."""
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+V = 'v23.0'; G = 'https://graph.instagram.com/' + V + '/'
+ACCOUNTS = {'clubs.create': 'IG_TOKEN_CLUBS_CREATE', 'nickbenakcasting': 'IG_TOKEN_NICKBENAKCASTING'}
+
+
+class IG(RuntimeError): pass
+
+
+def token(acct):
+    t = (os.environ.get(ACCOUNTS[acct]) or '').strip()
+    if not t: raise IG('no key for ' + acct)
+    return t
+
+
+def call(acct, path, data=None, url=None, headers=None, body=None):
+    t = token(acct); h = dict(headers or {})
+    if url: h['Authorization'] = 'OAuth ' + t
+    else:
+        d = dict(data or {}, access_token=t); url = G + path
+        if data is None: url += ('&' if '?' in url else '?') + 'access_token=' + urllib.parse.quote(t)
+        else: body = urllib.parse.urlencode(d).encode()
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=300) as r: return json.loads(r.read() or b'{}')
+    except urllib.error.HTTPError as e:
+        try: x = json.loads(e.read()); x = x.get('error') or x.get('debug_info') or x; m = '%s %s %s' % (x.get('code', ''), x.get('message', ''), x.get('error_user_msg') or '')
+        except Exception: m = ''
+        raise IG(('HTTP %d %s' % (e.code, m)).replace(t, '***')[:400])
+
+
+def me(acct):
+    r = call(acct, 'me?fields=user_id,username,account_type,followers_count')
+    if r.get('username', '').lower() != acct: raise IG('the key for %s belongs to %s' % (acct, r.get('username')))
+    return r
+
+
+def upload(acct, path, caption, trial=True):
+    """-> container id, ready to publish. Nothing is visible yet."""
+    uid = me(acct)['user_id']; d = dict(media_type='REELS', upload_type='resumable', caption=caption)
+    if trial: d['trial_params'] = json.dumps({'graduation_strategy': 'SS_PERFORMANCE'})
+    c = call(acct, uid + '/media', d); cid = c['id']; n = os.path.getsize(path)
+    call(acct, '', url=c.get('uri') or 'https://rupload.facebook.com/ig-api-upload/%s/%s' % (V, cid), headers={'offset': '0', 'file_size': str(n), 'Content-Type': 'application/octet-stream'}, body=open(path, 'rb').read())
+    for _ in range(60):
+        s = call(acct, cid + '?fields=status_code,status')
+        if s.get('status_code') == 'FINISHED': return uid, cid
+        if s.get('status_code') in ('ERROR', 'EXPIRED'): raise IG('Instagram could not use the video: ' + str(s.get('status'))[:200])
+        time.sleep(5)
+    raise IG('Instagram is still working on the video')
+
+
+def publish(acct, uid, cid):
+    mid = call(acct, uid + '/media_publish', dict(creation_id=cid))['id']
+    try: link = call(acct, mid + '?fields=permalink').get('permalink', '')
+    except IG: link = ''
+    return mid, link
+
+
+if __name__ == '__main__':
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); bad = 0
+    for a in ACCOUNTS:
+        try: r = me(a); print(a, 'OK', r.get('account_type'), r.get('followers_count'), 'followers', flush=True)
+        except IG as e: print(a, 'KEY PROBLEM:', e, flush=True); bad = 1; continue
+        try: upload(a, os.path.join(root, 'casting-list', 'samples', 'online-film-projects.mp4'), 'test, never published'); print(a, 'trial reel upload OK (not published)', flush=True)
+        except (IG, OSError) as e: print(a, 'UPLOAD PROBLEM:', e, flush=True); bad = 1
+    sys.exit(bad)

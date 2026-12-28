@@ -1,0 +1,15 @@
+name: check instagram
+on:
+  workflow_dispatch:
+  push:
+    paths: [bot/ig.py, .github/workflows/check.yml]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+          IG_TOKEN_NICKBENAKCASTING: ${{ secrets.IG_TOKEN_NICKBENAKCASTING }}
+        run: python3 -u bot/ig.py check
