@@ -1,6 +1,7 @@
 {
  "live": true,
  "paused": false,
+ "auto": false,
  "chat": -5189635571,
  "offset": 0,
  "used": {},
