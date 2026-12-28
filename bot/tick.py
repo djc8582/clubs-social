@@ -1,6 +1,6 @@
-"""Runs every few minutes and posts the trial reels that are due, by itself. It sends nothing to Telegram.
+"""Runs every few minutes and posts the trial reels that are due, by itself. After each one the group gets the video, its caption and where it went.
 /pause and /resume in our Telegram group are obeyed silently. When something goes wrong the run fails, and GitHub mails the owner."""
-import datetime as dt, os, sys
+import datetime as dt, os, sys, tempfile, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import ig, state, tg
 LATE = dt.timedelta(hours=3)
@@ -13,6 +13,14 @@ def read(s):
         if m.get('migrate_to_chat_id'): s['chat'] = m['migrate_to_chat_id']
         t = (m.get('text') or '').split('@')[0].strip().lower()
         if t in ('/pause', '/resume'): s['paused'] = t == '/pause'; print(t)
+
+
+def show(s, q):
+    """Trial reels can't be seen on the profile, so the group gets a copy. A problem here never matters to the post."""
+    try:
+        f = os.path.join(tempfile.mkdtemp(), 'reel.mp4'); urllib.request.urlretrieve(q['url'], f)
+        tg.call('sendVideo', ('video', f), chat_id=str(s['chat']), caption=('Trial reel on @%s\n%s\n\n%s' % (q['account'], q['link'], q['caption']))[:1020], supports_streaming='true', width='1080', height='1920')
+    except Exception as e: print('telegram', str(e)[:200])
 
 
 def post(s):
@@ -31,7 +39,7 @@ def post(s):
         q['status'] = 'posting'; state.save(s, True, 'posting ' + q['id'])          # written down first: a crash can never post it twice
         try: mid, link = ig.publish(q['account'], uid, cid)
         except Exception as e: q['status'] = 'unsure'; bad.append('%s was not confirmed: look at @%s, it is not tried again (%s)' % (q['id'], q['account'], str(e)[:150])); continue
-        q.update(status='posted', media=mid, link=link, at=now.isoformat()[:16]); state.save(s, True, 'posted ' + q['id']); print('posted', q['id'], link)
+        q.update(status='posted', media=mid, link=link, at=now.isoformat()[:16]); state.save(s, True, 'posted ' + q['id']); print('posted', q['id'], link); show(s, q)
     return bad
 
 

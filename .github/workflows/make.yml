@@ -1,5 +1,5 @@
 name: make
-# Every evening: read the open projects, make tomorrow's reels, send them to Telegram.
+# Every evening: read the open projects, make tomorrow's reels, queue them to post by themselves.
 on:
   workflow_dispatch:
   schedule: [{cron: "12 23 * * *"}, {cron: "42 0 * * *"}]          # the second is a safety net: it does nothing when the first one worked
@@ -41,7 +41,3 @@ jobs:
           cp media/*.mp4 /tmp/m/ 2>/dev/null || true
           cd /tmp/m && rm -rf .git && git init -q -b media && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm "videos waiting to be posted"
           git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY" media
-      - name: Save, then send to Telegram
-        run: |
-          python3 -c "import sys;sys.path.insert(0,'bot');import state;state.save(state.load(),True,'made the reels')"
-          sleep 15; python3 -u bot/make.py deliver

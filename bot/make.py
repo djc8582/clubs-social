@@ -1,4 +1,4 @@
-"""Makes tomorrow's two casting reels (one PS2 dealer, one list), and puts the day's two story videos in line. tick.py posts them; nothing goes to Telegram.
+"""Makes tomorrow's two casting reels (one PS2 dealer, one list), and puts the day's two story videos in line. tick.py posts them.
     python bot/make.py [--day 2026-12-29]"""
 import datetime as dt, json, os, random, re, subprocess, sys, urllib.request, zoneinfo
 import numpy as np
@@ -98,18 +98,7 @@ def main():
         if ('clubs.create', slot('clubs.create', i, day)) in have or not left: continue
         x = left.pop(0); s['queue'].append(dict(id=x['id'], account='clubs.create', style='story', slot=slot('clubs.create', i, day), url=RAW + 'story-videos/' + x['file'], caption=x['caption'], status='new')); s.setdefault('stories_done', []).append(x['id'])
     if len(left) <= 4: notes.append('%s story videos left after these for @clubs.create.' % (len(left) or 'No'))
-    state.save(s); log(notes)
+    state.save(s, True, 'made the reels'); log(notes)
 
 
-def deliver():
-    """Takes back the one reel an earlier version sent to the group. Nothing is sent."""
-    s = state.load()
-    for q in list(s['queue']):
-        if not q.get('msg'): continue
-        try: tg.call('deleteMessage', chat_id=s['chat'], message_id=q['msg'])
-        except RuntimeError as e: print(e)
-        q['msg'] = None
-    state.save(s, True, 'group cleaned')
-
-
-if __name__ == '__main__': deliver() if 'deliver' in sys.argv else main()
+if __name__ == '__main__': main()

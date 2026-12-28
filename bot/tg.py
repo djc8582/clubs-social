@@ -17,5 +17,5 @@ def call(m, _file=None, **k):
 
 
 def draft(s, title):
-    """The only message this repo ever sends."""
+    """For carousels: the only thing the group hears about them."""
     return call('sendMessage', chat_id=s['chat'], text='new draft is on clubs - ' + title)
