@@ -14,8 +14,3 @@ def call(m, _file=None, **k):
         with urllib.request.urlopen(q, timeout=180) as r: return json.loads(r.read())['result']
     except urllib.error.HTTPError as e: raise RuntimeError(('telegram %s: %s' % (m, e.read()[:200].decode('utf8', 'replace'))).replace(t, '***'))
     except urllib.error.URLError as e: raise RuntimeError('telegram %s: no connection' % m)
-
-
-def draft(s, title):
-    """For carousels: the only thing the group hears about them."""
-    return call('sendMessage', chat_id=s['chat'], text='new draft is on clubs - ' + title)

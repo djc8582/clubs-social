@@ -46,6 +46,21 @@ def upload(acct, url, caption, trial=True):
     raise IG('Instagram is still working on the video')
 
 
+def wait(acct, cid):
+    for _ in range(60):
+        s = call(acct, cid + '?fields=status_code,status')
+        if s.get('status_code') == 'FINISHED': return cid
+        if s.get('status_code') in ('ERROR', 'EXPIRED'): raise IG('Instagram could not use a slide: ' + str(s.get('status'))[:200])
+        time.sleep(3)
+    raise IG('Instagram is still working on the slides')
+
+
+def carousel(acct, urls, caption):
+    """A normal post for followers. Only ever called after someone taps Post. -> container, ready to publish"""
+    uid = me(acct)['user_id']; kids = [wait(acct, call(acct, uid + '/media', dict(image_url=u, is_carousel_item='true'))['id']) for u in urls]
+    return uid, wait(acct, call(acct, uid + '/media', dict(media_type='CAROUSEL', children=','.join(kids), caption=caption))['id'])
+
+
 def publish(acct, uid, cid):
     mid = call(acct, uid + '/media_publish', dict(creation_id=cid))['id']
     try: link = call(acct, mid + '?fields=permalink').get('permalink', '')

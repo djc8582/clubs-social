@@ -1,23 +1,44 @@
 name: tick
-# Posts the trial reels that are due.
+# The clock. GitHub's own schedule can be hours late, so one run stays up for about 5.5 hours, turns bot/tick.py about once a
+# minute on the newest code, and then starts the next run. The cron only matters if that chain ever breaks.
 on:
   workflow_dispatch:
-  schedule: [{cron: "4,14,24,34,44,54 * * * *"}]
+  schedule: [{cron: "9,39 * * * *"}]
   push:
-    paths: [bot/tick.py, .github/workflows/tick.yml]
+    paths: [.github/workflows/tick.yml]
 permissions:
   contents: write
+  actions: write
 concurrency: tick
 jobs:
   tick:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
       - run: git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
       - env:
+          WAIT: "50"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
           IG_TOKEN_NICKBENAKCASTING: ${{ secrets.IG_TOKEN_NICKBENAKCASTING }}
-        run: python3 -u bot/tick.py
+        run: |
+          end=$(( $(date +%s) + 330 * 60 )); made=""
+          while [ $(date +%s) -lt $end ]; do
+            began=$(date +%s)
+            git fetch -q origin main && git reset -q --hard origin/main || true
+            python3 -u bot/tick.py
+            day=$(TZ=America/New_York date +%F); hm=$(TZ=America/New_York date +%H%M)
+            # the evening maker, once a day, if tomorrow has no casting reels yet
+            if [ $hm -ge 1812 ] && [ $hm -lt 2300 ] && [ "$made" != "$day" ]; then
+              python3 bot/need.py || gh workflow run make.yml --ref main || true; made=$day
+            fi
+            left=$(( 20 - $(date +%s) + began )); [ $left -gt 0 ] && sleep $left || true
+          done
+      - name: Start the next run
+        if: always()
+        run: sleep 20; for i in 1 2 3; do gh workflow run tick.yml --ref main && break; sleep 20; done

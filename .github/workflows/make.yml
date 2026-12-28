@@ -1,8 +1,7 @@
 name: make
-# Every evening: read the open projects, make tomorrow's reels, queue them to post by themselves.
+# Every evening (tick.yml starts it): read the open projects, make tomorrow's reels, queue them to post by themselves.
 on:
   workflow_dispatch:
-  schedule: [{cron: "12 23 * * *"}, {cron: "42 0 * * *"}]          # the second is a safety net: it does nothing when the first one worked
   push:
     paths: [.github/workflows/make.yml, data/make.request]
 permissions:

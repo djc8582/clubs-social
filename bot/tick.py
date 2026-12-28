@@ -1,5 +1,7 @@
-"""Runs every few minutes and posts the trial reels that are due, by itself. After each one the group gets the video, its caption and where it went.
-/pause and /resume in our Telegram group are obeyed silently. When something goes wrong the run fails, and GitHub mails the owner."""
+"""One turn of the clock (tick.yml keeps turning it): waits up to 50 s for a tap in the group, then posts what is due.
+Trial reels post by themselves and the group gets a copy. Carousels are drafts: the group gets one line with a Post button,
+and nothing goes to followers until someone taps it. /pause and /resume are obeyed silently.
+When something goes wrong the run fails, and GitHub mails the owner."""
 import datetime as dt, os, sys, tempfile, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import ig, state, tg
@@ -7,15 +9,34 @@ LATE = dt.timedelta(hours=3)
 
 
 def read(s):
-    for u in tg.call('getUpdates', offset=s['offset'], timeout=0, allowed_updates=['message']):
-        s['offset'] = u['update_id'] + 1; m = u.get('message') or {}
+    for u in tg.call('getUpdates', offset=s['offset'], timeout=int(os.environ.get('WAIT', 0)), allowed_updates=['message', 'callback_query']):
+        s['offset'] = u['update_id'] + 1; c = u.get('callback_query'); m = (c or {}).get('message') or u.get('message') or {}
         if (m.get('chat') or {}).get('id') != s['chat']: continue
         if m.get('migrate_to_chat_id'): s['chat'] = m['migrate_to_chat_id']
+        if c:
+            q = next((q for q in s['queue'] if 'post:' + q['id'] == c.get('data')), None); say = 'That one is already handled.'
+            if q and q['status'] == 'draft': q['status'] = 'new'; q['slot'] = dt.datetime.now(dt.timezone.utc).isoformat(); say = 'Posting to @%s. Give it a minute.' % q['account']
+            try: tg.call('answerCallbackQuery', callback_query_id=c['id'], text=say)
+            except RuntimeError: pass
+            continue
         t = (m.get('text') or '').split('@')[0].strip().lower()
         if t in ('/pause', '/resume'): s['paused'] = t == '/pause'; print(t)
 
 
+def drafts(s):
+    """One line per new draft, at its time."""
+    now = dt.datetime.now(dt.timezone.utc)
+    for q in list(s['queue']):
+        if q['status'] != 'waiting' or now < dt.datetime.fromisoformat(q['slot']) or s['paused']: continue
+        q['status'] = 'draft'; state.save(s, True, 'draft ' + q['id'])                     # written first, so it is never sent twice
+        q['msg'] = tg.call('sendMessage', chat_id=s['chat'], text='new draft is on clubs - ' + q['title'], link_preview_options={'is_disabled': True}, reply_markup={'inline_keyboard': [[{'text': 'See it', 'url': q['page']}, {'text': 'Post', 'callback_data': 'post:' + q['id']}]]})['message_id']
+
+
 def show(s, q):
+    if q['style'] == 'carousel':                                              # the buttons turn into the link where the song is added
+        try: tg.call('editMessageReplyMarkup', chat_id=s['chat'], message_id=q['msg'], reply_markup={'inline_keyboard': [[{'text': 'Posted. Open it to add the song', 'url': q['link'] or 'https://www.instagram.com/' + q['account']}]]})
+        except (RuntimeError, KeyError) as e: print('telegram', str(e)[:200])
+        return
     """Trial reels can't be seen on the profile, so the group gets a copy. A problem here never matters to the post."""
     try:
         f = os.path.join(tempfile.mkdtemp(), 'reel.mp4'); urllib.request.urlretrieve(q['url'], f)
@@ -30,8 +51,8 @@ def post(s):
         if q['status'] == 'posting': q['status'] = 'unsure'; bad.append('%s stopped while posting: look at @%s, it is not tried again' % (q['id'], q['account'])); continue
         if q['status'] != 'new' or now < due: continue
         if now > due + LATE: q['status'] = 'missed'; print('missed', q['id']); continue
-        if not s['live'] or s['paused']: continue
-        try: uid, cid = ig.upload(q['account'], q['url'], q['caption'])           # not visible yet, always a trial reel
+        if not s['live'] or (s['paused'] and q['style'] != 'carousel'): continue
+        try: uid, cid = ig.carousel(q['account'], q['urls'], q['caption']) if q['style'] == 'carousel' else ig.upload(q['account'], q['url'], q['caption'])           # not visible yet; a video is always a trial reel
         except ig.IG as e:
             q['tries'] = q.get('tries', 0) + 1; print('upload', q['id'], e)
             if q['tries'] >= 3: q['status'] = 'failed'; bad.append('%s could not be uploaded: %s' % (q['id'], str(e)[:200]))
@@ -45,8 +66,9 @@ def post(s):
 
 def main():
     s = state.load(); before = repr(s)
-    try: read(s)
-    except RuntimeError as e: print(e)                                        # Telegram being down must not stop the posts
+    for f in (read, drafts):
+        try: f(s)
+        except (RuntimeError, OSError) as e: print(e)                         # Telegram being down must not stop the posts
     bad = post(s); today = dt.date.today(); age = (today - dt.date.fromisoformat(s['keys_made'])).days
     if age >= 50 and age % 3 == 2 and s.get('warned') != today.isoformat(): s['warned'] = today.isoformat(); bad.append('The Instagram keys are %d days old and stop at about 60: make new ones' % age)
     if repr(s) != before: state.save(s, True, 'state')
