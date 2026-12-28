@@ -1,5 +1,5 @@
 name: tick
-# Reads Telegram and posts what is approved and due.
+# Posts the trial reels that are due.
 on:
   workflow_dispatch:
   schedule: [{cron: "4,14,24,34,44,54 * * * *"}]

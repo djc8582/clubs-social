@@ -16,4 +16,6 @@ def call(m, _file=None, **k):
     except urllib.error.URLError as e: raise RuntimeError('telegram %s: no connection' % m)
 
 
-def say(s, text, **k): return call('sendMessage', chat_id=s['chat'], text=text, link_preview_options={'is_disabled': True}, **k) if s.get('chat') else None
+def draft(s, title):
+    """The only message this repo ever sends."""
+    return call('sendMessage', chat_id=s['chat'], text='new draft is on clubs - ' + title)

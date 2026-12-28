@@ -1,4 +1,4 @@
-"""Makes tomorrow's two casting reels (one PS2 dealer, one list), puts the day's two story videos in line, and sends everything to Telegram.
+"""Makes tomorrow's two casting reels (one PS2 dealer, one list), and puts the day's two story videos in line. tick.py posts them; nothing goes to Telegram.
     python bot/make.py [--day 2026-12-29]"""
 import datetime as dt, json, os, random, re, subprocess, sys, urllib.request, zoneinfo
 import numpy as np
@@ -75,14 +75,6 @@ def render(style, topic, items, out, day):
 def slot(acct, i, day): h, m = SLOTS[acct][i]; return dt.datetime(day.year, day.month, day.day, h, m, tzinfo=NY).astimezone(dt.timezone.utc).isoformat()
 
 
-def send(s, q, path=None):
-    """The reel, its caption and the two buttons."""
-    when = dt.datetime.fromisoformat(q['slot']).astimezone(NY); head = '@%s, %s at %s New York time' % (q['account'], when.strftime('%a %b ') + str(when.day), when.strftime('%I:%M %p').lstrip('0'))
-    kb = {'inline_keyboard': [[{'text': 'Approve', 'callback_data': 'ap:' + q['id']}, {'text': 'Skip', 'callback_data': 'sk:' + q['id']}]]}; txt = (head + '\n\n' + q['caption'])[:1020]
-    m = tg.call('sendVideo', ('video', path), chat_id=str(s['chat']), caption=txt, reply_markup=kb, supports_streaming='true', width='1080', height='1920')
-    q['msg'] = m['message_id']; q['head'] = head
-
-
 def main():
     os.makedirs(MEDIA, exist_ok=True); s = state.load(); now = dt.datetime.now(NY); a = sys.argv; day = dt.date.fromisoformat(a[a.index('--day') + 1]) if '--day' in a else (now + dt.timedelta(days=1)).date(); ds = day.isoformat()
     have = {(q['account'], q['slot']) for q in s['queue'] if q['status'] != 'dropped'}; notes = []
@@ -106,24 +98,18 @@ def main():
         if ('clubs.create', slot('clubs.create', i, day)) in have or not left: continue
         x = left.pop(0); s['queue'].append(dict(id=x['id'], account='clubs.create', style='story', slot=slot('clubs.create', i, day), url=RAW + 'story-videos/' + x['file'], caption=x['caption'], status='new')); s.setdefault('stories_done', []).append(x['id'])
     if len(left) <= 4: notes.append('%s story videos left after these for @clubs.create.' % (len(left) or 'No'))
-    state.save(s); json.dump(notes, open(os.path.join(ROOT, 'media', 'notes.json'), 'w')); log(notes)
+    state.save(s); log(notes)
 
 
 def deliver():
-    """After the videos are on the media branch: send what the group has not seen."""
+    """Takes back the one reel an earlier version sent to the group. Nothing is sent."""
     s = state.load()
-    os.makedirs(MEDIA, exist_ok=True)
     for q in list(s['queue']):
-        if q['status'] == 'dropped' and q.get('msg'):
-            try: tg.call('deleteMessage', chat_id=s['chat'], message_id=q['msg'])
-            except RuntimeError as e: print(e)
-            q['msg'] = None
-        if q['status'] != 'new' or q.get('msg'): continue
-        p = os.path.join(MEDIA, os.path.basename(q['url']))
-        if not os.path.exists(p): urllib.request.urlretrieve(q['url'], p)
-        send(s, q, p); state.save(s, True, 'sent ' + q['id'])
-    f = os.path.join(MEDIA, 'notes.json')
-    if os.path.exists(f) and json.load(open(f)): tg.say(s, '\n'.join(json.load(open(f))))
+        if not q.get('msg'): continue
+        try: tg.call('deleteMessage', chat_id=s['chat'], message_id=q['msg'])
+        except RuntimeError as e: print(e)
+        q['msg'] = None
+    state.save(s, True, 'group cleaned')
 
 
 if __name__ == '__main__': deliver() if 'deliver' in sys.argv else main()

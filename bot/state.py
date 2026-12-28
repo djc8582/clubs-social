@@ -1,7 +1,7 @@
 """One file holds everything the machine remembers: data/state.json. save(push=True) commits it, so nothing is ever posted twice."""
 import copy, json, os, subprocess, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F = os.path.join(ROOT, 'data', 'state.json')
-NEW = dict(live=False, paused=False, auto=False, chat=-5189635571, offset=0, used={}, topics={}, queue=[], keys_made='2026-12-28')
+NEW = dict(live=True, paused=False, chat=-5189635571, offset=0, used={}, topics={}, queue=[], keys_made='2026-12-28')
 
 
 _base = {}
