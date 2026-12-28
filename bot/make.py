@@ -27,6 +27,9 @@ def photo(kinds, seed):
     return 'desk.jpg' if 'desk' in kinds else 'actor.jpg'
 
 
+def spot(x): return 'Online' if x['place'] == 'Online' else ', '.join(k for k in (x['place'], x['format'].lower() if x['place'] else x['format']) if k)
+
+
 def spoken(s): return re.sub(r'\s+', ' ', re.sub(r'\bDPs?\b', 'camera people', s.replace('&', 'and').replace('/', ' ').replace('—', ',').replace('–', ',').replace('R and B', 'R and B'))).strip()
 
 
@@ -50,21 +53,21 @@ def voice(ls, d):
 
 
 def caption(t, items):
-    n = len(items); head = t['short'].format(n=n); b = '\n'.join('%d. %s: %s (%s)' % (i + 1, x['title'], x['needs'][:1].lower() + x['needs'][1:] if not x['needs'].startswith('DP') else x['needs'], x['place'] + ('' if x['place'] == 'Online' else ', ' + x['format'].lower())) for i, x in enumerate(items))
+    n = len(items); head = t['short'].format(n=n); b = '\n'.join('%d. %s: %s (%s)' % (i + 1, x['title'], x['needs'][:1].lower() + x['needs'][1:] if not x['needs'].startswith('DP') else x['needs'], spot(x)) for i, x in enumerate(items))
     return '%s open on Clubs right now:\n\n%s\n\nSearch the title on Clubs to apply. It’s free.\n\n%s' % (head, b, t['tags'])
 
 
 def render(style, topic, items, out, day):
     t = pick.TOPICS[topic]; n = len(items); os.makedirs(MEDIA, exist_ok=True); tmp = os.path.join(ROOT, 'casting-list' if style == 'list' else 'casting-ps2', 'job.json')
     if style == 'dealer':
-        a, b = t['short'].format(n=n).upper().split(' ', 2)[:2], t['short'].format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
+        a, b = t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[:2], t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
         for i, x in enumerate(items):
             s = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, s)] + ['clap', 'reel', 'script', 'cam', 'mask', 'tv', 'wave', 'vinyl', 'drum', 'guitar', 'mic']; art = next(k for k in c if k not in seen); seen.append(art)
-            its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'], format=x['format'], art=art, pal=i + day.toordinal() % 6))
+            its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'] or 'Clubs', format=x['format'], art=art, pal=i + day.toordinal() % 6))
         json.dump(dict(title=[' '.join(a), b], tag=t['short'].format(n='').strip().upper(), items=its), open(tmp, 'w')); vd = os.path.join(ROOT, 'media', 'voice'); voice(lines(t, items, '%s%s' % (day, topic)), vd)
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-ps2', 'render.py'), tmp, vd, out], check=True)
     else:
-        json.dump(dict(slug='x', headline=t['head'], short=t['short'], date=day.strftime('%b ') + str(day.day), photo=photo(t['photo'], '%s%s' % (day, topic)), items=[dict(id=x['id'], title=x['title'], needs=x['needs'], where=x['place'] if x['place'] == 'Online' else x['place'] + ', ' + x['format'].lower()) for x in items]), open(tmp, 'w'))
+        json.dump(dict(slug='x', headline=t['head'], short=t['short'], date=day.strftime('%b ') + str(day.day), photo=photo(t['photo'], '%s%s' % (day, topic)), items=[dict(id=x['id'], title=x['title'], needs=x['needs'], where=spot(x)) for x in items]), open(tmp, 'w'))
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-list', 'render.py'), tmp, out], check=True)
     assert os.path.getsize(out) > 400000
 
@@ -83,15 +86,13 @@ def send(s, q, path=None):
 def main():
     os.makedirs(MEDIA, exist_ok=True); s = state.load(); now = dt.datetime.now(NY); a = sys.argv; day = dt.date.fromisoformat(a[a.index('--day') + 1]) if '--day' in a else (now + dt.timedelta(days=1)).date(); ds = day.isoformat()
     have = {(q['account'], q['slot']) for q in s['queue'] if q['status'] != 'dropped'}; notes = []
-    # which topics: enough projects, not yesterday's, longest unused first
-    yest = {k for k, d in s['topics'].items() if (day - dt.date.fromisoformat(d)).days < 2}; order = sorted((k for k in pick.TOPICS if k not in yest), key=lambda k: (s['topics'].get(k, ''), list(pick.TOPICS).index(k))); styles = ['dealer', 'list'] if day.toordinal() % 2 else ['list', 'dealer']; taken = set()
+    styles = ['dealer', 'list'] if day.toordinal() % 2 else ['list', 'dealer']; taken = {i for q in s['queue'] if q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day for i in q.get('ids', [])}; done = []
     for i, style in enumerate(styles):
         if ('nickbenakcasting', slot('nickbenakcasting', i, day)) in have: continue
-        for topic in order:
-            items = pick.pick(topic, s['used'], day, taken); ids = sorted(x['id'] for x in items)
-            if len(items) >= 3 and not any(sorted(q.get('ids', [])) == ids for q in s['queue']): break
-        else: notes.append('There weren’t enough good open projects for a second casting reel on %s.' % ds); continue
-        order.remove(topic); qid = '%s-%s-%d' % (ds, topic, i); out = os.path.join(MEDIA, qid + '.mp4')
+        c = pick.choose(s['used'], s['topics'], day, taken, style == 'dealer', done)
+        if not c: notes.append('There weren’t enough good open projects for another casting reel on %s.' % ds); continue
+        topic, items = c; ids = sorted(x['id'] for x in items); done.append(topic)
+        qid = '%s-%s-%d%s' % (ds, topic, i, 'b' if any(q['id'] == '%s-%s-%d' % (ds, topic, i) for q in s['queue']) else ''); out = os.path.join(MEDIA, qid + '.mp4')
         try: render(style, topic, items, out, day)
         except Exception as e:
             if style != 'dealer': raise
@@ -113,6 +114,10 @@ def deliver():
     s = state.load()
     os.makedirs(MEDIA, exist_ok=True)
     for q in list(s['queue']):
+        if q['status'] == 'dropped' and q.get('msg'):
+            try: tg.call('deleteMessage', chat_id=s['chat'], message_id=q['msg'])
+            except RuntimeError as e: print(e)
+            q['msg'] = None
         if q['status'] != 'new' or q.get('msg'): continue
         p = os.path.join(MEDIA, os.path.basename(q['url']))
         if not os.path.exists(p): urllib.request.urlretrieve(q['url'], p)
