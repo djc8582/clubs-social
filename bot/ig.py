@@ -15,15 +15,12 @@ def token(acct):
     return t
 
 
-def call(acct, path, data=None, url=None, headers=None, body=None):
-    t = token(acct); h = dict(headers or {})
-    if url: h['Authorization'] = 'OAuth ' + t
-    else:
-        d = dict(data or {}, access_token=t); url = G + path
-        if data is None: url += ('&' if '?' in url else '?') + 'access_token=' + urllib.parse.quote(t)
-        else: body = urllib.parse.urlencode(d).encode()
+def call(acct, path, data=None):
+    t = token(acct); url = G + path; body = None
+    if data is None: url += ('&' if '?' in url else '?') + 'access_token=' + urllib.parse.quote(t)
+    else: body = urllib.parse.urlencode(dict(data, access_token=t)).encode()
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=300) as r: return json.loads(r.read() or b'{}')
+        with urllib.request.urlopen(urllib.request.Request(url, data=body), timeout=300) as r: return json.loads(r.read() or b'{}')
     except urllib.error.HTTPError as e:
         try: x = json.loads(e.read()); x = x.get('error') or x.get('debug_info') or x; m = '%s %s %s' % (x.get('code', ''), x.get('message', ''), x.get('error_user_msg') or '')
         except Exception: m = ''
@@ -36,13 +33,12 @@ def me(acct):
     return r
 
 
-def upload(acct, path, caption, trial=True):
-    """-> container id, ready to publish. Nothing is visible yet."""
-    uid = me(acct)['user_id']; d = dict(media_type='REELS', upload_type='resumable', caption=caption)
+def upload(acct, url, caption, trial=True):
+    """url: a public link to the mp4 (Instagram fetches it). -> container id, ready to publish. Nothing is visible yet."""
+    uid = me(acct)['user_id']; d = dict(media_type='REELS', video_url=url, caption=caption)
     if trial: d['trial_params'] = json.dumps({'graduation_strategy': 'SS_PERFORMANCE'})
-    c = call(acct, uid + '/media', d); cid = c['id']; n = os.path.getsize(path)
-    call(acct, '', url=c.get('uri') or 'https://rupload.facebook.com/ig-api-upload/%s/%s' % (V, cid), headers={'offset': '0', 'file_size': str(n), 'Content-Type': 'application/octet-stream'}, body=open(path, 'rb').read())
-    for _ in range(60):
+    cid = call(acct, uid + '/media', d)['id']
+    for _ in range(80):
         s = call(acct, cid + '?fields=status_code,status')
         if s.get('status_code') == 'FINISHED': return uid, cid
         if s.get('status_code') in ('ERROR', 'EXPIRED'): raise IG('Instagram could not use the video: ' + str(s.get('status'))[:200])
@@ -58,10 +54,10 @@ def publish(acct, uid, cid):
 
 
 if __name__ == '__main__':
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); bad = 0
+    bad = 0
     for a in ACCOUNTS:
         try: r = me(a); print(a, 'OK', r.get('account_type'), r.get('followers_count'), 'followers', flush=True)
         except IG as e: print(a, 'KEY PROBLEM:', e, flush=True); bad = 1; continue
-        try: upload(a, os.path.join(root, 'casting-list', 'samples', 'online-film-projects.mp4'), 'test, never published'); print(a, 'trial reel upload OK (not published)', flush=True)
+        try: upload(a, 'https://raw.githubusercontent.com/djc8582/clubs-social/main/casting-list/samples/online-film-projects.mp4', 'test, never published'); print(a, 'trial reel upload OK (not published)', flush=True)
         except (IG, OSError) as e: print(a, 'UPLOAD PROBLEM:', e, flush=True); bad = 1
     sys.exit(bad)

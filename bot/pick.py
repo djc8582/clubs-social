@@ -14,7 +14,7 @@ MUSIC = {'Drummer', 'Bassist', 'Guitarist', 'Keys', 'Singers', 'Rappers', 'Music
 NEED = r'looking for|seeking|\bneed(ed|s|ing)?\b|\bwanted\b|\biso\b|in search of|\bcast(ing)?\b|audition|recruit|welcome|ideal for|perfect for|great for|open to|calling all|join (us|me|a|as|if|the|our)|hiring|submit'
 SELF = (r"\bi(?:'|’)?m (?:an? )?(?:\w+ ){0,3}(?:actor|actress|model|singer|editor|videographer|photographer|filmmaker|dancer|writer|musician|composer|producer)\b(?!.{0,280}(?:looking for (?!work|people to collab|roles|projects|jobs)|seeking|\bneed|wanted|producing|building|form a band))|\bamateur actor|looking to (?:support|act|get into|gain|build my|break into)|interested in acting|passion for acting|"
         r"i can (?:shoot|edit|act|sing)|let me (?:shoot|edit)|available for|for hire|book me|my (?:services|rates|reel|headshot)|hire me|i(?:'|’)?m open to|big dreams|looking for (?:any |more |some )?(?:work|jobs?|gigs?|roles|opportunit|acting|modeling|projects to)|want to act|experience acting|eager to")
-JUNK = (r'hook-?up|\bfwb\b|benefits|\bsex|\bnude|\bsingle\b.{0,12}(?:haha|and ready)|onlyfans|escort|dating|test post|^test$|\bcrypto|\bforex|meet ?up|matcha|networking|workshop|\bclass(?:es)?\b|course|tutor|newsletter|discord|content creators?\b.{0,30}\bclubs\b|clubs is|close quarters|ticket|18\+ only|merry christmas|follow (?:me|us|my)|subscribe|link in bio')
+JUNK = (r'hook-?up|\bfwb\b|benefits|\bsex|\bnude|\bsingle\b.{0,12}(?:haha|and ready)|onlyfans|escort|dating|test post|^test$|\bcrypto|\bforex|meet ?up|matcha|networking|workshop|\bclass(?:es)?\b|course|tutor|newsletter|discord|content creators?\b.{0,30}\bclubs\b|clubs is|close quarters|ticket|18\+ only|merry christmas|follow (?:me|us|my)|subscribe|link in bio|owner[- ]operator|looking to connect with')
 CRAFT = r'film|short|band|series|comed|sketch|music|video|jam|play|read|anthology|musical|project|scene|script|album|podcast|animation|audition|movie|theat|show|skit|call|casting|crew'
 MON = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
 NYC = r'\bnyc\b|new york(?! state)|brooklyn|manhattan|queens|\bbronx\b|bushwick|harlem|\bnyu\b|staten island|\b1(?:00|12|04)\d\d\b'
@@ -75,7 +75,7 @@ def title(s):
     s = re.sub(r'^(iso( of)?|casting( call)?|looking for|wanted|seeking)\s*[:!–—-]?\s+', '', s, flags=re.I) if len(s) > 20 else s
     m = re.match(r'(?:short film|film|project|feature)\s*[:–—-]\s*(.{4,})$', s, re.I); s = m[1] if m else s
     s = re.sub(r'\s*\((?:short|nyc|remote|online|short film)\)$', '', s, flags=re.I)
-    s = s.title() if s.isupper() and len(s) > 6 else s
+    s = re.sub(r'\b(Nyc|Dp|R&b|Nyu|La|Bts|Ugc|Sfx)\b', lambda m: m[1].upper(), re.sub(r"(?<=['’])S\b", 's', s.title())) if s.isupper() and len(s) > 6 else s
     return s[:1].upper() + s[1:]
 
 
