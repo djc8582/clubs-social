@@ -1,8 +1,8 @@
 """Reads the open projects from the public pages of clubsapp.org (no sign-in, no key) into data/projects.json.
 Contact details are removed before anything is kept: nobody's name, handle, mail, phone or link is stored."""
-import concurrent.futures as cf, datetime as dt, html, json, os, re, sys, urllib.request
+import concurrent.futures as cf, datetime as dt, html, json, os, re, sys, time, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = os.path.join(ROOT, 'data', 'projects.json')
-SITE = 'https://clubsapp.org'; KEEP_DAYS = 75
+SITE = 'https://clubsapp.org'; KEEP_DAYS = 75; GENERIC = 'Check out this project on Clubs'          # what a page says when it could not load its own title
 TOPICS = 'new-york brooklyn bushwick manhattan queens los-angeles acting film short-film theater theatre comedy improv sketch music band jazz voice-acting voiceover screenwriting directing animation photography dance'.split()
 
 
@@ -31,14 +31,28 @@ def page(code):
 
 
 def main():
-    codes = []
+    codes, names = [], {}
     for p in ['/sitemap-projects.xml', '/sitemap-projects'] + ['/find/' + t for t in TOPICS]:
         try: h = get(p)  # a missing page is skipped
         except Exception as e: print(p, type(e).__name__, getattr(e, 'code', '')); continue
         c = re.findall(r'/p/([A-Za-z0-9]{4,16})\b', h); print(p, len(c)); codes += c
+        for a, b in re.findall(r'href="/p/([A-Za-z0-9]+)"><span class="t">(.*?)</span>', h, re.S): names[a] = clean(text(b))
     codes = list(dict.fromkeys(codes)); print('projects listed', len(codes)); old = (dt.date.today() - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    with cf.ThreadPoolExecutor(6) as ex: got = [x for x in ex.map(page, codes[:700]) if x]
+    with cf.ThreadPoolExecutor(3) as ex: got = [x for x in ex.map(page, codes[:700]) if x]
     rows = sorted([x for x in got if x['posted'] >= old], key=lambda x: x['posted'], reverse=True); print('read', len(got), 'recent', len(rows))
+    for x in rows:
+        if x['title'] == GENERIC and names.get(x['id'], GENERIC) != GENERIC: x['title'] = names[x['id']]
+    for turn in range(3):
+        bad = [x for x in rows if x['title'] == GENERIC]; print('without a title', len(bad))
+        if not bad: break
+        time.sleep(20)
+        for x in bad:
+            try: h = get('/p/%s?r=%d%d' % (x['id'], turn, int(time.time())))
+            except Exception: continue
+            t = re.search(r'<h1 class="pp-title">(.*?)</h1>', h, re.S)
+            if t: x['title'] = clean(text(t[1]))
+            time.sleep(.4)
+    rows = [x for x in rows if x['title'] != GENERIC]
     if len(rows) < 10: sys.exit('too few projects came back: keeping the last list')
     os.makedirs(os.path.dirname(OUT), exist_ok=True); json.dump(dict(read=dt.datetime.utcnow().isoformat()[:16], rows=rows), open(OUT, 'w'), indent=0, ensure_ascii=False)
 

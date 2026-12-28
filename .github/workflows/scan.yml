@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 bot/scan.py 2>&1 | tee data/scan.log
+      - run: mkdir -p data && python3 -u bot/scan.py 2>&1 | tee data/scan.log
         shell: bash
       - if: always()
         run: |
