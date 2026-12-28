@@ -36,7 +36,7 @@ def me(acct):
 def upload(acct, url, caption, trial=True):
     """url: a public link to the mp4 (Instagram fetches it). -> container id, ready to publish. Nothing is visible yet."""
     uid = me(acct)['user_id']; d = dict(media_type='REELS', video_url=url, caption=caption)
-    if trial: d['trial_params'] = json.dumps({'graduation_strategy': 'SS_PERFORMANCE'})
+    if trial: d['trial_params'] = json.dumps({'graduation_strategy': 'MANUAL'})
     cid = call(acct, uid + '/media', d)['id']
     for _ in range(80):
         s = call(acct, cid + '?fields=status_code,status')
