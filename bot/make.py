@@ -59,7 +59,7 @@ def render(style, topic, items, out, day):
     if style == 'dealer':
         a, b = t['short'].format(n=n).upper().split(' ', 2)[:2], t['short'].format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
         for i, x in enumerate(items):
-            s = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, s)] + [k for k, _ in ART]; art = next(k for k in c if k not in seen); seen.append(art)
+            s = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, s)] + ['clap', 'reel', 'script', 'cam', 'mask', 'tv', 'wave', 'vinyl', 'drum', 'guitar', 'mic']; art = next(k for k in c if k not in seen); seen.append(art)
             its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'], format=x['format'], art=art, pal=i + day.toordinal() % 6))
         json.dump(dict(title=[' '.join(a), b], tag=t['short'].format(n='').strip().upper(), items=its), open(tmp, 'w')); vd = os.path.join(ROOT, 'media', 'voice'); voice(lines(t, items, '%s%s' % (day, topic)), vd)
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-ps2', 'render.py'), tmp, vd, out], check=True)
@@ -81,7 +81,7 @@ def send(s, q, path=None):
 
 
 def main():
-    s = state.load(); now = dt.datetime.now(NY); a = sys.argv; day = dt.date.fromisoformat(a[a.index('--day') + 1]) if '--day' in a else (now + dt.timedelta(days=1)).date(); ds = day.isoformat()
+    os.makedirs(MEDIA, exist_ok=True); s = state.load(); now = dt.datetime.now(NY); a = sys.argv; day = dt.date.fromisoformat(a[a.index('--day') + 1]) if '--day' in a else (now + dt.timedelta(days=1)).date(); ds = day.isoformat()
     have = {(q['account'], q['slot']) for q in s['queue'] if q['status'] != 'dropped'}; notes = []
     # which topics: enough projects, not yesterday's, longest unused first
     yest = {k for k, d in s['topics'].items() if (day - dt.date.fromisoformat(d)).days < 2}; order = sorted((k for k in pick.TOPICS if k not in yest), key=lambda k: (s['topics'].get(k, ''), list(pick.TOPICS).index(k))); styles = ['dealer', 'list'] if day.toordinal() % 2 else ['list', 'dealer']; taken = set()
@@ -111,10 +111,8 @@ def main():
 def deliver():
     """After the videos are on the media branch: send what the group has not seen."""
     s = state.load()
-    if not s['chat']:
-        import tick; tick.read(s); state.save(s, True, 'read the group')
-    if not s['chat']: raise SystemExit('the bot does not know the group yet')
-    for q in s['queue']:
+    os.makedirs(MEDIA, exist_ok=True)
+    for q in list(s['queue']):
         if q['status'] != 'new' or q.get('msg'): continue
         p = os.path.join(MEDIA, os.path.basename(q['url']))
         if not os.path.exists(p): urllib.request.urlretrieve(q['url'], p)

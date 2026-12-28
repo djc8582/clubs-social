@@ -7,7 +7,7 @@ on:
     paths: [bot/tick.py, .github/workflows/tick.yml]
 permissions:
   contents: write
-concurrency: repo
+concurrency: tick
 jobs:
   tick:
     runs-on: ubuntu-latest

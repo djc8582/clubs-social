@@ -21,7 +21,6 @@ def read(s):
     up = tg.call('getUpdates', offset=s['offset'], timeout=0, allowed_updates=['message', 'callback_query', 'my_chat_member']); changed = bool(up)
     for u in up:
         s['offset'] = u['update_id'] + 1; m = u.get('message') or (u.get('callback_query') or {}).get('message') or u.get('my_chat_member') or {}; chat = (m.get('chat') or {})
-        if s['chat'] is None and chat.get('type') in ('group', 'supergroup') and chat.get('title') == 'Clubs Posts': s['chat'] = chat['id']; print('group found')
         if m.get('migrate_to_chat_id') and chat.get('id') == s['chat']: s['chat'] = m['migrate_to_chat_id']; continue
         if chat.get('id') != s['chat'] or s['chat'] is None: continue
         if u.get('callback_query'):
@@ -43,7 +42,7 @@ def read(s):
 
 def post(s):
     now = dt.datetime.now(dt.timezone.utc); did = False
-    for q in s['queue']:
+    for q in list(s['queue']):
         due = dt.datetime.fromisoformat(q['slot'])
         if q['status'] == 'posting' and now > due + dt.timedelta(minutes=40):
             q['status'] = 'unsure'; did = True; tg.say(s, 'Something stopped while posting to @%s. Check the account before trying that reel again; I won’t repeat it.' % q['account']); continue

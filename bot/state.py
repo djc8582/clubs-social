@@ -1,20 +1,61 @@
 """One file holds everything the machine remembers: data/state.json. save(push=True) commits it, so nothing is ever posted twice."""
-import json, os, subprocess, time
+import copy, json, os, subprocess, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); F = os.path.join(ROOT, 'data', 'state.json')
-NEW = dict(live=False, paused=False, auto=False, chat=None, offset=0, used={}, topics={}, queue=[], keys_made='2026-12-28')
+NEW = dict(live=False, paused=False, auto=False, chat=-5189635571, offset=0, used={}, topics={}, queue=[], keys_made='2026-12-28')
 
 
-def load(): return dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {}))
+_base = {}
+
+
+def load():
+    global _base
+    s = dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {}))
+    if s['chat'] is None: s['chat'] = NEW['chat']
+    _base = copy.deepcopy(s); return s
 
 
 def git(*a): return subprocess.run(['git', '-C', ROOT, *a], capture_output=True, text=True)
 
 
+def merge(base, mine, theirs):
+    """Only what this run changed is laid over the newest saved copy, so the maker and the poster can work at the same time."""
+    out = copy.deepcopy(theirs)
+    for k, v in mine.items():
+        if k == 'queue':
+            b = {q['id']: q for q in base.get('queue', [])}; t = {q['id']: q for q in out.setdefault('queue', [])}
+            for q in v:
+                if q['id'] not in t:
+                    if q['id'] not in b: out['queue'].append(copy.deepcopy(q))
+                    continue
+                for f, x in q.items():
+                    if x != b.get(q['id'], {}).get(f): t[q['id']][f] = x
+        elif isinstance(v, dict): out.setdefault(k, {}).update({a: x for a, x in v.items() if x != base.get(k, {}).get(a)})
+        elif v != base.get(k): out[k] = v
+    out['queue'] = out['queue'][-160:]; return out
+
+
+def write(s): json.dump(s, open(F, 'w'), indent=1, ensure_ascii=False)
+
+
 def save(s, push=False, why='state'):
-    s['queue'] = s['queue'][-160:]; json.dump(s, open(F, 'w'), indent=1, ensure_ascii=False)
-    if not push or not os.environ.get('GITHUB_ACTIONS'): return True
-    git('add', 'data'); git('commit', '-qm', why + ' [skip ci]')
-    for i in range(6):
-        if git('pull', '-q', '--rebase', 'origin', 'main').returncode == 0 and git('push', '-q', 'origin', 'HEAD:main').returncode == 0: return True
-        git('rebase', '--abort'); time.sleep(3 * (i + 1))
+    global _base
+    if not push or not os.environ.get('GITHUB_ACTIONS'): write(s); return True
+    d = os.path.dirname(F); keep = {f: open(os.path.join(d, f), 'rb').read() for f in os.listdir(d) if f != 'state.json' and git('status', '--porcelain', 'data/' + f).stdout.strip()}
+    for i in range(8):
+        if git('fetch', '-q', 'origin', 'main').returncode == 0:
+            git('reset', '-q', '--hard', 'FETCH_HEAD'); theirs = dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {})); m = merge(_base, s, theirs); write(m)
+            for f, b in keep.items(): open(os.path.join(d, f), 'wb').write(b)
+            git('add', 'data')
+            if git('diff', '--cached', '--quiet').returncode == 0: ok = True
+            else: git('commit', '-qm', why + ' [skip ci]'); ok = git('push', '-q', 'origin', 'HEAD:main').returncode == 0
+            if ok: _keep(s, m); _base = copy.deepcopy(s); return True
+        time.sleep(2 * (i + 1))
     raise SystemExit('the state could not be saved')
+
+
+def _keep(s, m):
+    """Bring the merged copy back into the caller's objects without replacing them (loops hold on to queue items)."""
+    mine = {q['id']: q for q in s['queue']}; q2 = []
+    for q in m['queue']:
+        x = mine.get(q['id'], q); x.update(q); q2.append(x)
+    s.update({k: v for k, v in m.items() if k != 'queue'}); s['queue'][:] = q2
