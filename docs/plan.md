@@ -72,7 +72,7 @@ The template is `carousel/render.py`. Read `carousel/README.md` and match `carou
 3. **When it's finished:** the bot sends me all the slides in order as full-quality files, with the caption as its own message so I can copy it, and "Draft ready. Add a song and post." Instagram doesn't let outside tools save drafts inside its app, so this Telegram message is the draft.
 4. Add Done and Redo buttons. If I tap Redo, ask me what to change.
 
-Ask me for the real cover font name from Canva, and for the original logo and the two fixed end slides. The ones in the kit are stand-ins.
+Fonts (from Nick, 2026-12-28): cover headline and the "Clubs" wordmark are Boston Angel; the small label is Anantason UltraExpanded Bold. The template still uses stand-ins until the font files are in `carousel/fonts/`. Still needed: the original logo and the two fixed end slides.
 
 ## Tracking
 
