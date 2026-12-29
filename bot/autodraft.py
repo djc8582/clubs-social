@@ -1,0 +1,68 @@
+"""Writes tomorrow's casting-call carousel from one open project (carousel/drafts/auto-*.json). drafts.py then draws it.
+Only facts from the project page: its title, who it asks for, where, and one sentence in the poster's own words."""
+import datetime as dt, json, os, random, re, sys, zoneinfo
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import pick, state
+NY = zoneinfo.ZoneInfo('America/New_York'); OUT = os.path.join(ROOT, 'carousel', 'drafts')
+KIND = [('music video', r'music video', ['camera', 'set']), ('web series', r'web ?series|microseries|episod|\bseries\b', ['set', 'camera']), ('comedy project', r'sketch|skit|improv', ['actor', 'stage']), ('musical', r'musical', ['stage']), ('play', r'theat|\bplay\b|monologue', ['stage']), ('audio drama', r'radio drama|voice act|podcast', ['studio', 'desk']),
+        ('documentary', r'documentar', ['camera']), ('animation', r'animat', ['desk']), ('feature film', r'feature', ['set', 'camera']), ('comedy short', r'(?=.*comed)(?=.*short)', ['actor', 'set']), ('horror short', r'(?=.*horror)(?=.*short)', ['set', 'actor']), ('short film', r'short|film|movie', ['camera', 'actor', 'set']), ('band', r'\bband\b', ['band', 'studio']), ('project', r'.', ['actor', 'stage'])]
+
+
+def wrap(s, n=20):
+    """Balanced lines for the cover, at most four."""
+    for w in range(n - 5, n + 9):
+        out, cur = [], ''
+        for k in s.split():
+            if cur and len(cur) + 1 + len(k) > w: out.append(cur); cur = k
+            else: cur = (cur + ' ' + k).strip()
+        out.append(cur)
+        if len(out) <= (3 if w < n else 4): return '\n'.join(out)
+    return s
+
+
+def join(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+
+
+def quote(x):
+    """The sentence of the post that says what it is, not who it needs."""
+    best = []
+    for s in re.split(r'(?<=[.!?])\s+|\n+', x['about']):
+        s = re.sub(r'\s+', ' ', s).strip(' -–—*•'); ok = 35 <= len(s) <= 150 and s[:1].isupper() and s[-1:] in '.!?' and not re.search(r'[^\w\s.,!?’\'"“”&:;()/$–—-]|\b(dm|email|ig|instagram|contact|link|app|iphone|my name|i am a|i\'m a|i’m a)\b|\(\s*\)|\.\.\.', s, re.I)
+        if ok: best.append((bool(re.search(pick.NEED, s, re.I)), len(best), s))
+    return min(best)[2] if best else ''
+
+
+def draft(x, day):
+    kind, _, pool = next((k for k in KIND[:-1] if re.search(k[1], x['title'].lower())), None) or next(k for k in KIND if re.search(k[1], ' '.join(x['tags']).lower())); t = pick.title(x['title']); pl = pick.place(x); ro = pick.roles(x, pick.ACT)[:3]; low = [r if r == 'DPs' else r.lower() if r.endswith('s') or r in ('Crew', 'Sound', 'Keys') else 'a ' + r.lower() for r in ro]
+    city = {'New York': 'NYC', 'Los Angeles': 'LA', 'Online': 'Online'}.get(pl, pl); named = not pick.has(pick.CRAFT, t) or pick.has(r'^(the|let.?s|a|an)\b', t); cap = ' '.join(w if w.isupper() else w[:1].upper() + w[1:] for w in kind.split())
+    head = ('%s %s ‘%s’' % (city, cap, t) if named else t if city and city.lower() in t.lower() else '%s %s' % (city, t)).strip() + ' Seeks ' + join([r if r in ('DPs',) else r.title() for r in ro[:2]]); q = quote(x)
+    if len(head) > 84 or not q or (named and len(t) > 30) or any(re.sub(r's$', '', r.lower()) in t.lower() for r in ro): return None
+    where = 'online, from anywhere' if pl == 'Online' else ', '.join(k for k in (pl, x['format'].lower()) if k); a = 'An' if (kind if pl == 'Online' else kind)[0] in 'aeiou' else 'A'
+    intro = ('%s %s%s is looking for %s. ' % (a, kind, ' you can join from anywhere' if pl == 'Online' else ' in ' + pl if pl else '', join(low))) + '_It’s open right now._'
+    ids = json.load(open(os.path.join(HERE, 'photos.json'))); r = random.Random(x['id']); ph = list(dict.fromkeys(i for k in pool + ['camera', 'actor', 'set', 'stage'] for i in ids[k])); first = ph[:2]; r.shuffle(first); ph = first + [i for i in ph if i not in first]
+    find = ['On your phone: download Clubs, search “%s” and tap Apply.' % t, 'On the web: go to clubsapp.org and search the same name.', 'Have your own project? You can post it on Clubs for free too.', '*Comment CREATE and we’ll DM you the link.*']
+    slides = [dict(type='cover', kicker='Casting call', pexels=ph[0], text=wrap(head.split(' Seeks ')[0]) + '\n' + wrap('Seeks ' + head.split(' Seeks ')[1] + '.', 24)), dict(type='intro', kicker='Casting call', text=intro), dict(type='photo', kicker='In their words', pexels=ph[1], text='“%s”' % q),
+              dict(type='body', paras=['The project: %s\nLooking for: %s\nWhere: %s' % (t, join(low), where), '*Read the full post on Clubs before you apply.*']), dict(type='photo', kicker='How to apply', pexels=ph[2], text='The project is live on Clubs. _It’s free to apply, on your phone or on the web._'), dict(type='body', paras=find), dict(type='fixed', file='fixed-follow.jpg'), dict(type='fixed', file='fixed-download.jpg')]
+    tag = {'NYC': '#nyccasting #nycactors', 'LA': '#lacasting #laactors'}.get(city, '#actors #auditions')
+    capt = '%s.\n\n%s “%s”\n\nLooking for %s. %s.\n\nTag someone who should see this.\n\nComment CREATE and we’ll DM you the link, or search “%s” on Clubs. It’s free to apply.\n\n#castingcall %s #indiefilm #shortfilm' % (head, 'In their words:', q, join(low), where[:1].upper() + where[1:], t, tag)
+    return dict(id='auto-' + x['id'], title=head, when=day.isoformat() + 'T10:00', caption=capt, slides=slides)
+
+
+def options(s, day):
+    done = {re.sub(r'^(car-)?(auto-)?', '', q['id']) for q in s['queue'] if q['style'] == 'carousel'}; heads = ' '.join(q['title'].lower() for q in s['queue'] if q['style'] == 'carousel'); rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']; out = []
+    for x in rows:
+        if x['id'] in done or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not set(pick.roles(x, pick.ACT)) & pick.ACT or not pick.has(pick.NEED, x['about'] + ' ' + x['title']) or pick.title(x['title']).lower() in heads: continue
+        if (day - dt.date.fromisoformat(x['posted'])).days > 60: continue
+        d = draft(x, day)
+        if d: out.append(((pick.where(x) != 'nyc') * 12 + (day - dt.date.fromisoformat(x['posted'])).days * .5 - min(len(x['about']), 500) / 40, d))
+    return [d for _, d in sorted(out, key=lambda k: k[0])]
+
+
+def main():
+    s = state.load(); day = (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
+    if any(q['style'] == 'carousel' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day for q in s['queue']): print('tomorrow already has a carousel'); return
+    o = options(s, day)
+    if not o: print('no project is good enough for a carousel'); return
+    json.dump(o[0], open(os.path.join(OUT, o[0]['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print('draft', o[0]['title'])
+
+
+if __name__ == '__main__': main()

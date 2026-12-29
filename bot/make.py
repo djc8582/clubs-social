@@ -54,7 +54,7 @@ def voice(ls, d):
 
 def caption(t, items):
     n = len(items); head = t['short'].format(n=n); b = '\n'.join('%d. %s: %s (%s)' % (i + 1, x['title'], x['needs'][:1].lower() + x['needs'][1:] if not x['needs'].startswith('DP') else x['needs'], spot(x)) for i, x in enumerate(items))
-    return '%s open on Clubs right now:\n\n%s\n\nSearch the title on Clubs to apply. It’s free.\n\n%s' % (head, b, t['tags'])
+    return '%s open on Clubs right now:\n\n%s\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n%s' % (head, b, t['tags'])
 
 
 def render(style, topic, items, out, day):
