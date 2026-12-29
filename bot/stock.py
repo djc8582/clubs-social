@@ -32,7 +32,7 @@ def bar(path, headline):
     from PIL import Image
     pic = lambda p, side: (lambda im, b: (im.thumbnail((side, side)), im.save(b, 'JPEG', quality=88), {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()}})[2])(Image.open(p).convert('RGB'), io.BytesIO())
     v = post.ask([{'role': 'user', 'content': [{'type': 'text', 'text': BAR % headline}, pic(os.path.join(HERE, 'bar.jpg'), 1500), pic(path, 900)]}]); l, f, u, w = cover.num(v.get('level')), cover.num(v.get('fit')), cover.num(v.get('upper')), str(v.get('wrong') or '').strip()
-    return l >= 8 and f >= 7 and u >= 7 and not w, 2 * l + f + u - 6 * bool(w), 'level %d, fit %d, upper %d%s | %s' % (l, f, u, ', wrong: ' + w if w else '', v.get('sees', ''))
+    return l >= 7 and f >= 7 and 2 * l + f + u >= 29 and not w, 2 * l + f + u - 6 * bool(w), 'level %d, fit %d, upper %d%s | %s' % (l, f, u, ', wrong: ' + w if w else '', v.get('sees', ''))
 
 
 def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
