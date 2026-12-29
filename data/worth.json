@@ -47,6 +47,14 @@
 "want": 10,
 "why": "Cinematographers pitch and shoot their own portraits of subway light."
 },
+"0vo0hdan": {
+"h": "ced23b660189",
+"kind": "project",
+"ok": false,
+"room": 6,
+"want": 6,
+"why": "Cool concept for an indie-burlesque EP, but text is very minimal."
+},
 "0zylrnm7": {
 "h": "b981a3ac9335",
 "kind": "project",
@@ -327,14 +335,6 @@
 "want": 7,
 "why": "Recurring photo shoots let creatives trade skills and build portfolios."
 },
-"6ncn5eub": {
-"h": "ad85f98f9681",
-"kind": "person",
-"ok": false,
-"room": 1,
-"want": 2,
-"why": "Actor profile stating dreams with no specific project attached."
-},
 "6xt643cw": {
 "h": "a103af0de12a",
 "kind": "project",
@@ -463,6 +463,14 @@
 "want": 8,
 "why": "Cross-cultural travel comedy offers recurring roles across a series."
 },
+"aemsq7cy": {
+"h": "3a9b6ccebcc0",
+"kind": "project",
+"ok": false,
+"room": 6,
+"want": 4,
+"why": "Tech sprint and UX design prototype rather than artistic creative project."
+},
 "apgh0v8o": {
 "h": "609b5dfd0285",
 "kind": "project",
@@ -518,14 +526,6 @@
 "room": 8,
 "want": 8,
 "why": "Travel stories give the street-fashion zine a distinct editorial angle."
-},
-"bwn9r4fl": {
-"h": "8ba0cbdc4eeb",
-"kind": "project",
-"ok": false,
-"room": 9,
-"want": 5,
-"why": "Open call for worldwide cam submissions for a compilation doc."
 },
 "c7mgo2wm": {
 "h": "cd8197460067",
@@ -607,6 +607,14 @@
 "want": 8,
 "why": "Deliberately overcinematic comedy with a half-day shoot and named roles."
 },
+"d4kh971v": {
+"h": "2e7c294452ad",
+"kind": "social",
+"ok": false,
+"room": 0,
+"want": 0,
+"why": "Joke hate group with no creative goal."
+},
 "d8d6dcc4": {
 "h": "a305edb2869d",
 "kind": "project",
@@ -614,14 +622,6 @@
 "room": 5,
 "want": 7,
 "why": "Documentary in Rome seeking street art photographers and videographers."
-},
-"dalnook9": {
-"h": "459feeaa6e5f",
-"kind": "project",
-"ok": false,
-"room": 4,
-"want": 6,
-"why": "Evocative video poetry collaboration seeking video editors and creatives."
 },
 "dh97hgpx": {
 "h": "69b7b4b4e959",
@@ -638,14 +638,6 @@
 "room": 8,
 "want": 5,
 "why": "Several film roles are open, but there’s no premise yet."
-},
-"djr3mrdp": {
-"h": "389968535d11",
-"kind": "project",
-"ok": true,
-"room": 8,
-"want": 8,
-"why": "Exciting collaborative short film anthology series adapting urban legends."
 },
 "dkufvvyd": {
 "h": "d7c76fafd73b",
@@ -711,14 +703,6 @@
 "want": 9,
 "why": "One-night documentary challenge welcomes anyone with a camera and story."
 },
-"fgtiblme": {
-"h": "ce6781b5d49f",
-"kind": "project",
-"ok": true,
-"room": 6,
-"want": 8,
-"why": "Compelling animated sci-fi short with clear logline seeking animators and composers."
-},
 "ft06xary": {
 "h": "299f85cc2846",
 "kind": "social",
@@ -759,14 +743,6 @@
 "want": 7,
 "why": "A weekend prompt gives photographers a reason to tell local stories."
 },
-"h5h5ssq6": {
-"h": "b193fb86cf8d",
-"kind": "person",
-"ok": false,
-"room": 1,
-"want": 3,
-"why": "Solo musician seeking personal mentoring and industry development opportunities."
-},
 "h72s539a": {
 "h": "8d1bf746151a",
 "kind": "unclear",
@@ -782,22 +758,6 @@
 "room": 0,
 "want": 2,
 "why": "Offers intimacy coordination support rather than inviting collaborators to a production."
-},
-"hd507psf": {
-"h": "691b3b68bd08",
-"kind": "service",
-"ok": false,
-"room": 6,
-"want": 4,
-"why": "Songwriting workshop offer blending instruction and collaboration."
-},
-"hwaprj9y": {
-"h": "b4abc09ea8ba",
-"kind": "project",
-"ok": false,
-"room": 3,
-"want": 6,
-"why": "Musician seeking 3D CGI artist for collaborative visual music project."
 },
 "ie8fehf6": {
 "h": "a4b7a805517e",
@@ -991,22 +951,6 @@
 "want": 4,
 "why": "Composer offers to score others’ games without naming a collaboration."
 },
-"lr43hqmr": {
-"h": "56b38618b3bb",
-"kind": "unclear",
-"ok": false,
-"room": 1,
-"want": 0,
-"why": "Completely empty and vague placeholder post with no details."
-},
-"lxk9oeoa": {
-"h": "f10a5ac77367",
-"kind": "social",
-"ok": false,
-"room": 9,
-"want": 3,
-"why": "Social coding meet-up, not a creative arts project."
-},
 "lz73n94h": {
 "h": "b32888f18178",
 "kind": "project",
@@ -1030,14 +974,6 @@
 "room": 6,
 "want": 6,
 "why": "Peel-apart film gives the archive character, but contributor roles are unspecified."
-},
-"mxkx62jx": {
-"h": "69551659a6c0",
-"kind": "project",
-"ok": true,
-"room": 6,
-"want": 7,
-"why": "Meaningful NYC documentary series seeking passionate filmmakers and photographers."
 },
 "mxzd87ce": {
 "h": "4a598059da33",
@@ -1231,14 +1167,6 @@
 "want": 4,
 "why": "Several unpaid crew roles, but no premise beyond the suggestive title."
 },
-"rm34t8h3": {
-"h": "ca161a5587b4",
-"kind": "project",
-"ok": false,
-"room": 6,
-"want": 5,
-"why": "Fashion photo series with undefined theme seeks photographers, stylists, and models."
-},
 "rmqko5pb": {
 "h": "37a854dca073",
 "kind": "project",
@@ -1294,14 +1222,6 @@
 "room": 7,
 "want": 8,
 "why": "NYC rock-techno band seeks several musicians to develop original songs."
-},
-"s9c3u8lh": {
-"h": "37f8a6db3bb4",
-"kind": "service",
-"ok": false,
-"room": 8,
-"want": 2,
-"why": "Promo/user acquisition for an AI platform launching in 2026."
 },
 "sdukhbrn": {
 "h": "b0308ba7559f",
@@ -1439,14 +1359,6 @@
 "want": 6,
 "why": "The deadline is a fun hook, but roles aren't specified."
 },
-"uw01ncdb": {
-"h": "5751d6ca0c3e",
-"kind": "unclear",
-"ok": false,
-"room": 0,
-"want": 0,
-"why": "Nonsense spam post with no actual content."
-},
 "uzr2rdub": {
 "h": "81796b5b40a3",
 "kind": "project",
@@ -1486,14 +1398,6 @@
 "room": 9,
 "want": 9,
 "why": "Original soundtracks give familiar movie scenes a fresh spin."
-},
-"vctwba55": {
-"h": "b7b7414d135b",
-"kind": "social",
-"ok": false,
-"room": 7,
-"want": 5,
-"why": "An exploratory collective and sound meetup rather than a concrete project."
 },
 "vf4z7gn5": {
 "h": "a4ab4190d288",
@@ -1551,6 +1455,14 @@
 "want": 4,
 "why": "Broadway fans can chat over matcha, but nothing is being made."
 },
+"w87fr95k": {
+"h": "a78024e4c6d7",
+"kind": "project",
+"ok": false,
+"room": 8,
+"want": 6,
+"why": "Collaborative monthly styled fashion shoots, but listed online with no location."
+},
 "wcn5h3mi": {
 "h": "f45edab7dae1",
 "kind": "project",
@@ -1574,6 +1486,14 @@
 "room": 7,
 "want": 7,
 "why": "Voice-over short film series seeking voice actors and filmmakers."
+},
+"wpko59s0": {
+"h": "097a269540a2",
+"kind": "project",
+"ok": false,
+"room": 2,
+"want": 4,
+"why": "Needs someone to produce a Christmas pop song for YouTube."
 },
 "wwk2kxkn": {
 "h": "24b6976da581",
@@ -1671,14 +1591,6 @@
 "want": 6,
 "why": "Musicians and producers can make one song together; style is unspecified."
 },
-"z0yup15i": {
-"h": "6e14ce1ce7bb",
-"kind": "project",
-"ok": true,
-"room": 6,
-"want": 8,
-"why": "Fun animated workplace comedy concept with clear roles for animators and writers."
-},
 "z1ax7wei": {
 "h": "4b61442fc041",
 "kind": "project",
@@ -1726,13 +1638,5 @@
 "room": 3,
 "want": 5,
 "why": "An R&B video needs camera help but gives few shoot details."
-},
-"zoeefx9w": {
-"h": "f39cdc0ed47a",
-"kind": "project",
-"ok": false,
-"room": 8,
-"want": 6,
-"why": "Collaborative online showcase open to musicians and photographers."
 }
 }

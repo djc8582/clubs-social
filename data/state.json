@@ -76,7 +76,12 @@
   "26cu9043": "2027-01-05",
   "s71imfek": "2027-01-05",
   "tebmrmib": "2027-01-05",
-  "uzr2rdub": "2027-01-05"
+  "uzr2rdub": "2027-01-05",
+  "3ledtxd9": "2027-01-01",
+  "bucd68ws": "2027-01-01",
+  "cjfoenm3": "2027-01-01",
+  "wzplwejl": "2027-01-01",
+  "zb3wlm3e": "2027-01-01"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -87,7 +92,7 @@
   "writers": "2026-12-31",
   "horror": "2026-12-31",
   "docs": "2027-01-01",
-  "stage": "2026-11-01",
+  "stage": "2027-01-01",
   "films": "2027-01-02",
   "crew": "2027-01-02",
   "weekend": "2027-01-03",
@@ -1167,6 +1172,23 @@
    "slot": "2027-01-06T01:00:00+00:00",
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_J_superbad.mp4",
    "caption": "Two 13 year olds started writing this movie.\n\nThey named the main characters after themselves, as a placeholder. They never changed it.\n\nWhat’s the dumb idea you and your friend never finished? Find your people on Clubs.\n\n#superbad #screenwriting #comedywriting #filmmaking #collaboration",
+   "status": "new"
+  },
+  {
+   "id": "2027-01-01-stage-1",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "stage",
+   "ids": [
+    "3ledtxd9",
+    "bucd68ws",
+    "cjfoenm3",
+    "wzplwejl",
+    "zb3wlm3e"
+   ],
+   "slot": "2027-01-01T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-stage-1.mp4",
+   "caption": "5 theater and dance projects open on Clubs right now:\n\n1. 24-Hour Monologue Challenge: actors (Philadelphia, hybrid)\n2. Improv Comedy Musical: actors, musicians (New York, in person)\n3. CHiLL RADiO LiVE: stylist, dancers, collaborators (Los Angeles, in person)\n4. Immersive Dance Theater Experience: actors (Helsinki, hybrid)\n5. PXbJ Join Our Dance Crew: crew, dancers (Berlin, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#theater #dancers #theatre #performers",
    "status": "new"
   }
  ],
