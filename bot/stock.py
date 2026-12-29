@@ -20,7 +20,7 @@ def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA),
 
 
 def pexels(q):
-    try: text, urls = find.gemini(SEARCH % (q, q))
+    try: text, urls = find.gemini(SEARCH % (q, q), find.MODELS[::-1], 75)
     except find.NoFinder as e: print('no search:', str(e)[:200]); return []
     return list(dict.fromkeys(int(n) for n in re.findall(r'pexels\.com/(?:[a-z-]+/)?photo/(?:[\w%-]*?-)?(\d{4,9})', text + ' ' + ' '.join(u for u, _ in urls))))[:12]
 
@@ -95,12 +95,14 @@ def apply(d, pics):
 
 
 if __name__ == '__main__':
-    s = state.load(); used = set(s.get('photos', {})); day = dt.date.today(); done = {}; bad = []
-    for n in sys.argv[1:]:                                                   # one after another, so no photo is given out twice
+    s = state.load(); used = set(s.get('photos', {})); day = dt.date.today(); done = {}; bad = []; taken = {}
+
+    def one(n):
         f = os.path.join(ROOT, 'carousel', 'drafts', n + '.json'); d = json.load(open(f)); h = d['slides'][0]['text'].replace('\n', ' ').rstrip('.'); print('=====', h); cult = n.startswith('culture')
         try: p = pictures(h, d['caption'].split('\n\n')[1], used, [] if cult else photos.free(s, ['set', 'camera', 'stage', 'actor', 'band'], day), not cult)
         except (post.NoWriter, KeyError, ValueError) as e: print('stopped', type(e).__name__, str(e)[:200]); p = None
-        if not p or p[0] is None: print('NO REAL COVER, kept as it was'); bad.append(n); continue
-        done[f] = apply(d, p); print('->', [key(k) for k in p])
-    for f, d in done.items(): json.dump(d, open(f, 'w'), indent=1, ensure_ascii=False)
+        if not p or p[0] is None: print('NO REAL COVER, kept as it was', n); bad.append(n); return
+        if [k for k in p if taken.setdefault(key(k), n) != n]: print('the same photo as another post', n); bad.append(n); return          # never the same photo twice
+        json.dump(apply(d, p), open(f, 'w'), indent=1, ensure_ascii=False); print('->', n, [key(k) for k in p], flush=True)
+    with cf.ThreadPoolExecutor(5) as ex: list(ex.map(one, sys.argv[1:]))
     print('kept as they were:', bad)

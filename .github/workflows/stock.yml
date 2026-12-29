@@ -5,7 +5,7 @@ on:
     paths: [carousel/stock.txt]
 permissions:
   contents: write
-concurrency: stock
+concurrency: {group: stock, cancel-in-progress: true}
 jobs:
   stock:
     runs-on: ubuntu-latest
@@ -16,8 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow
-      - run: python3 -u bot/stock.py $(cat carousel/stock.txt)
-      - run: |
+      - run: timeout 900 python3 -u bot/stock.py $(cat carousel/stock.txt)
+      - if: always()
+        run: |
           mkdir -p /tmp/st && cp carousel/drafts/*.json /tmp/st/ && cd /tmp/st && python3 - <<'P'
           import glob, json, os, sys
           sys.path.insert(0, os.environ['GITHUB_WORKSPACE'] + '/bot'); import stock
