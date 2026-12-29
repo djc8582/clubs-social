@@ -22,6 +22,5 @@ jobs:
           git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
           pip install -q playwright pillow numpy
           python3 -u bot/cover.py $(cat carousel/covers.txt)
-          git add carousel/drafts/*.json && git commit -qm "New pictures" && git stash -q -- data 2>/dev/null; git pull -q --rebase && git push -q || true
           mkdir -p /tmp/ai-new && cd /tmp/ai-new && git init -q -b covers-look && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm look && git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" covers-look; rm -rf /tmp/ai-new/.git
       - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py

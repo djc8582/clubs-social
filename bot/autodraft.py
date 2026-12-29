@@ -89,9 +89,18 @@ def options(s, day):
     return [d for _, d in sorted(out, key=lambda k: k[0])]
 
 
+AI = {}
+
+
+def safe(d):
+    import images, post
+    try: return written(d)
+    except (images.NoImage, post.NoWriter, KeyError, ValueError) as e: print('stopped', type(e).__name__, str(e)[:200])
+
+
 def written(d):
     """The project picked above, written and laid out like the past posts, or None. Drawn once here with a grey photo, so a post that breaks the form never gets a place."""
-    import subprocess, tempfile, post
+    import subprocess, tempfile, cover, post
     from PIL import Image
     x = next(k for k in json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows'] if 'auto-' + k['id'] == d['id']); t = pick.title(x['title']); ph = [k['pexels'] for k in d['slides'] if k.get('pexels')]; tmp = tempfile.mkdtemp(); Image.new('RGB', (1080, 1350), '#333').save(tmp + '/g.jpg')
     for _ in range(2):
@@ -99,14 +108,15 @@ def written(d):
         if not f: return None
         slides, cap = post.build(f, t, ph); json.dump(dict(slides=[dict(k, photo='g.jpg') if 'pexels' in k else k for k in slides]), open(tmp + '/d.json', 'w'))
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), tmp + '/d.json', tmp + '/o'], capture_output=True, text=True)
-        if r.returncode == 0: return dict(d, title=f['headline'], caption=cap, slides=slides)
+        if r.returncode == 0:                                                      # then pictures of its own, judged; without good ones the next project gets its turn
+            p = cover.pictures(f['headline'], f['about'], AI, dt.datetime.now(dt.timezone.utc).date().isoformat()); return dict(d, title=f['headline'], caption=cap, slides=cover.apply(slides, p)) if p else None
         print('does not fit', f['headline'], r.stdout[-200:])
     return None
 
 
 def main():
     """One casting call and one project post for tomorrow (or for the day given)."""
-    s = state.load(); day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
+    s = state.load(); AI['ai'] = dict(s.get('ai', {})); day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
     got = [(q.get('kick') or 'Casting call') == 'Casting call' for q in s['queue'] if q['style'] == 'carousel' and q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day]
     missing = []
     for casting in (True, False):
@@ -114,12 +124,12 @@ def main():
         if casting in got: print(name, 'is already there'); continue
         o = [d for d in options(s, day) if (d['kick'] == 'Casting call') == casting]
         if not o: print('no project is good enough for a %s, unseen photos left: %d' % (name, photos.left(s))); continue
-        d = next((k for k in (written(k) for k in o[:6]) if k), None)
+        d = next((k for k in (safe(k) for k in o[:6]) if k), None)
         if not d: print('none of the projects could be written like our posts for a', name); missing.append(name); continue
         json.dump(d, open(os.path.join(OUT, d['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print(name, '|', d['title'])
-        for x in d['slides']: x.get('pexels') and photos.take(s, x['pexels'], day)                       # drafts.py writes this down for good
         s['queue'].append(dict(id='car-' + d['id'], style='carousel', status='new', title=d['title'], kick=d['kick'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).isoformat()))
 
+    fresh = state.load(); fresh['ai'] = dict(AI['ai']); state.save(fresh, True, 'pictures made')
     if missing: open('/tmp/missing', 'w').write(', '.join(missing))
 
 

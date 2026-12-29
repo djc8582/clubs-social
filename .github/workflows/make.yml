@@ -33,7 +33,7 @@ jobs:
           mkdir -p /tmp/m && git fetch -q origin media && git --work-tree=/tmp/m checkout -q origin/media -- . 2>/dev/null || true; git reset -q
           find /tmp/m -name '*.mp4' -mtime +0 >/dev/null; python3 - <<'P'
           import json, os
-          keep = {os.path.basename(q['url']) for q in json.load(open('data/state.json'))['queue'] if q['status'] in ('new', 'approved', 'posting')}
+          keep = {os.path.basename(q['url']) for q in json.load(open('data/state.json'))['queue'] if q['status'] in ('new', 'approved', 'posting') and q.get('url')}
           for f in os.listdir('/tmp/m'):
               if f not in keep: os.path.isfile('/tmp/m/' + f) and os.remove('/tmp/m/' + f)
           P
