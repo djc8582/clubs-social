@@ -42,7 +42,7 @@ def main():
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
         drawn = True; open(os.path.join(o, 'mark.txt'), 'w').write(mark)
         if d.get('hold'): print('drawn for a look only', d['id']); continue
-        new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
+        new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], cover=d['slides'][0].get('px'), page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
                         caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting' if d.get('draft') else 'new')); print('drawn', d['id'], len(js))
     if not drawn and not os.path.isdir(os.path.join(OUT, 'ai')): return
     if not subprocess.run(['git', '-C', OUT, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip(): print('nothing new'); return

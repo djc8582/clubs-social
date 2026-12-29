@@ -7,6 +7,15 @@ NY = zoneinfo.ZoneInfo('America/New_York'); OUT = os.path.join(ROOT, 'carousel',
 KIND = [('music video', r'music video', ['camera', 'set']), ('web series', r'web ?series|microseries|episod|\bseries\b', ['set', 'camera']), ('comedy project', r'sketch|skit|improv', ['actor', 'stage']), ('musical', r'musical', ['stage']), ('play', r'theat|\bplay\b|monologue', ['stage']), ('audio drama', r'radio drama|voice act|podcast', ['studio', 'desk']),
         ('documentary', r'documentar', ['camera']), ('animation', r'animat', ['desk']), ('feature film', r'feature', ['set', 'camera']), ('comedy short', r'(?=.*comed)(?=.*short)', ['actor', 'set']), ('horror short', r'(?=.*horror)(?=.*short)', ['set', 'actor']), ('short film', r'short|film|movie', ['camera', 'actor', 'set']), ('band', r'\bband\b', ['band', 'studio']), ('project', r'.', ['actor', 'stage'])]
 
+USED = set()                                               # cover photos of the last carousels, never used again soon
+
+
+def covers(s):
+    import glob
+    out = {q['cover'] for q in s['queue'][-60:] if q.get('cover')}
+    for f in glob.glob(os.path.join(OUT, '*.json')): out.add(json.load(open(f))['slides'][0].get('pexels'))
+    return out - {None}
+
 
 def wrap(s, n=20):
     """Balanced lines for the cover, at most four."""
@@ -16,6 +25,7 @@ def wrap(s, n=20):
             if cur and len(cur) + 1 + len(k) > w: out.append(cur); cur = k
             else: cur = (cur + ' ' + k).strip()
         out.append(cur)
+        if len(out) > 1 and len(out[-1]) < 8 and w < n + 2: continue      # no short word alone on the last line
         if len(out) <= (3 if w < n else 4): return '\n'.join(out)
     return s
 
@@ -39,7 +49,7 @@ def draft(x, day):
     if len(head) > 84 or not q or (named and len(t) > 30) or any(re.sub(r's$', '', r.lower()) in t.lower() for r in ro): return None
     where = 'online, from anywhere' if pl == 'Online' else ', '.join(k for k in (pl, x['format'].lower()) if k); a = 'An' if (kind if pl == 'Online' else kind)[0] in 'aeiou' else 'A'
     intro = ('%s %s%s is looking for %s. ' % (a, kind, ' you can join from anywhere' if pl == 'Online' else ' in ' + pl if pl else '', join(low))) + '_It’s open right now._'
-    ids = json.load(open(os.path.join(HERE, 'photos.json'))); r = random.Random(x['id']); ph = list(dict.fromkeys(i for k in pool + ['camera', 'actor', 'set', 'stage'] for i in ids[k])); first = ph[:2]; r.shuffle(first); ph = first + [i for i in ph if i not in first]
+    ids = json.load(open(os.path.join(HERE, 'photos.json'))); r = random.Random(x['id']); ph = list(dict.fromkeys(i for k in pool + ['camera', 'actor', 'set', 'stage'] for i in ids[k])); first = ph[:2]; r.shuffle(first); ph = first + [i for i in ph if i not in first]; ph = [i for i in ph if i not in USED] + [i for i in ph if i in USED]
     find = ['On your phone: download Clubs, search “%s” and tap Apply.' % t, 'On the web: go to clubsapp.org and search the same name.', 'Have your own project? You can post it on Clubs for free too.', '*Comment CREATE and we’ll DM you the link.*']
     slides = [dict(type='cover', kicker='Casting call', pexels=ph[0], text=wrap(head.split(' Seeks ')[0]) + '\n' + wrap('Seeks ' + head.split(' Seeks ')[1] + '.', 24)), dict(type='intro', kicker='Casting call', text=intro), dict(type='photo', kicker='In their words', pexels=ph[1], text='“%s”' % q),
               dict(type='body', paras=['The project: %s\nLooking for: %s\nWhere: %s' % (t, join(low), where), '*Read the full post on Clubs before you apply.*']), dict(type='photo', kicker='How to apply', pexels=ph[2], text='The project is live on Clubs. _It’s free to apply, on your phone or on the web._'), dict(type='body', paras=find), dict(type='fixed', file='fixed-follow.jpg'), dict(type='fixed', file='fixed-download.jpg')]
@@ -69,7 +79,7 @@ def options(s, day):
 def main():
     s = state.load(); day = (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
     if any(q['style'] == 'carousel' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day for q in s['queue']): print('tomorrow already has a carousel'); return
-    o = options(s, day)
+    USED.update(covers(s)); o = options(s, day)
     if not o: print('no project is good enough for a carousel'); return
     json.dump(o[0], open(os.path.join(OUT, o[0]['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print('draft', o[0]['title'])
 
