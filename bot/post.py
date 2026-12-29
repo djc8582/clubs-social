@@ -66,16 +66,32 @@ EXAMPLE
 class NoWriter(RuntimeError): pass
 
 
+GEMINI = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite']
+
+
 def ask(messages):
-    key = (os.environ.get('OPENAI_API_KEY') or '').strip()
-    if not key: raise NoWriter('no OPENAI_API_KEY')
-    err = ''
-    for m in MODELS:
-        q = urllib.request.Request('https://api.openai.com/v1/chat/completions', json.dumps(dict(model=m, messages=messages, response_format={'type': 'json_object'})).encode(), {'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
-        try: return json.loads(json.loads(urllib.request.urlopen(q, timeout=180).read())['choices'][0]['message']['content'])
-        except urllib.error.HTTPError as e: err = 'OpenAI %d %s' % (e.code, re.sub(r'sk-\S+', '***', e.read()[:200].decode('utf8', 'replace')))
-        except (OSError, ValueError, KeyError) as e: err = type(e).__name__
+    """Looking at pictures goes to the cheap model, writing to the good one, and each stands in when the other is out of credit or down."""
+    import time
+    oa = ('https://api.openai.com/v1/chat/completions', 'OPENAI_API_KEY', MODELS); ge = ('https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', 'GEMINI_API_KEY', GEMINI); pics = any(isinstance(m['content'], list) for m in messages); err = 'no key'
+    for url, name, models in ((ge, oa) if pics else (oa, ge)):
+        key = (os.environ.get(name) or '').strip()
+        if not key or name in _dry: continue
+        for m in models:
+            for turn in range(3):
+                q = urllib.request.Request(url, json.dumps(dict(model=m, messages=messages, response_format={'type': 'json_object'})).encode(), {'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
+                try:
+                    s = json.loads(urllib.request.urlopen(q, timeout=180).read())['choices'][0]['message']['content']; v = json.loads(re.sub(r'^\s*```(?:json)?|```\s*$', '', s)); return v[0] if isinstance(v, list) and v else v
+                except urllib.error.HTTPError as e:
+                    err = '%s %d %s' % (name[:6], e.code, re.sub(r'(sk-|AIza)\S+', '***', re.sub(r'\s+', ' ', e.read()[:260].decode('utf8', 'replace'))))
+                    if e.code == 429 and 'credit' in err: _dry.add(name); print('out of credit:', name); open('/tmp/dry', 'a').write(name + '\n')
+                    elif e.code in (429, 500, 503): time.sleep(4 * (turn + 1)); continue
+                except (OSError, ValueError, KeyError, IndexError, TypeError) as e: err = type(e).__name__
+                break
+            if name in _dry: break
     raise NoWriter(err)
+
+
+_dry = set()
 
 
 def write(x, title, place, roles):
