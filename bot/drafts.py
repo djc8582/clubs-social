@@ -10,6 +10,11 @@ def photo(n, w, h):
     except OSError: return None
 
 
+def given(n):
+    """What lies in data/covers for this post, so new photos mean a new cover."""
+    fs = sorted(glob.glob(os.path.join(ROOT, 'data', 'covers', n + '.jpg')) + glob.glob(os.path.join(ROOT, 'data', 'covers', n, '*'))); return ''.join(os.path.basename(f) + hashlib.sha256(open(f, 'rb').read()).hexdigest() for f in fs)
+
+
 def main():
     s = state.load(); have = {q['id'] for q in s['queue']}; shutil.rmtree(OUT, True)
     url = 'https://x-access-token:%s@github.com/%s' % (os.environ['GITHUB_TOKEN'], REPO)
@@ -18,12 +23,16 @@ def main():
     redo = os.environ.get('REDO', '').split(); new = []; wrong = []; drawn = False
     for f in sorted(glob.glob(os.path.join(ROOT, 'carousel', 'drafts', '*.json'))):
         d = json.load(open(f)); d['id'] = 'car-' + d['id']
-        mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
+        mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + given(d['id'][4:]) + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
         if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
         if d['id'] in have and d['id'] not in redo and (d['id'] not in soon or os.path.exists(mf) and open(mf).read() == mark): continue      # a queued one is redrawn when its look changes, never within an hour of posting
         day = dt.datetime.fromisoformat(d['when']).date() if d.get('when') else dt.date.today()
         real = os.path.join(ROOT, 'data', 'covers', d['id'][4:] + '.jpg')                     # the real photo of the person or film, when somebody has given one
-        if os.path.exists(real): d['slides'][0].pop('ai', None); d['slides'][0]['photo'] = real
+        if os.path.exists(real): [d['slides'][0].pop(k, None) for k in ('ai', 'img')]; d['slides'][0]['photo'] = real
+        elif os.path.isdir(real[:-4]):                                              # photos put there by a person or by their own finder: the cover is a collage of them
+            import collage
+            try: d['slides'][0]['photo'] = collage.make(real[:-4], '/tmp/collage-%s.jpg' % d['id']); [d['slides'][0].pop(k, None) for k in ('ai', 'img')]
+            except Exception as e: print('SKIPPED', d['id'], 'the cover photos do not work:', e); continue
         try:
             for x in d['slides']:
                 if x.get('img'): x['photo'] = os.path.join(OUT, 'ai', x['img']); x['ai'] = ''; continue        # a finished picture, picked by hand
