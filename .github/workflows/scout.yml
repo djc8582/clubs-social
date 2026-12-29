@@ -1,0 +1,17 @@
+name: scout
+# Contact sheets of free photos to pick from. Nothing here posts.
+on:
+  push:
+    paths: [tools/scout.json, tools/scout.py]
+permissions:
+  contents: write
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 -u tools/scout.py
+      - run: |
+          cd /tmp/scout && git init -q -b scout && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm scout
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" scout
