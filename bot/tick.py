@@ -38,7 +38,7 @@ def show(s, q):
         try:
             if q.get('msg'): tg.call('editMessageReplyMarkup', chat_id=s['chat'], message_id=q['msg'], reply_markup=kb)
         except RuntimeError as e: print('telegram', str(e)[:200])
-        try: tg.call('sendMessage', chat_id=s['chat'], text='new %s is on clubs - %s\n\nadd the audio: open it, Edit, Add audio%s' % ('culture post' if q.get('ai') else 'casting call', q['title'], '\nand turn on Add AI label on the same screen' if q.get('ai') else ''), link_preview_options={'is_disabled': True}, reply_markup=kb)
+        try: tg.call('sendMessage', chat_id=s['chat'], text='new %s is on clubs - %s\n\nadd the audio: open it, Edit, Add audio%s' % ('culture post' if q.get('ai') else 'casting call' if q.get('kick') == 'Casting call' else 'project post', q['title'], '\nthen accept the collab on @%s' % q['collab'] if q.get('collab') else '\nand turn on Add AI label on the same screen' if q.get('ai') else ''), link_preview_options={'is_disabled': True}, reply_markup=kb)
         except RuntimeError as e: print('telegram', str(e)[:200])
         return
     """Trial reels can't be seen on the profile, so the group gets a copy. A problem here never matters to the post."""
@@ -56,9 +56,10 @@ def post(s):
         if q['status'] != 'new' or now < due: continue
         if now > due + LATE: q['status'] = 'missed'; print('missed', q['id']); continue
         if not s['live'] or s['paused']: continue
-        try: uid, cid = ig.carousel(q['account'], q['urls'], q['caption']) if q['style'] == 'carousel' else ig.upload(q['account'], q['url'], q['caption'])           # not visible yet; a video is always a trial reel
+        try: uid, cid = ig.carousel(q['account'], q['urls'], q['caption'], q.get('collab')) if q['style'] == 'carousel' else ig.upload(q['account'], q['url'], q['caption'])           # not visible yet; a video is always a trial reel
         except ig.IG as e:
             q['tries'] = q.get('tries', 0) + 1; print('upload', q['id'], e)
+            if q.get('collab'): q['collab'] = ''; print('next try without the collab')
             if q['tries'] >= 3: q['status'] = 'failed'; bad.append('%s could not be uploaded: %s' % (q['id'], str(e)[:200]))
             continue
         q['status'] = 'posting'; state.save(s, True, 'posting ' + q['id'])          # written down first: a crash can never post it twice

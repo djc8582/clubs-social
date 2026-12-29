@@ -2,7 +2,7 @@
 Only facts from the project page: its title, who it asks for, where, and one sentence in the poster's own words."""
 import datetime as dt, json, os, random, re, sys, zoneinfo
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import photos, pick, state
-WHEN = '14:30'                                             # when @clubs.create usually posts casting calls (median of its posts, New York)
+WHEN = {True: '14:30', False: '17:00'}                     # casting call: the usual time of @clubs.create; project post (crew, auditions, open calls): when it posts a second one that day
 NY = zoneinfo.ZoneInfo('America/New_York'); OUT = os.path.join(ROOT, 'carousel', 'drafts')
 KIND = [('music video', r'music video', ['camera', 'set']), ('web series', r'web ?series|microseries|episod|\bseries\b', ['set', 'camera']), ('comedy project', r'sketch|skit|improv', ['actor', 'stage']), ('musical', r'musical', ['stage']), ('play', r'theat|\bplay\b|monologue', ['stage']), ('audio drama', r'radio drama|voice act|podcast', ['studio', 'desk']),
         ('documentary', r'documentar', ['camera']), ('animation', r'animat', ['desk']), ('feature film', r'feature', ['set', 'camera']), ('comedy short', r'(?=.*comed)(?=.*short)', ['actor', 'set']), ('horror short', r'(?=.*horror)(?=.*short)', ['set', 'actor']), ('short film', r'short|film|movie', ['camera', 'actor', 'set']), ('band', r'\bband\b', ['band', 'studio']), ('project', r'.', ['actor', 'stage'])]
@@ -63,7 +63,7 @@ def draft(x, day, s):
     find = ['On your phone: download Clubs, search “%s” and tap Apply.' % t, 'On the web: go to clubsapp.org and search the same name.', 'Have your own project? You can post it on Clubs for free too.', '*Comment CREATE and we’ll DM you the link.*']
     slides = [dict(type='cover', kicker=kick, pexels=ph[0], text=wrap(head.split(' Seeks ')[0]) + '\n' + wrap('Seeks ' + head.split(' Seeks ')[1] + '.', 24)), dict(type='intro', kicker=kick, text=intro), dict(type='photo', kicker='In their words', pexels=ph[1], text='“%s”' % q),
               dict(type='body', paras=['The project: %s\nLooking for: %s\nWhere: %s' % (t, join(low), where), '*Read the full post on Clubs before you apply.*']), dict(type='photo', kicker='How to apply', pexels=ph[2], text='The project is live on Clubs. _It’s free to apply, on your phone or on the web._'), dict(type='body', paras=find), dict(type='fixed', file='fixed-follow.jpg'), dict(type='fixed', file='fixed-download.jpg')]
-    return dict(id='auto-' + x['id'], title=head, when=day.isoformat() + 'T' + WHEN, caption=caption(head, a, kind, pl, low, where, q, t, city, kick), slides=slides)
+    return dict(id='auto-' + x['id'], title=head, kick=kick, when=day.isoformat() + 'T' + WHEN[kick == 'Casting call'], caption=caption(head, a, kind, pl, low, where, q, t, city, kick), slides=slides)
 
 
 def caption(head, a, kind, pl, low, where, q, t, city, kick):
@@ -90,11 +90,17 @@ def options(s, day):
 
 
 def main():
-    s = state.load(); day = (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
-    if any(q['style'] == 'carousel' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day for q in s['queue']): print('tomorrow already has a carousel'); return
-    o = options(s, day)
-    if not o: print('no project is good enough for a carousel, unseen photos left:', photos.left(s)); return
-    json.dump(o[0], open(os.path.join(OUT, o[0]['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print('draft', o[0]['title'])
+    """One casting call and one project post for tomorrow (or for the day given)."""
+    s = state.load(); day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
+    got = [(q.get('kick') or 'Casting call') == 'Casting call' for q in s['queue'] if q['style'] == 'carousel' and q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day]
+    for casting in (True, False):
+        name = 'casting call' if casting else 'project post'
+        if casting in got: print(name, 'is already there'); continue
+        o = [d for d in options(s, day) if (d['kick'] == 'Casting call') == casting]
+        if not o: print('no project is good enough for a %s, unseen photos left: %d' % (name, photos.left(s))); continue
+        d = o[0]; json.dump(d, open(os.path.join(OUT, d['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print(name, '|', d['title'], '|', d['slides'][2]['text'])
+        for x in d['slides']: x.get('pexels') and photos.take(s, x['pexels'], day)                       # drafts.py writes this down for good
+        s['queue'].append(dict(id='car-' + d['id'], style='carousel', status='new', title=d['title'], kick=d['kick'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).isoformat()))
 
 
 if __name__ == '__main__': main()

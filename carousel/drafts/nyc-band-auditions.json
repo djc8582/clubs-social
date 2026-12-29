@@ -1,7 +1,7 @@
 {
  "id": "nyc-band-auditions",
  "title": "New NYC Band Seeks Drums, Bass, Keys and Guitar",
- "when": "2026-12-31T14:30",
+ "when": "2026-12-31T17:00",
  "caption": "New NYC band seeks drums, bass, keys and guitar, and it wants to play every genre. Here’s how to audition.\n\nA New York singer is building a band that can go from soul and R&B to rock, pop, jazz and country. The plan is regular rehearsals, and playing more than one instrument is a big plus. Send a clip of your playing when you apply.\n\nTo apply, search “NYC Band Auditions” on Clubs. It’s free in the app or on the web at clubsapp.org.\n\nClubs is a creative collaboration app where you post your band, album, film or series, review everyone who swipes in, and build your team in one place. Posting your own project is free too.\n\nComment CREATE and we’ll DM you the link to the project.\nSave this if you get bored playing one style.\n\n#nycmusicians #joinaband #nycdrummer #bassplayer #auditions",
  "slides": [
   {
@@ -52,5 +52,6 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ]
+ ],
+ "kick": "Auditions"
 }

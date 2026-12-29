@@ -55,10 +55,10 @@ def wait(acct, cid):
     raise IG('Instagram is still working on the slides')
 
 
-def carousel(acct, urls, caption):
-    """A normal post for followers. Only ever called after someone taps Post. -> container, ready to publish"""
+def carousel(acct, urls, caption, collab=None):
+    """A normal post for followers. collab: an account that is invited as co-author (it has to accept in the app). -> container, ready to publish"""
     uid = me(acct)['user_id']; kids = [wait(acct, call(acct, uid + '/media', dict(image_url=u, is_carousel_item='true'))['id']) for u in urls]
-    return uid, wait(acct, call(acct, uid + '/media', dict(media_type='CAROUSEL', children=','.join(kids), caption=caption))['id'])
+    return uid, wait(acct, call(acct, uid + '/media', dict(media_type='CAROUSEL', children=','.join(kids), caption=caption, **({'collaborators': json.dumps([collab])} if collab else {})))['id'])
 
 
 def publish(acct, uid, cid):

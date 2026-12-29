@@ -1,7 +1,7 @@
 """Every photo is used once, ever, on any account. state['photos'] = {pexels number: day it was given out}.
 photos.json holds only photos somebody has looked at (tools/look.txt draws contact sheets)."""
 import datetime as dt, json, os
-HERE = os.path.dirname(os.path.abspath(__file__)); LOW = 14
+HERE = os.path.dirname(os.path.abspath(__file__)); LOW = 24
 SHOOT = {'689': 'theatre cast', '3379': 'warehouse', '80883': 'red set', '80896': 'red set', '80892': 'red set', '7088': 'wood studio', '5650': 'dark studio', '7586': 'neon singer', '1950': 'film street', '30693': 'blue man', '6621': 'cap', '1922': 'luna park'}    # same people or room
 
 
