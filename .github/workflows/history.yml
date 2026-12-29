@@ -1,0 +1,14 @@
+name: history
+on:
+  workflow_dispatch:
+  push:
+    paths: [bot/history.py]
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+        run: python3 bot/history.py
