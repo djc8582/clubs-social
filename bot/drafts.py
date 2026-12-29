@@ -5,6 +5,11 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE);
 NY = zoneinfo.ZoneInfo('America/New_York'); REPO = 'djc8582/clubs-social'; OUT = '/tmp/drafts'; run = lambda *a, **k: subprocess.run(a, check=True, **k)
 
 
+def photo(n, w, h):
+    try: return urllib.request.urlopen(urllib.request.Request('https://images.pexels.com/photos/%d/pexels-photo-%d.jpeg?auto=compress&cs=tinysrgb&w=%d&h=%d&fit=crop&dpr=1' % (n, n, w, h), headers={'User-Agent': 'Mozilla/5.0 (clubs-social)'}), timeout=60).read()
+    except OSError: return None
+
+
 def main():
     s = state.load(); have = {q['id'] for q in s['queue']}; shutil.rmtree(OUT, True)
     url = 'https://x-access-token:%s@github.com/%s' % (os.environ['GITHUB_TOKEN'], REPO)
@@ -16,7 +21,12 @@ def main():
         for x in d['slides']:
             if x.get('pexels'):
                 n = x.pop('pexels'); w, h = (1080, 1350) if x['type'] == 'cover' else (1080, 698); p = os.path.join(ROOT, 'carousel', 'drafts', 'px-%d-%d.jpg' % (n, h)); x['photo'] = os.path.basename(p)
-                if not os.path.exists(p): open(p, 'wb').write(urllib.request.urlopen(urllib.request.Request('https://images.pexels.com/photos/%d/pexels-photo-%d.jpeg?auto=compress&cs=tinysrgb&w=%d&h=%d&fit=crop&dpr=1' % (n, n, w, h), headers={'User-Agent': 'Mozilla/5.0 (clubs-social)'}), timeout=60).read())
+                if not os.path.exists(p):
+                    b = photo(n, w, h)
+                    if b is None:                                        # gone from Pexels: another photo of the same draft
+                        print('no photo', n); alt = next(k['pexels'] if 'pexels' in k else k['px'] for k in d['slides'] if (k.get('pexels') or k.get('px')) and photo(k.get('pexels') or k.get('px'), w, h)); b = photo(alt, w, h)
+                    open(p, 'wb').write(b)
+                x['px'] = n
         t = os.path.join(ROOT, 'carousel', 'drafts', '_job.json'); json.dump(d, open(t, 'w')); o = os.path.join(OUT, d['id']); shutil.rmtree(o, True)
         run(sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), t, o); os.remove(t); [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))

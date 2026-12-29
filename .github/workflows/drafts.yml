@@ -22,3 +22,4 @@ jobs:
           git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
           pip install -q playwright pillow
       - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py
+# photos that vanish are replaced
