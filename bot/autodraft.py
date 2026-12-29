@@ -8,17 +8,17 @@ KIND = [('music video', r'music video', ['camera', 'set']), ('web series', r'web
         ('documentary', r'documentar', ['camera']), ('animation', r'animat', ['desk']), ('feature film', r'feature', ['set', 'camera']), ('comedy short', r'(?=.*comed)(?=.*short)', ['actor', 'set']), ('horror short', r'(?=.*horror)(?=.*short)', ['set', 'actor']), ('short film', r'short|film|movie', ['camera', 'actor', 'set']), ('band', r'\bband\b', ['band', 'studio']), ('project', r'.', ['actor', 'stage'])]
 
 
-def wrap(s, n=20):
-    """Balanced lines for the cover, at most four."""
-    for w in range(n - 5, n + 9):
-        out, cur = [], ''
-        for k in s.split():
-            if cur and len(cur) + 1 + len(k) > w: out.append(cur); cur = k
-            else: cur = (cur + ' ' + k).strip()
-        out.append(cur)
-        if len(out) > 1 and len(out[-1]) < 8 and w < n + 2: continue      # no short word alone on the last line
-        if len(out) <= (3 if w < n else 4): return '\n'.join(out)
-    return s
+def even(k, n):
+    """The words k on n lines, as even as possible."""
+    if n == 1: return [' '.join(k)]
+    return min(([' '.join(k[:i])] + even(k[i:], n - 1) for i in range(1, len(k) - n + 2)), key=lambda x: (max(map(len, x)), -min(map(len, x))))
+
+
+def wrap(head, most=21):
+    """The cover headline: 'X' and 'Seeks Y' on their own lines when that fits in four, else one even block."""
+    a, b = head.split(' Seeks '); a, b = a.split(), ('Seeks ' + b + '.').split(); fit = lambda k: next((x for n in range(1, min(len(k), 4) + 1) for x in [even(k, n)] if max(map(len, x)) <= most), None); x, y = fit(a), fit(b)
+    if x and y and len(x) + len(y) <= 4: return '\n'.join(x + y)
+    z = fit(a + b); return '\n'.join(z) if z else None
 
 
 def join(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
@@ -53,7 +53,7 @@ def draft(x, day, s):
     city = {'New York': 'NYC', 'Los Angeles': 'LA', 'Online': 'Online'}.get(pl, pl); named = (not pick.has(r'\b(?:' + pick.CRAFT + r')', t) or pick.has(r'^(the|let.?s|a|an)\b', t)) and kind.split()[-1] not in t.lower(); cap = ' '.join(w if w.isupper() else w[:1].upper() + w[1:] for w in kind.split())
     head = ('%s %s ‘%s’' % (city, cap, t) if named else t if city and city.lower() in t.lower() else '%s %s' % (city, t)).strip() + ' Seeks ' + join([r if r in ('DPs',) else r.title() for r in ro[:2]]); q = quote(x)
     if not named and (len(t.split()) < 2 or re.search(r'(?<!s)s$', t) and not re.search(r'series$', t, re.I)): return None          # 'Bandmates Seeks' is not English
-    if not ro or not pl or len(head) > 84 or not q or (named and len(t) > 30) or any(re.sub(r's$', '', r.lower()) in t.lower() for r in ro): return None
+    if not ro or not pl or not wrap(head) or len(head) > 84 or not q or (named and len(t) > 30) or any(re.sub(r's$', '', r.lower()) in t.lower() for r in ro): return None
     where = 'online, from anywhere' if pl == 'Online' else ', '.join(k for k in (pl, x['format'].lower()) if k); a = 'An' if (kind if pl == 'Online' else kind)[0] in 'aeiou' else 'A'
     intro = ('%s %s%s is looking for %s. ' % (a, kind, ' you can join from anywhere' if pl == 'Online' else ' in ' + pl if pl else '', join(low))) + '_It’s open right now._'
     ph = []; music = kick == 'Auditions' or not set(ro) - pick.MUSIC
@@ -61,7 +61,7 @@ def draft(x, day, s):
         if photos.shoot(i) not in {photos.shoot(k) for k in ph}: ph.append(i)
     if len(ph) < 3: return None
     find = ['On your phone: download Clubs, search “%s” and tap Apply.' % t, 'On the web: go to clubsapp.org and search the same name.', 'Have your own project? You can post it on Clubs for free too.', '*Comment CREATE and we’ll DM you the link.*']
-    slides = [dict(type='cover', kicker=kick, pexels=ph[0], text=wrap(head.split(' Seeks ')[0]) + '\n' + wrap('Seeks ' + head.split(' Seeks ')[1] + '.', 24)), dict(type='intro', kicker=kick, text=intro), dict(type='photo', kicker='In their words', pexels=ph[1], text='“%s”' % q),
+    slides = [dict(type='cover', kicker=kick, pexels=ph[0], text=wrap(head)), dict(type='intro', kicker=kick, text=intro), dict(type='photo', kicker='In their words', pexels=ph[1], text='“%s”' % q),
               dict(type='body', paras=['The project: %s\nLooking for: %s\nWhere: %s' % (t, join(low), where), '*Read the full post on Clubs before you apply.*']), dict(type='photo', kicker='How to apply', pexels=ph[2], text='The project is live on Clubs. _It’s free to apply, on your phone or on the web._'), dict(type='body', paras=find), dict(type='fixed', file='fixed-follow.jpg'), dict(type='fixed', file='fixed-download.jpg')]
     return dict(id='auto-' + x['id'], title=head, kick=kick, when=day.isoformat() + 'T' + WHEN[kick == 'Casting call'], caption=caption(head, a, kind, pl, low, where, q, t, city, kick), slides=slides)
 
