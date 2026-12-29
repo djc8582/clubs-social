@@ -20,7 +20,7 @@ CSS = '''@font-face{font-family:F;src:url(%F/fraunces-latin-full-normal.woff2);f
 .t{font-family:F;font-variation-settings:"opsz" 36,"SOFT" 0,"WONK" 0;letter-spacing:-.02em;font-weight:450}
 .intro{font-size:56px;line-height:63.2px;left:64.5px;width:886px}.line{font-size:58.4px;line-height:66.4px;left:63px;width:884px;color:#fff;font-weight:400;letter-spacing:-.009em}
 .body{font-size:41px;line-height:48.5px;left:75.5px;width:908px;letter-spacing:-.019em;font-weight:420}.body p{margin-bottom:50.4px}.body b{font-weight:700;font-size:40.3px;letter-spacing:-.009em}
-.logo{display:flex;align-items:center;gap:12px;font:400 42px/1 P;letter-spacing:-.045em}.logo img{height:38px}
+.logo{display:flex;align-items:center;gap:12px;font:400 42px/1 P;letter-spacing:-.045em}.logo img{height:38px;width:171px}
 .h{left:58px;top:836px;width:960px;color:#fff;font:600 104px/101.5px H;font-stretch:87%;letter-spacing:-.035em;text-shadow:0 2px 7px rgba(0,0,0,.45)}
 /* covers say just the word Clubs, no clover, like the live posts */
 .w{right:82px;top:62px;color:#fff;font:530 59px/1 H;font-stretch:87%;letter-spacing:-.025em;text-shadow:0 1px 5px rgba(0,0,0,.35)}'''.replace('%F', F)
@@ -28,14 +28,14 @@ CSS = '''@font-face{font-family:F;src:url(%F/fraunces-latin-full-normal.woff2);f
 def rich(s):
     s = html.escape(s, quote=False)
     return re.sub(r'_(.+?)_', r'<i>\1</i>', re.sub(r'\*(.+?)\*', r'<b>\1</b>', s)).replace('\n', '<br>')
-LOGO = f'<img src="{A}/clubs-wordmark-black.png">'
+LOGO = f'<img src="{A}/clubs-caps-black.png">'
 def UP(d): return max(0, d['text'].count('\n') - 3) * 101          # a fifth line pushes the headline up
 def slide(d, base):
     t, k = d['type'], html.escape(d.get('kicker', '')); ph = (base / d['photo']).resolve().as_uri() if d.get('photo') else ''
     if t == 'cover': b = f'''<div class=abs style="inset:0;background:#000 url({ph}) center/cover"></div><div class=abs style="inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0,rgba(0,0,0,0) 18%,rgba(0,0,0,0) 42%,rgba(8,8,12,.72) 63%,rgba(8,8,12,.95) 100%)"></div><div class="abs w">Clubs</div><div class="abs k" style="left:61px;top:{777 - UP(d)}px;letter-spacing:8.6px;color:#fff">{k}</div><div class="abs h" style="top:{836 - UP(d)}px">{rich(d['text'])}</div>'''
-    elif t == 'intro': b = f'''<div class="abs k" style="left:71px;top:75px">{k}</div><div class=abs style="left:73px;top:125px;width:934px;height:2px;background:#111"></div><div class="abs t intro" style="top:{d.get('top', 398)}px">{rich(d['text'])}</div><div class="abs logo" style="left:80px;top:1232px">{LOGO}</div><div class="abs k" style="right:103px;top:1246px;letter-spacing:.14em;font-size:20px">Swipe</div><svg class=abs style="left:981px;top:1248px" width=17 height=16 viewBox="0 0 17 16"><path d="M0 8h14M8.5 2.5 14.5 8l-6 5.5" fill=none stroke=#111 stroke-width=2.6 /></svg>'''
+    elif t == 'intro': b = f'''<div class="abs k" style="left:71px;top:75px">{k}</div><div class=abs style="left:73px;top:125px;width:934px;height:2px;background:#111"></div><div class="abs t intro" style="top:{d.get('top', 398)}px">{rich(d['text'])}</div><div class="abs logo" style="left:77px;top:1233px">{LOGO}</div><div class="abs k" style="right:103px;top:1246px;letter-spacing:.14em;font-size:20px">Swipe</div><svg class=abs style="left:981px;top:1248px" width=17 height=16 viewBox="0 0 17 16"><path d="M0 8h14M8.5 2.5 14.5 8l-6 5.5" fill=none stroke=#111 stroke-width=2.6 /></svg>'''
     elif t == 'photo': b = f'''<div class=abs style="inset:0;background:#141414"></div><div class=abs style="left:0;top:0;width:1080px;height:698px;background:url({ph}) center/cover"></div><div class="abs k" style="left:71px;top:786px;letter-spacing:9.75px;color:#fff">{k}</div><div class="abs t line" style="top:911px">{rich(d['text'])}</div>'''
-    elif t == 'body': b = f'''<div class="abs logo" style="left:460px;top:72px">{LOGO}</div><div class="abs t body" style="top:{d.get('top', 396)}px">{''.join('<p>' + rich(x) + '</p>' for x in d['paras'])}</div>'''
+    elif t == 'body': b = f'''<div class="abs logo" style="left:457px;top:74px">{LOGO}</div><div class="abs t body" style="top:{d.get('top', 396)}px">{''.join('<p>' + rich(x) + '</p>' for x in d['paras'])}</div>'''
     else: sys.exit(f'unknown slide type: {t}')
     return f'<!doctype html><meta charset=utf8><style>{CSS}</style><body>{b}'
 def main(spec, out):

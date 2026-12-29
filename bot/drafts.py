@@ -1,7 +1,7 @@
 """Draws every carousel in carousel/drafts that has no slides yet, puts them on the `drafts` branch and lines them up for Telegram.
 A draft file: id, title (the Telegram line), when (New York time), caption, slides (photos by Pexels number)."""
 import datetime as dt, glob, hashlib, json, os, shutil, subprocess, sys, urllib.request, zoneinfo
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import images, state
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import images, photos, state
 NY = zoneinfo.ZoneInfo('America/New_York'); REPO = 'djc8582/clubs-social'; OUT = '/tmp/drafts'; run = lambda *a, **k: subprocess.run(a, check=True, **k)
 
 
@@ -21,6 +21,7 @@ def main():
         mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
         if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
         if d['id'] in have and d['id'] not in redo and (d['id'] not in soon or os.path.exists(mf) and open(mf).read() == mark): continue      # a queued one is redrawn when its look changes, never within an hour of posting
+        day = dt.datetime.fromisoformat(d['when']).date() if d.get('when') else dt.date.today()
         try:
             for x in d['slides']:
                 if x.get('ai'):
@@ -33,16 +34,16 @@ def main():
                 n = x.pop('pexels'); w, h = (1080, 1350) if x['type'] == 'cover' else (1080, 698); p = os.path.join(ROOT, 'carousel', 'drafts', 'px-%d-%d.jpg' % (n, h)); x['photo'] = os.path.basename(p)
                 if not os.path.exists(p):
                     b = photo(n, w, h)
-                    if b is None:                                        # gone from Pexels: another photo of the same draft
-                        print('no photo', n); alt = next(k['pexels'] if 'pexels' in k else k['px'] for k in d['slides'] if (k.get('pexels') or k.get('px')) and photo(k.get('pexels') or k.get('px'), w, h)); b = photo(alt, w, h)
+                    if b is None:                                        # gone from Pexels: another one nobody has seen
+                        print('no photo', n); mine = {k.get('pexels') or k.get('px') for k in d['slides']}; alt, b = next((i, b) for i in photos.free(s, ['set', 'camera', 'stage', 'actor', 'band'], day) if i not in mine for b in [photo(i, w, h)] if b); n = alt; p = os.path.join(ROOT, 'carousel', 'drafts', 'px-%d-%d.jpg' % (n, h)); x['photo'] = os.path.basename(p)
                     open(p, 'wb').write(b)
-                x['px'] = n
+                x['px'] = n; photos.take(s, n, day)
         t = os.path.join(ROOT, 'carousel', 'drafts', '_job.json'); json.dump(d, open(t, 'w')); o = os.path.join(OUT, d['id']); shutil.rmtree(o, True)
         run(sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), t, o); os.remove(t); [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
         drawn = True; open(os.path.join(o, 'mark.txt'), 'w').write(mark)
         if d.get('hold'): print('drawn for a look only', d['id']); continue
-        new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], cover=d['slides'][0].get('px'), page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
+        new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], kick=d['slides'][0].get('kicker'), page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
                         caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting' if d.get('draft') else 'new')); print('drawn', d['id'], len(js))
     if not drawn and not os.path.isdir(os.path.join(OUT, 'ai')): return
     if not subprocess.run(['git', '-C', OUT, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip(): print('nothing new'); return

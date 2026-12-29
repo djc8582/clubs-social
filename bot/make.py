@@ -3,7 +3,7 @@
 import datetime as dt, json, os, random, re, subprocess, sys, urllib.request, zoneinfo
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import pick, state, tg
+import photos, pick, state, tg
 NY = zoneinfo.ZoneInfo('America/New_York'); MEDIA = os.path.join(ROOT, 'media'); RAW = 'https://raw.githubusercontent.com/djc8582/clubs-social/'
 SLOTS = {'nickbenakcasting': [(12, 0), (18, 0)], 'clubs.create': [(13, 0), (20, 0)]}
 WORD = ['no', 'one', 'two', 'three', 'four', 'five']
@@ -14,17 +14,16 @@ ART = [('mic', r'stand-?up|comedian|skit|improv'), ('tv', r'sketch|series|sitcom
 def log(*a): print(*a, flush=True)
 
 
-def photo(kinds, seed):
-    ids = json.load(open(os.path.join(HERE, 'photos.json'))); pool = [i for k in kinds for i in ids.get(k, [])]; r = random.Random(seed); r.shuffle(pool)
-    for i in pool:
+def photo(kinds, s, day):
+    """A background nobody has seen yet. When none is left the reel is plain dark, never a repeat."""
+    for i in photos.free(s, kinds + ['actor', 'set', 'camera', 'stage', 'city'], day):
         p = os.path.join(ROOT, 'casting-list', 'p%d.jpg' % i)
-        if os.path.exists(p): return os.path.basename(p)
         try:
             q = urllib.request.Request('https://images.pexels.com/photos/%d/pexels-photo-%d.jpeg?auto=compress&cs=tinysrgb&w=1080&h=1920&fit=crop' % (i, i), headers={'User-Agent': 'Mozilla/5.0 (clubs-social)'})
             b = urllib.request.urlopen(q, timeout=60).read()
-            if len(b) > 20000: open(p, 'wb').write(b); return os.path.basename(p)
+            if len(b) > 20000: open(p, 'wb').write(b); photos.take(s, i, day); return os.path.basename(p)
         except Exception as e: log('photo', i, type(e).__name__)
-    return 'desk.jpg' if 'desk' in kinds else 'actor.jpg'
+    return 'none.jpg'
 
 
 def spot(x): return 'Online' if x['place'] == 'Online' else ', '.join(k for k in (x['place'], x['format'].lower() if x['place'] else x['format']) if k)
@@ -57,17 +56,17 @@ def caption(t, items):
     return '%s open on Clubs right now:\n\n%s\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n%s' % (head, b, t['tags'])
 
 
-def render(style, topic, items, out, day):
+def render(style, topic, items, out, day, s):
     t = pick.TOPICS[topic]; n = len(items); os.makedirs(MEDIA, exist_ok=True); tmp = os.path.join(ROOT, 'casting-list' if style == 'list' else 'casting-ps2', 'job.json')
     if style == 'dealer':
         a, b = t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[:2], t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
         for i, x in enumerate(items):
-            s = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, s)] + ['clap', 'reel', 'script', 'cam', 'mask', 'tv', 'wave', 'vinyl', 'drum', 'guitar', 'mic']; art = next(k for k in c if k not in seen); seen.append(art)
+            low = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, low)] + ['clap', 'reel', 'script', 'cam', 'mask', 'tv', 'wave', 'vinyl', 'drum', 'guitar', 'mic']; art = next(k for k in c if k not in seen); seen.append(art)
             its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'] or 'Clubs', format=x['format'], art=art, pal=i + day.toordinal() % 6))
         json.dump(dict(title=[' '.join(a), b], tag=t['short'].format(n='').strip().upper(), items=its), open(tmp, 'w')); vd = os.path.join(ROOT, 'media', 'voice'); voice(lines(t, items, '%s%s' % (day, topic)), vd)
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-ps2', 'render.py'), tmp, vd, out], check=True)
     else:
-        json.dump(dict(slug='x', headline=t['head'], short=t['short'], date=day.strftime('%b ') + str(day.day), photo=photo(t['photo'], '%s%s' % (day, topic)), items=[dict(id=x['id'], title=x['title'], needs=x['needs'], where=spot(x)) for x in items]), open(tmp, 'w'))
+        json.dump(dict(slug='x', headline=t['head'], short=t['short'], date=day.strftime('%b ') + str(day.day), photo=photo(t['photo'], s, day), items=[dict(id=x['id'], title=x['title'], needs=x['needs'], where=spot(x)) for x in items]), open(tmp, 'w'))
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-list', 'render.py'), tmp, out], check=True)
     assert os.path.getsize(out) > 400000
 
@@ -85,12 +84,12 @@ def main():
         if not c: notes.append('There weren’t enough good open projects for another casting reel on %s.' % ds); continue
         topic, items = c; ids = sorted(x['id'] for x in items); done.append(topic)
         qid = '%s-%s-%d%s' % (ds, topic, i, 'b' if any(q['id'] == '%s-%s-%d' % (ds, topic, i) for q in s['queue']) else ''); out = os.path.join(MEDIA, qid + '.mp4')
-        try: render(style, topic, items, out, day)
+        try: render(style, topic, items, out, day, s)
         except Exception as e:
             if style != 'dealer': raise
             import eleven
             if not isinstance(e, eleven.Unavailable): raise
-            log('no voice:', e); notes.append('The dealer’s voice was over its limit, so %s gets a list instead.' % ds); style = 'list'; render(style, topic, items, out, day)
+            log('no voice:', e); notes.append('The dealer’s voice was over its limit, so %s gets a list instead.' % ds); style = 'list'; render(style, topic, items, out, day, s)
         taken |= set(ids); s['topics'][topic] = ds; s['used'].update({k: ds for k in ids}); log('made', qid, style, [x['title'] for x in items])
         s['queue'].append(dict(id=qid, account='nickbenakcasting', style=style, topic=topic, ids=ids, slot=slot('nickbenakcasting', i, day), url=RAW + 'media/%s.mp4' % qid, caption=caption(pick.TOPICS[topic], items), status='new'))
     st = json.load(open(os.path.join(HERE, 'stories.json'))); done = {q['id'] for q in s['queue']} | set(s.get('stories_done', [])); left = [x for x in st if x['id'] not in done]

@@ -4,7 +4,7 @@ reminded to add the audio. A carousel with status 'waiting' is a draft instead: 
 When something goes wrong the run fails, and GitHub mails the owner."""
 import datetime as dt, os, sys, tempfile, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import ig, state, tg
+import ig, photos, state, tg
 LATE = dt.timedelta(hours=3)
 
 
@@ -75,6 +75,7 @@ def main():
         except (RuntimeError, OSError) as e: print(e)                         # Telegram being down must not stop the posts
     bad = post(s); today = dt.date.today(); age = (today - dt.date.fromisoformat(s['keys_made'])).days
     if age >= 50 and age % 3 == 2 and s.get('warned') != today.isoformat(): s['warned'] = today.isoformat(); bad.append('The Instagram keys are %d days old and stop at about 60: make new ones' % age)
+    if photos.left(s) < photos.LOW and today.toordinal() % 3 == 0 and s.get('low') != today.isoformat(): s['low'] = today.isoformat(); bad.append('Only %d unseen photos are left: add more to bot/photos.json' % photos.left(s))
     if repr(s) != before: state.save(s, True, 'state')
     if bad: sys.exit('\n'.join(bad))
 
