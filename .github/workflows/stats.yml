@@ -1,0 +1,23 @@
+name: stats
+# Numbers and comments for the dashboard. Only reads. tick.py starts it about every 20 minutes.
+on:
+  workflow_dispatch:
+  push:
+    paths: [bot/stats.py, .github/workflows/stats.yml]
+permissions:
+  contents: write
+concurrency: stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+      IG_TOKEN_NICKBENAKCASTING: ${{ secrets.IG_TOKEN_NICKBENAKCASTING }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          mkdir -p /tmp/s && python3 -u bot/stats.py /tmp/s/clubs.json
+          cd /tmp/s && git init -q -b stats && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm stats
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" stats

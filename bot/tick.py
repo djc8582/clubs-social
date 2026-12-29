@@ -2,7 +2,7 @@
 Trial reels post by themselves and the group gets a copy. Casting carousels post by themselves too, and the group is
 reminded to add the audio. A carousel with status 'waiting' is a draft instead: one line with a Post button, nothing posts until it is tapped. /pause and /resume are obeyed silently.
 When something goes wrong the run fails, and GitHub mails the owner."""
-import datetime as dt, os, sys, tempfile, urllib.request
+import datetime as dt, os, subprocess, sys, tempfile, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import ig, photos, state, tg
 LATE = dt.timedelta(hours=3)
@@ -78,6 +78,8 @@ def main():
     if age >= 50 and age % 3 == 2 and s.get('warned') != today.isoformat(): s['warned'] = today.isoformat(); bad.append('The Instagram keys are %d days old and stop at about 60: make new ones' % age)
     if photos.left(s) < photos.LOW and today.toordinal() % 3 == 0 and s.get('low') != today.isoformat(): s['low'] = today.isoformat(); bad.append('Only %d unseen photos are left: add more to bot/photos.json' % photos.left(s))
     if repr(s) != before: state.save(s, True, 'state')
+    f = '/tmp/stats-started'                                                 # the dashboard's numbers, every 20 minutes
+    if os.environ.get('GH_TOKEN') and (not os.path.exists(f) or time.time() - os.path.getmtime(f) > 1200): open(f, 'w').close(); subprocess.run(['gh', 'workflow', 'run', 'stats.yml', '--ref', 'main'], capture_output=True)
     if bad: sys.exit('\n'.join(bad))
 
 
