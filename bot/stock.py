@@ -22,6 +22,7 @@ The headline goes over its lower 40%% later. Judge like a tough art director who
 JSON:
 "level": 0-10, would it sit in that grid as one of the BEST covers (9: yes, better than most of them; 7: fits without being noticed as weaker; 5: ordinary stock photo; 3: dull, cluttered or posed)
 "fit": 0-10, does the place, mood or subject suit the headline (8: right place or clearly the right mood; 5: neutral; 2: wrong place or wrong mood)
+"direct": 0-10, does the photo itself show what the headline is about: its subject, its activity or the exact place it names (9: a subway train for a subway film, Radio City at night for a New York band; 4: only the mood or the state fits, like a flamingo for a Florida comedy group or a man on stairs for a boxing film)
 "upper": 0-10, is there something strong in the upper 60%% of the picture
 "wrong": a real problem only: a famous face, a film character, a wrong city that people would recognise, big readable words or a brand that take over, a watermark, looks AI-made, blurry. Else ""
 "sees": the photo in one sentence'''
@@ -36,7 +37,23 @@ def bar(path, headline):
     from PIL import Image
     pic = lambda p, side: (lambda im, b: (im.thumbnail((side, side)), im.save(b, 'JPEG', quality=88), {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()}})[2])(Image.open(p).convert('RGB'), io.BytesIO())
     v = post.ask([{'role': 'user', 'content': [{'type': 'text', 'text': BAR % headline}, pic(os.path.join(HERE, 'bar.jpg'), 1500), pic(path, 900)]}]); l, f, u, w = cover.num(v.get('level')), cover.num(v.get('fit')), cover.num(v.get('upper')), str(v.get('wrong') or '').strip()
-    return l >= 7 and f >= 7 and 2 * l + f + u >= 29 and not w, 2 * l + f + u - 6 * bool(w), 'level %d, fit %d, upper %d%s | %s' % (l, f, u, ', wrong: ' + w if w else '', v.get('sees', ''))
+    dr = cover.num(v.get('direct')); return l >= 7 and f >= 7 and dr >= 8 and 2 * l + f + u >= 29 and not w, 2 * l + f + u + dr - 6 * bool(w), 'level %d, fit %d, direct %d, upper %d%s | %s' % (l, f, dr, u, ', wrong: ' + w if w else '', v.get('sees', ''))
+
+
+SCENES = '''You are the director of photography of a good independent film. Write 3 different single images for the cover of this post, best first.
+HEADLINE: %s
+FACTS: %s
+Each is 35 to 55 words, literal and specific: who, doing what, where, what light and colour. It shows the subject of the headline directly (the boxer, the band, the city), in one real place, with ONE clear idea you understand in a second. A comedy has a quiet visual joke played completely straight. A named city or state is recognisable.
+Good ones we used: "A skinny boxer in a robe too big for him throws a clumsy jab on an empty New York rooftop at night; one lamp throws his shadow on the brick wall behind him, gigantic, like a champion." / "A person in a cheap baggy alligator costume, holding a briefcase, waits alone at a bus stop on a palm-lined Florida road at sunset." / "A man in a rumpled suit sits at a small kitchen table with a coffee in the middle of an empty New York avenue at dawn." / "A singer with a guitar as a black silhouette against blazing red light and smoke in a tiny packed basement club."
+Do not copy these. No cameras, film crews, scripts or rehearsals unless the post is about them. Never famous people, film characters, logos or readable text.
+JSON: "scenes": [3 strings]'''
+
+
+def made(headline, facts, s, day):
+    """-> the scene of an AI cover that passed, or None. One picture at a time, three at most (about 5 cents each)."""
+    for sc in post.ask([{'role': 'user', 'content': SCENES % (headline, facts)}])['scenes'][:3]:
+        p = images.make(sc, 'cover', images.NEW, s, day, FILM); ok, pts, why = bar(p, headline); print('AI cover', 'PASS' if ok else 'no', why, '|', sc[:140], flush=True)
+        if ok: return dict(ai=sc, look='film')
 
 
 def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()

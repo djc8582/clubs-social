@@ -1,7 +1,7 @@
 """Draws every carousel in carousel/drafts that has no slides yet, puts them on the `drafts` branch and lines them up for Telegram.
 A draft file: id, title (the Telegram line), when (New York time), caption, slides (photos by Pexels number)."""
 import datetime as dt, glob, hashlib, json, os, shutil, subprocess, sys, urllib.request, zoneinfo
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import cover, images, photos, state
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import cover, images, photos, state, stock
 NY = zoneinfo.ZoneInfo('America/New_York'); REPO = 'djc8582/clubs-social'; OUT = '/tmp/drafts'; run = lambda *a, **k: subprocess.run(a, check=True, **k)
 
 
@@ -37,13 +37,13 @@ def main():
             for x in d['slides']:
                 if x.get('img'): x['photo'] = os.path.join(OUT, 'ai', x['img']); x['ai'] = ''; continue        # a finished picture, picked by hand
                 if x.get('ai'):
-                    raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat(), cover.LOOK if x.get('look') else None)
+                    raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat(), stock.FILM if x.get('look') == 'film' else cover.LOOK if x.get('look') else None)
                     from PIL import Image
                     x['photo'] = raw.replace('.jpg', '-fill.jpg').replace(os.path.join(OUT, 'ai'), '/tmp'); im = Image.open(raw); (im if x['type'] == 'cover' else images.fill(im)).resize(im.size, Image.LANCZOS).save(x['photo'], quality=95)
         except images.NoImage as e: print('SKIPPED', d['id'], e); continue
         for x in d['slides']:
             if x.get('commons'):                                             # a free photo from Wikimedia Commons, credited in the caption
-                import stock, tempfile
+                import tempfile
                 x['photo'] = stock.fetch(x['commons'], x['type'] == 'cover', tempfile.mkdtemp()); photos.take(s, x['commons']['id'], day)
             if x.get('pexels'):
                 n = x.pop('pexels'); w, h = (1080, 1350) if x['type'] == 'cover' else (1080, 698); p = os.path.join(ROOT, 'carousel', 'drafts', 'px-%d-%d.jpg' % (n, h)); x['photo'] = os.path.basename(p)
