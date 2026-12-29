@@ -22,7 +22,7 @@ NYC Existential Short seeks actors. Here’s how to apply.
 
 
 
-In their words: “I write a lot of semi-comedic Existential diatribes.” The team is looking for actors, and it’s based in NYC, part of it online. Full details are on the project page.
+In their words: “I want to cast a couple of friends and we can create a 5 minute short over a weekend.” The team is looking for actors, and it’s based in NYC, part of it online. Full details are on the project page.
 
 
 
