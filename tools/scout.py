@@ -9,6 +9,7 @@ for name, w in want.items():
         try: r = json.loads(get('https://api.openverse.org/v1/images/?' + urllib.parse.urlencode(dict(q=q, license='cc0,pdm', page_size=20))))['results']
         except Exception as e: print('search failed', q, e); continue
         print(q, len(r)); c += [('o:' + x['id'][:8], x['url'], x['foreign_landing_url']) for x in r if min(x.get('width') or 0, x.get('height') or 0) >= 1000]
+    for q in w.get('pexels', []): import sys; sys.path.insert(0, 'bot'); import stock; c += [('%d' % i, 'https://images.pexels.com/photos/%d/pexels-photo-%d.jpeg?auto=compress&cs=tinysrgb&w=900' % (i, i), 'https://www.pexels.com/photo/%d/' % i) for i in stock.pexels(q)]
     ok = []
     for k, u, page in c:
         try: ok.append((k, Image.open(io.BytesIO(get(u))).convert('RGB'))); keep[k] = [u, page, ok[-1][1].size]

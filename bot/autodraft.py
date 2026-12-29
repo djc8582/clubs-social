@@ -111,6 +111,7 @@ def written(d):
         if r.returncode == 0:                                                      # then pictures of its own, judged; without good ones the next project gets its turn
             s = state.load(); used = AI.setdefault('used', set(s.get('photos', {}))); mine = set(used); music = f['kicker'] == 'Musicians'      # real photos first, AI only when no real cover fits
             p = stock.pictures(f['headline'], f['about'], mine, photos.free(s, ['band', 'studio'] if music else ['actor', 'set', 'stage', 'camera'], dt.date.today()))
+            if p and p[0] is None and AI.get('real'): print('no real photo shows it directly, next project'); return None
             if p and p[0] is None: print('no real photo shows it directly, making the cover'); p[0] = stock.made(f['headline'], f['about'], AI, dt.datetime.now(dt.timezone.utc).date().isoformat())
             if p and p[0]: used |= mine; return stock.apply(dict(d, title=f['headline'], caption=cap, slides=slides, kick='Casting call' if f['kicker'] == 'Casting' else 'Crew call' if f['kicker'] == 'Crew' else 'Auditions' if f['kicker'] == 'Musicians' else 'Open call'), p)
             return None
@@ -131,7 +132,8 @@ def main():
             a = [d for d in options(s, day, limit) if d['id'][5:] not in {q['id'][9:] for q in s['queue']}]; o += [d for k in ([casting] if casting is False else [True, False]) for d in a if (d['kick'] == 'Casting call') == k and d['id'] not in [e['id'] for e in o]]
             if o: break
         if not o: print('no project is good enough for a %s, unseen photos left: %d' % (name, photos.left(s))); continue
-        d = next((k for k in (safe(k) for k in o[:6]) if k), None)
+        AI['real'] = True; d = next((k for k in (safe(k) for k in o[:6]) if k), None)          # real photos, so no AI label; an AI cover only when none of them has one
+        if not d: AI['real'] = False; d = next((k for k in (safe(k) for k in o[:3]) if k), None)
         if not d: print('none of the projects could be written like our posts for a', name); missing.append(name); continue
         d['when'] = '%sT%s' % (day.isoformat(), WHEN[casting]); json.dump(d, open(os.path.join(OUT, d['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print(name, '|', d['title'])
         s['queue'].append(dict(id='car-' + d['id'], style='carousel', status='new', title=d['title'], kick=d['kick'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).isoformat()))

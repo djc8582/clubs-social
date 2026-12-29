@@ -9,6 +9,8 @@ jobs:
   scout:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow && python3 -u tools/scout.py
