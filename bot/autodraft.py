@@ -124,7 +124,7 @@ def main():
     s = state.load(); AI['ai'] = dict(s.get('ai', {})); day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
     got = [dt.datetime.fromisoformat(q['slot']).astimezone(NY).strftime('%H:%M') for q in s['queue'] if q['style'] == 'carousel' and q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day]
     missing = []
-    for casting in (True, False):
+    for casting in (True,):                                                 # one call a day; 5 PM belongs to the culture post
         name = 'casting call' if casting else 'project post'
         if WHEN[casting] in got: print(name, 'is already there'); continue
         o = []                                                               # recent projects only: two weeks, three at the very most; without a fresh casting call the slot gets a project post
