@@ -16,7 +16,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "The Russo Brothers\nMaxed Out Credit\nCards. Doomsday\nHas Made $600M.",
-   "img": "1a6c7908e76fc6a6.jpg"
+   "photo_given": true
   },
   {
    "type": "intro",
@@ -27,7 +27,7 @@
    "type": "photo",
    "kicker": "The credit cards",
    "text": "They shot their first film on plastic. _It took three years._",
-   "ai": "A cramped apartment room at night in the 1990s turned into an editing room: a young man seen from behind leans over a big old flatbed film editing table, both hands on a strip of film held up to a bare bulb. Dozens of film strips hang around him like curtains, snow falling outside the window."
+   "pexels": 10972839
   },
   {
    "type": "body",
@@ -42,7 +42,7 @@
    "type": "photo",
    "kicker": "The festival",
    "text": "They brought about 50 relatives _to Slamdance._",
-   "ai": "A crowd of a few dozen people in big winter coats, seen from behind, fills a narrow snowy mountain main street at night, walking toward one small glowing old movie theater. String lights, breath in the air, fresh snow. The marquee is blank and bright."
+   "pexels": 6338515
   },
   {
    "type": "body",
@@ -57,7 +57,7 @@
    "type": "photo",
    "kicker": "The phone call",
    "text": "Soderbergh called a week later. _They were still in debt._",
-   "ai": "A lone figure in silhouette talks on an old wall phone in a dark apartment hallway, cord stretched, warm light from one open door falling across the floor. A film reel leans against the wall. 1990s."
+   "pexels": 7991579
   },
   {
    "type": "body",
@@ -72,7 +72,7 @@
    "type": "photo",
    "kicker": "The record",
    "text": "One shelved movie. _One person who saw it._",
-   "ai": "A huge excited crowd in winter coats, seen from behind and above, surges toward the glowing glass doors of a grand movie theater on a snowy city night. People jump, hug and hold up phones, breath steaming, red carpet light spilling over the snow. The marquee is bright and blank."
+   "pexels": 7991480
   },
   {
    "type": "body",
