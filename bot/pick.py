@@ -133,7 +133,7 @@ def blocked(x, today):
     s = x['title'] + ' . ' + x['about']; n = title(x['title']); w = n.split()
     if not 0 <= (today - dt.date.fromisoformat(x['posted'])).days <= WIDE: return 'age'
     if has(NEVER, s): return 'never'
-    if x['id'] in ('wfk1plj8',): return 'title is a name'
+    if len(w) == 1: return 'title is a name'                          # one word says nothing on a card, and it is often somebody's name
     if past(x, today): return 'date has passed'
     if len(x['about']) < 25 or not x['tags']: return 'empty'
     if not 5 <= len(n) <= 44 or has(r'^test\b|\btest$|\d\d ?- ?\d\d|\[', n): return 'title'
