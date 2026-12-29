@@ -1,0 +1,28 @@
+name: story voice
+# Reads new story scripts (stories/lines.json) with the Clubs voice, inside the same daily limit as everything else.
+on:
+  workflow_dispatch:
+  push:
+    paths: [stories/lines.json]
+permissions:
+  contents: write
+concurrency: voice
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; pip install -q numpy scipy
+          git config --global user.name clubs-social; git config --global user.email clubs-social@users.noreply.github.com
+          python3 -u - <<'P'
+          import json, os, sys
+          sys.path.insert(0, 'bot'); import make
+          for v, ls in json.load(open('stories/lines.json')).items(): make.voice(ls, 'out/' + v)
+          P
+          cd out && git init -q -b story-voice && git add -A && git commit -qm "story voices" && git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY" story-voice
