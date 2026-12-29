@@ -173,7 +173,7 @@
    "status": "new",
    "kick": "Casting call",
    "collab": "nickbenakcasting",
-   "ai": false
+   "ai": true
   },
   {
    "id": "car-unexpected-roads",
@@ -239,7 +239,7 @@
    "status": "new",
    "kick": "Casting call",
    "collab": "nickbenakcasting",
-   "ai": false
+   "ai": true
   },
   {
    "ai": false,
@@ -288,7 +288,7 @@
    "status": "new"
   },
   {
-   "ai": false,
+   "ai": true,
    "id": "car-auto-kf23ntf6",
    "account": "clubs.create",
    "style": "carousel",
@@ -311,7 +311,7 @@
    "status": "new"
   },
   {
-   "ai": false,
+   "ai": true,
    "id": "car-auto-s77zhpku",
    "account": "clubs.create",
    "style": "carousel",
