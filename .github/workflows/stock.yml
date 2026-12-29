@@ -1,0 +1,29 @@
+name: stock
+# Real, free photos for the drafts named in carousel/stock.txt. The result goes to the `stock` branch to be looked at first. Nothing here posts.
+on:
+  push:
+    paths: [carousel/stock.txt]
+permissions:
+  contents: write
+concurrency: stock
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: python3 -u bot/stock.py $(cat carousel/stock.txt)
+      - run: |
+          mkdir -p /tmp/st && cp carousel/drafts/*.json /tmp/st/ && cd /tmp/st && python3 - <<'P'
+          import glob, json, os, sys
+          sys.path.insert(0, os.environ['GITHUB_WORKSPACE'] + '/bot'); import stock
+          for f in glob.glob('*.json'):
+              for i, x in enumerate(k for k in json.load(open(f))['slides'] if k['type'] in ('cover', 'photo')):
+                  c = x.get('pexels') or x.get('commons'); p = c and stock.fetch(c, i == 0, '/tmp'); p and os.rename(p, '%s-%d.jpg' % (f[:-5], i))
+          P
+          git init -q -b stock && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm stock
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" stock

@@ -42,6 +42,9 @@ def main():
                     x['photo'] = raw.replace('.jpg', '-fill.jpg').replace(os.path.join(OUT, 'ai'), '/tmp'); im = Image.open(raw); (im if x['type'] == 'cover' else images.fill(im)).resize(im.size, Image.LANCZOS).save(x['photo'], quality=95)
         except images.NoImage as e: print('SKIPPED', d['id'], e); continue
         for x in d['slides']:
+            if x.get('commons'):                                             # a free photo from Wikimedia Commons, credited in the caption
+                import stock, tempfile
+                x['photo'] = stock.fetch(x['commons'], x['type'] == 'cover', tempfile.mkdtemp()); photos.take(s, x['commons']['id'], day)
             if x.get('pexels'):
                 n = x.pop('pexels'); w, h = (1080, 1350) if x['type'] == 'cover' else (1080, 698); p = os.path.join(ROOT, 'carousel', 'drafts', 'px-%d-%d.jpg' % (n, h)); x['photo'] = os.path.basename(p)
                 if not os.path.exists(p):
