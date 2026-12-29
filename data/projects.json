@@ -1,5 +1,5 @@
 {
-"read": "2026-12-29T19:48",
+"read": "2026-12-29T19:59",
 "rows": [
 {
 "id": "knf379rk",
@@ -18,31 +18,7 @@
 ],
 "posted": "2026-12-29",
 "about": "What's up, I'm Sergio, a drummer whose heart is in beautiful, melodic music — the kind that gives you goosebumps.\nI'm looking for singers/musicians or a band making soft pop, R&B, acoustic, gospel/Christian ministry, Hip Hop, or melodic Spanish/English music — raw, authentic covers and originals with a catchy melody that people feel. Think bedroom/car acoustic covers, emotional vocals, songs sung like you mean it.\nMy style is complimenting the song, not playing over it — light touch when the vocal needs space, lift when the chorus hits. I'm also building drum-cover content online, so I'm serious about creating and posting consistently.\nNot looking for hardcore/punk/metal. If you're a singer with a beautiful voice, a band that needs a drummer who plays with feeling, or a ministry that needs one — let's talk. Volunteer/free is fine for ministry.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d6fef817-99af-4098-9819-fb6041aa3bf1/46e611ad-9600-4e45-8389-2edeede606b9.jpg?width=1200&resize=contain&quality=75"
-},
-{
-"id": "eujn5c1i",
-"title": "Fulvo",
-"place": "Chicago",
-"format": "In person",
-"tags": [],
-"posted": "2026-12-29",
-"about": "Furvito o rave",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7706ddec-ffa6-48ec-8ebf-d1273c7a31ba/2b6cd9bf-9864-4e66-b256-10de5b6a1845.jpg?width=1200&resize=contain&quality=75"
-},
-{
-"id": "poouwop6",
-"title": "Olivia",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"actor",
-"indie projects",
-"student projects"
-],
-"posted": "2026-12-28",
-"about": "Amateur actor (with a corporate job) looking to support student and indie projects.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a0e17825-d21c-4b2c-aefa-5f75f026a983/f661bddb-12c1-4aff-9bc6-497c56017ae6.jpg?width=1200&resize=contain&quality=75"
+"cover": ""
 },
 {
 "id": "9czgoafo",
@@ -56,7 +32,7 @@
 ],
 "posted": "2026-12-27",
 "about": "As I’m writing new scripts, would love to meet actors I could connect with in the future!",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/0be9059e-c496-4408-970d-5d36b25f42d9/65c607d3-6cca-4a51-bc8b-ff3e20468389.jpg?width=1200&resize=contain&quality=75"
+"cover": ""
 },
 {
 "id": "snuorhf1",
@@ -72,7 +48,7 @@
 ],
 "posted": "2026-12-27",
 "about": "Creating original cinematic characters through SFX makeup, prosthetics, and practical effects. Looking to collaborate with filmmakers and creative artists.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5a2e0865-19c1-4843-8281-fe1c4dee8a44/b64a4156-c832-4276-8890-9ef05efef33f.jpg?width=1200&resize=contain&quality=75"
+"cover": ""
 },
 {
 "id": "w4rr9cno",
@@ -87,24 +63,7 @@
 ],
 "posted": "2026-12-27",
 "about": "Let’s Chat About Broadway and Sip Matcha!",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/ce5b5d1d-b845-42ed-9ea5-1c070eb7a977/b1bafc34-f8fb-404a-a8ba-dba315b2ab8e.jpg?width=1200&resize=contain&quality=75"
-},
-{
-"id": "wfk1plj8",
-"title": "Jamahl",
-"place": "FAU",
-"format": "Hybrid",
-"tags": [
-"experimenting",
-"fau",
-"filmmakers",
-"short films",
-"voice actors",
-"voice-over"
-],
-"posted": "2026-12-26",
-"about": "Join me for a series of short voice-over film projects exploring different genres. Ideal for filmmakers and voice actors looking to experiment.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1399a474-cb3e-45e8-b70f-fe6bf79c5fa8/b07b55cc-4b5c-4806-b1c4-b8af5a75994f.jpg?width=1200&resize=contain&quality=75"
+"cover": ""
 },
 {
 "id": "11ab19bo",
@@ -120,21 +79,7 @@
 ],
 "posted": "2026-12-26",
 "about": "Creating a photo series capturing New York's fall landscapes. Join if you love exploring parks and hidden gems with your camera.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2bb14912-9735-4ece-a268-60ead6905030/f624c0cd-5cfd-4568-b95d-b13150f3d890.jpg?width=1200&resize=contain&quality=75"
-},
-{
-"id": "2w0qwo3q",
-"title": "Weekend Travel Blog Post",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"blog",
-"travel",
-"writing"
-],
-"posted": "2026-12-26",
-"about": "Join a group effort to write a travel blog post. Past travel stories and writing beginners are both welcome.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2b460af7-7fd4-4b36-b8b7-76ba64aafd28/b722f32f-3bb1-4c61-b223-6168f8ee1c7d.jpg?width=1200&resize=contain&quality=75"
+"cover": ""
 },
 {
 "id": "44izm58g",
@@ -198,23 +143,6 @@
 ],
 "posted": "2026-12-23",
 "about": "Spend a day capturing photos based on a surprise theme we reveal in the morning. Share the results by evening for a mini exhibition.",
-"cover": ""
-},
-{
-"id": "8vjf67ix",
-"title": "Screenplay Table Read Series",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"actors",
-"feedback",
-"remote",
-"screenplay",
-"table read",
-"writers"
-],
-"posted": "2026-12-22",
-"about": "A monthly remote table read of new scripts. Writers submit, actors perform, and everyone gives feedback. Join us to hone your craft.",
 "cover": ""
 },
 {
@@ -312,7 +240,7 @@
 ],
 "posted": "2026-12-16",
 "about": "Let's do a one-day photo challenge using pomegranates as the main subject. All photography enthusiasts encouraged to join.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/19933d4c-1d39-449c-b856-85fc8b109e99/bb05b3f8-a8a9-4def-8045-68f46e5499dc.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0ftwc51x",
@@ -1010,22 +938,6 @@
 ],
 "posted": "2026-12-01",
 "about": "Looking for someone good at screenwriting and marketing. I am an animator and specialize in horror.",
-"cover": ""
-},
-{
-"id": "wpko59s0",
-"title": "Christmas is in town",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"christmas",
-"music production",
-"pop",
-"songwriting",
-"youtube"
-],
-"posted": "2026-11-30",
-"about": "I'm looking for someone to make a nice Christmas pop song for my Christmas youtube project with lyrics in sync to the song to go along to it.",
 "cover": ""
 },
 {
@@ -2619,16 +2531,6 @@
 ],
 "posted": "2026-10-31",
 "about": "Join a TFP collective for monthly shoots where everyone trades skills and ideas. Perfect for creatives looking to expand portfolios and networks.",
-"cover": ""
-},
-{
-"id": "wsm3c87t",
-"title": "The Wildcard presents…",
-"place": "Anywhere",
-"format": "Online",
-"tags": [],
-"posted": "2026-10-31",
-"about": "WARNING! Material may not be suitable for all ages in the audience members, must be +21 and over to participate. Rated M for motherfucker…",
 "cover": ""
 },
 {
