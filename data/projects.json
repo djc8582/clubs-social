@@ -1,6 +1,20 @@
 {
-"read": "2026-12-29T00:10",
+"read": "2026-12-29T00:27",
 "rows": [
+{
+"id": "poouwop6",
+"title": "Olivia",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actor",
+"indie projects",
+"student projects"
+],
+"posted": "2026-12-28",
+"about": "Amateur actor (with a corporate job) looking to support student and indie projects.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a0e17825-d21c-4b2c-aefa-5f75f026a983/f661bddb-12c1-4aff-9bc6-497c56017ae6.jpg?width=1200&resize=contain&quality=75"
+},
 {
 "id": "9czgoafo",
 "title": "ISO Short Film Actors",
@@ -13,7 +27,7 @@
 ],
 "posted": "2026-12-27",
 "about": "As I’m writing new scripts, would love to meet actors I could connect with in the future!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/0be9059e-c496-4408-970d-5d36b25f42d9/65c607d3-6cca-4a51-bc8b-ff3e20468389.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "snuorhf1",
@@ -29,7 +43,7 @@
 ],
 "posted": "2026-12-27",
 "about": "Creating original cinematic characters through SFX makeup, prosthetics, and practical effects. Looking to collaborate with filmmakers and creative artists.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5a2e0865-19c1-4843-8281-fe1c4dee8a44/b64a4156-c832-4276-8890-9ef05efef33f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "w4rr9cno",
@@ -971,6 +985,22 @@
 "cover": ""
 },
 {
+"id": "sazm4t7f",
+"title": "Startup for live shows",
+"place": "Oxford",
+"format": "Hybrid",
+"tags": [
+"brainstorming",
+"creatives",
+"live shows",
+"startup",
+"writers"
+],
+"posted": "2026-12-01",
+"about": "A weekend brainstorm session on new concepts for live shows. Ideal for writers and creatives eager to explore fresh ideas.",
+"cover": ""
+},
+{
 "id": "qpesazsh",
 "title": "Horror Animation Short",
 "place": "Anywhere",
@@ -985,22 +1015,6 @@
 "posted": "2026-12-01",
 "about": "Looking for someone good at screenwriting and marketing. I am an animator and specialize in horror.",
 "cover": ""
-},
-{
-"id": "wpko59s0",
-"title": "Christmas is in town",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"christmas",
-"music production",
-"pop",
-"songwriting",
-"youtube"
-],
-"posted": "2026-11-30",
-"about": "I'm looking for someone to make a nice Christmas pop song for my Christmas youtube project with lyrics in sync to the song to go along to it.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/efaf71dd-db76-435c-9e38-577ac9b30180/027fb490-1fb9-4191-95b7-148be6efb268.png?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0qgluz3d",
