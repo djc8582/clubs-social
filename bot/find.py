@@ -1,7 +1,7 @@
 """Asks Gemini (with Google Search) where real photos for a post can be found. It returns links for a person to open and choose from:
 nothing is downloaded, nothing is put into a post. carousel/find.json = {"name": ["what is wanted", ...]}  -> `finds` branch, finds.json"""
 import concurrent.futures as cf, json, os, re, sys, urllib.error, urllib.request
-MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-2.5-flash']
+MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite']
 ASK = '''Search Google for real, existing photos for the cover of an Instagram post. Do not generate or describe imaginary images.
 Wanted: %s
 Rules: at least 1500 px on the short side, sharp, no watermark, no text on top, fills a tall 4:5 frame on its own with the main thing in the upper half. Prefer official press photos, studio stills, Getty or Wikimedia Commons pages. No fan art, no AI images.
@@ -31,7 +31,7 @@ def gemini(prompt):
     for m in MODELS:
         q = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/interactions', json.dumps(dict(model=m, input=prompt, tools=[{'type': 'google_search'}])).encode(), {'x-goog-api-key': key, 'Content-Type': 'application/json'})
         try: r = json.loads(urllib.request.urlopen(q, timeout=240).read())
-        except urllib.error.HTTPError as e: err = 'Gemini %d %s' % (e.code, e.read()[:300].decode('utf8', 'replace').replace(key, '***')); continue
+        except urllib.error.HTTPError as e: e_ = 'Gemini %s %d %s' % (m, e.code, e.read()[:500].decode('utf8', 'replace').replace(key, '***').replace('\n', ' ')); print(e_); err += e_; continue
         except OSError as e: err = type(e).__name__; continue
         t, u = [], []; walk(r, t, u); return '\n'.join(t), list(dict.fromkeys(u))
     raise NoFinder(err)
