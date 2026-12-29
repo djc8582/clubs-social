@@ -18,19 +18,25 @@
 
 ## Caption
 
-One New York night, 90s supermodel glamour and a little James Bond.
+NYC music video “Unexpected Roads” seeks a crew for one cinematic New York night. Here’s how to apply.
 
 
 
-An independent singer-songwriter is making a video for “Unexpected Roads” and needs a crew: director, camera, editor, stylist, makeup, hair and producers.
+An independent singer-songwriter is making a video about strangers, romance and adventure, with 90s supermodel glamour and a little James Bond. The project is looking for a director or videographer, camera operator, editor, stylist, makeup and hair, producers and PAs, all in New York. Ask about dates and pay before you commit.
 
 
 
-Who would you bring on this shoot?
+To apply, search “NYC Music Video” on Clubs. It’s free in the app or on the web at clubsapp.org.
 
 
 
-Comment CREATE and we’ll DM you the link, or search “NYC Music Video” on Clubs. It’s free to apply.
+Clubs is a creative collaboration app where you post your music video, series, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+
+
+
+Comment CREATE and we’ll DM you the link to the project.
+
+Save this if you’ve always wanted to shoot the city at night.
 
 
 

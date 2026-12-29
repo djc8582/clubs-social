@@ -18,19 +18,25 @@
 
 ## Caption
 
-A New York singer is building a band that can play anything.
+New NYC band seeks drums, bass, keys and guitar, and it wants to play every genre. Here’s how to audition.
 
 
 
-Soul, R&B, rock, pop, jazz, country. They need drums, bass, keys and guitar, and people who want to rehearse regularly.
+A New York singer is building a band that can go from soul and R&B to rock, pop, jazz and country. The plan is regular rehearsals, and playing more than one instrument is a big plus. Send a clip of your playing when you apply.
 
 
 
-Tag the drummer who can play all of it.
+To apply, search “NYC Band Auditions” on Clubs. It’s free in the app or on the web at clubsapp.org.
 
 
 
-Comment CREATE and we’ll DM you the link, or search “NYC Band Auditions” on Clubs. It’s free to apply.
+Clubs is a creative collaboration app where you post your band, album, film or series, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+
+
+
+Comment CREATE and we’ll DM you the link to the project.
+
+Save this if you get bored playing one style.
 
 
 

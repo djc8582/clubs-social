@@ -18,23 +18,25 @@
 
 ## Caption
 
-NYC Existential Short Seeks Actors.
+NYC Existential Short seeks actors. Here’s how to apply.
 
 
 
-In their words: “I write a lot of semi-comedic Existential diatribes.”
+In their words: “I write a lot of semi-comedic Existential diatribes.” The team is looking for actors, and it’s based in NYC, part of it online. Full details are on the project page.
 
 
 
-Looking for actors. New York, hybrid.
+To apply, search “Existential Short” on Clubs. It’s free in the app or on the web at clubsapp.org.
 
 
 
-Tag someone who should see this.
+Clubs is a creative collaboration app where you post your short film, series, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
 
 
 
-Comment CREATE and we’ll DM you the link, or search “Existential Short” on Clubs. It’s free to apply.
+Comment CREATE and we’ll DM you the link to the project.
+
+Save this if you know someone who’d be perfect for it.
 
 
 

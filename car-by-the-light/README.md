@@ -18,19 +18,25 @@
 
 ## Caption
 
-A film about the light in the New York subway, and every shot goes to a different DP.
+NYC subway film “By The Light” seeks DPs, and every shot goes to a different one. Here’s how to apply.
 
 
 
-“By The Light” is looking for DPs in New York. You pitch a shot, you go get it, and money the film makes goes to feeding people on the train.
+The film is a portrait of the light in the New York subway: sunset from the J on the bridge, the silhouettes of a passing train, the pattern the elevated tracks throw on the street. Each DP pitches a shot, or a series of shots, and goes and gets it. Money the film makes goes to feeding people on the train. Full details are on the project page.
 
 
 
-Which line has the best light? Tell us below.
+To apply, search “By The Light” on Clubs. It’s free in the app or on the web at clubsapp.org.
 
 
 
-Comment CREATE and we’ll DM you the link, or search “By The Light” on Clubs. It’s free to apply.
+Clubs is a creative collaboration app where you post your short film, series, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+
+
+
+Comment CREATE and we’ll DM you the link to the project.
+
+Save this if you’ve ever missed your stop because the light was that good.
 
 
 
