@@ -1,11 +1,7 @@
-"""Writes and draws a few posts to look at. Nothing is queued. -> `try-look` branch"""
-import datetime as dt, json, os, shutil, subprocess, sys
-sys.path.insert(0, 'bot'); import autodraft as a, state, photos
-s = state.load(); os.makedirs('/tmp/look', exist_ok=True); n = 0
-for d in a.options(s, dt.date(2027, 1, 3)):
-    w = a.written(d); print('RESULT', d['id'], w and w['title'])
-    if not w: continue
-    for k in w['slides']:
-        if k.get('pexels'): k['photo'] = '/tmp/g.jpg'
-    from PIL import Image; Image.new('RGB', (1080, 1350), '#345').save('/tmp/g.jpg'); json.dump(w, open('/tmp/w.json', 'w')); subprocess.run([sys.executable, 'carousel/render.py', '/tmp/w.json', '/tmp/look/%d' % n], check=True); json.dump(w, open('/tmp/look/%d/w.json' % n, 'w'), indent=1, ensure_ascii=False); n += 1
-    if n == 6: break
+import json, os, sys, urllib.request
+sys.path.insert(0, 'bot')
+r = json.loads(urllib.request.urlopen(urllib.request.Request('https://api.openai.com/v1/models', headers={'Authorization': 'Bearer ' + os.environ['OPENAI_API_KEY'].strip()}), timeout=60).read())
+print('RESULT', ' '.join(sorted(m['id'] for m in r['data'] if m['id'].startswith(('gpt', 'o')) and not any(k in m['id'] for k in ('audio', 'realtime', 'tts', 'transcribe', 'search', 'instruct', '3.5')))))
+try: urllib.request.urlopen(urllib.request.Request('https://api.openai.com/v1/chat/completions', json.dumps(dict(model='gpt-5-mini', messages=[dict(role='user', content='say {"a":1} as json')], response_format={'type': 'json_object'})).encode(), {'Authorization': 'Bearer ' + os.environ['OPENAI_API_KEY'].strip(), 'Content-Type': 'application/json'}), timeout=100); print('RESULT 5-mini ok')
+except Exception as e: print('RESULT', getattr(e, 'read', lambda: b'')()[:300])
+os.makedirs('/tmp/look', exist_ok=True); open('/tmp/look/x', 'w').write('x')
