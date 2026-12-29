@@ -4,7 +4,7 @@
  "chat": -5189635571,
  "offset": 0,
  "used": {
-  "0qgluz3d": "2026-12-29",
+  "0qgluz3d": "2027-01-03",
   "rmqko5pb": "2026-12-29",
   "sdukhbrn": "2026-12-29",
   "zdem6r3t": "2026-12-29",
@@ -63,7 +63,16 @@
   "74gya8wm": "2027-01-02",
   "d37zp8ko": "2027-01-02",
   "d8d6dcc4": "2027-01-02",
-  "tjey68l2": "2027-01-02"
+  "tjey68l2": "2027-01-02",
+  "1zdr0iih": "2027-01-03",
+  "84z9to3q": "2027-01-03",
+  "apgh0v8o": "2027-01-03",
+  "y2ksykgf": "2027-01-03",
+  "zc64bz8q": "2027-01-03",
+  "3tt8u2eq": "2027-01-03",
+  "4a5iav6d": "2027-01-03",
+  "9evbw1ri": "2027-01-03",
+  "mxkx62jx": "2027-01-03"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -76,7 +85,9 @@
   "docs": "2027-01-01",
   "stage": "2027-01-01",
   "films": "2027-01-02",
-  "crew": "2027-01-02"
+  "crew": "2027-01-02",
+  "weekend": "2027-01-03",
+  "nyc-films": "2027-01-03"
  },
  "queue": [
   {
@@ -1072,6 +1083,49 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_H_talking_heads.mp4",
    "caption": "This band couldn’t find a bass player. So they made one.\n\nNobody they asked wanted to play bass, so the drummer asked his girlfriend. Five months later they were opening for the Ramones.\n\nWho would you ask? Find your band on Clubs.\n\n#talkingheads #startaband #musichistory #bassplayer #collaboration",
    "status": "new"
+  },
+  {
+   "id": "2027-01-03-weekend-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "weekend",
+   "ids": [
+    "1zdr0iih",
+    "84z9to3q",
+    "apgh0v8o",
+    "y2ksykgf",
+    "zc64bz8q"
+   ],
+   "slot": "2027-01-03T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-weekend-0.mp4",
+   "caption": "5 weekend projects open on Clubs right now:\n\n1. Weekend Short Film Challenge: storytelling, weekend challenge (Los Angeles, in person)\n2. Weekend Photowalk Film Swap: filmmaking, photography (Bhubaneswar, hybrid)\n3. One-Day Comedy Writing Sprint: brainstorming, performance (Brooklyn, hybrid)\n4. One-Hour Zoom Dance Jam: dancers (Online)\n5. One-Day Fashion Moodboard: collaboration, photography (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creativechallenge #filmmakers #photochallenge #weekendproject",
+   "status": "new"
+  },
+  {
+   "id": "2027-01-03-nyc-films-1",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "nyc-films",
+   "ids": [
+    "0qgluz3d",
+    "3tt8u2eq",
+    "4a5iav6d",
+    "9evbw1ri",
+    "mxkx62jx"
+   ],
+   "slot": "2027-01-03T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-nyc-films-1.mp4",
+   "caption": "5 New York films open on Clubs right now:\n\n1. Devised Film: actors, writers, collaborators (New York, hybrid)\n2. World Travel Short Films: editors, filmmakers (Brooklyn, in person)\n3. The Sprint Short Film: actors (Brooklyn, in person)\n4. Activism Documentary Series: filmmakers, photographers (New York, hybrid)\n5. By The Light - DP’s Only: DPs (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#nycfilm #shortfilm #nycfilmmakers #indiefilm",
+   "status": "new"
+  },
+  {
+   "id": "story-napoleon",
+   "account": "clubs.create",
+   "style": "story",
+   "slot": "2027-01-04T01:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_I_napoleon.mp4",
+   "caption": "Napoleon Dynamite started as homework.\n\nA film student needed a lead for his class short, so he asked a guy from his classes. The movie made more than $40 million.\n\nLook around your class. Then find the rest of them on Clubs.\n\n#napoleondynamite #filmschool #filmstudent #indiefilm #collaboration",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1083,7 +1137,8 @@
   "story-guess-the-band",
   "story-christmas-tape",
   "story-bad-review",
-  "story-talking-heads"
+  "story-talking-heads",
+  "story-napoleon"
  ],
  "ai": {
   "2026-12-29": 69
@@ -1186,6 +1241,7 @@
   "19102538": "2027-01-02",
   "1049746": "2026-12-31",
   "4914351": "2027-01-01",
-  "34002374": "2027-01-02"
+  "34002374": "2027-01-02",
+  "10395639": "2027-01-03"
  }
 }
