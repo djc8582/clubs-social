@@ -52,7 +52,7 @@ EX = json.dumps(dict(kicker='Casting', headline='Short Film About Chance Meeting
 RULES = '''You write Instagram carousel posts for Clubs, an app where people post creative projects. Write one for the project below, as JSON with exactly the keys of the example. The example is a real past post: match its voice, lengths and plainness.
 - Only facts from the project's text. Never invent a plot, a date, pay, a name, a place, a genre or a role. If the text says little, say little. Never copy its "hey everyone" voice, contact details or typos.
 - kicker: one word for who it asks for: Casting (any acting role), Crew, Writers, Musicians, Dancers, Photographers, Animators or Collaborators.
-- headline: title case, 45 to 66 characters, "[city if it has one] [what it is] Seeks [who]", if there is room then a comma and a few concrete words. Put a real title in ‘single curly quotes’.
+- headline: title case, 45 to 66 characters, "[city if it has one] [what it is] Seeks [who]", if there is room then a comma and a few concrete words. Put a real title in ‘single curly quotes’; a title that only describes the project is not a real title and is never quoted. Never use the same noun twice.
 - intro + intro_italic: one or two sentences saying what it is and who it needs, then one short extra fact. line_kicker: "The story" or "The project". line + line_italic: two short sentences.
 - project, looking: lower case, no full stop. extra: at most two lines like "The format: engaging and flexible", only when the text gives them. location: NYC, a city, or Remote.
 - lead: like the headline as one sentence with "seeks". about: 2 or 3 plain sentences. types: 4 things people post on Clubs, the nearest first.

@@ -75,7 +75,7 @@ def caption(head, a, kind, pl, low, where, q, t, city, kick):
         head.split(' Seeks ')[0] + ' seeks ' + ' and '.join(low[:2]), q, join(low), 'fully remote' if pl == 'Online' else 'based in ' + city + (', part of it online' if 'hybrid' in where else '') if pl else 'open now', t, thing, ', '.join(others[:2]), others[2], end)
 
 
-def options(s, day):
+def options(s, day, limit=14):
     done = {re.sub(r'^(car-)?(auto-)?', '', q['id']) for q in s['queue'] if q['style'] == 'carousel'}; last = next((q.get('kick') or 'Casting call' for q in reversed(s['queue']) if q['style'] == 'carousel' and q['status'] != 'dropped'), ''); heads = ' '.join(q['title'].lower() for q in s['queue'] if q['style'] == 'carousel'); rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']; out = []
     f = os.path.join(ROOT, 'data', 'posted.json'); past = ' '.join(json.load(open(f))).lower().replace('’', "'") if os.path.exists(f) else ''
     import glob
@@ -83,9 +83,9 @@ def options(s, day):
     for x in rows:
         if pick.title(x['title']).lower().replace('’', "'") in past or x['title'].lower().replace('’', "'") in past: continue                    # already on the page
         if x['id'] in done or pick.has(pick.JUNK, x['title'] + ' . ' + x['about']) or len(x['title'].split()) < 2 or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not asks(x) or not pick.has(pick.NEED, x['about'] + ' ' + x['title']) or pick.title(x['title']).lower() in heads: continue
-        if (day - dt.date.fromisoformat(x['posted'])).days > 60: continue
+        if (day - dt.date.fromisoformat(x['posted'])).days > limit: continue
         d = draft(x, day, s)
-        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 12 + (day - dt.date.fromisoformat(x['posted'])).days * .5 - min(len(x['about']), 500) / 40, d))
+        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 12 + (day - dt.date.fromisoformat(x['posted'])).days * 1.5 - min(len(x['about']), 500) / 40, d))
     return [d for _, d in sorted(out, key=lambda k: k[0])]
 
 
@@ -112,7 +112,7 @@ def written(d):
             s = state.load(); used = AI.setdefault('used', set(s.get('photos', {}))); mine = set(used); music = f['kicker'] == 'Musicians'      # real photos first, AI only when no real cover fits
             p = stock.pictures(f['headline'], f['about'], mine, photos.free(s, ['band', 'studio'] if music else ['actor', 'set', 'stage', 'camera'], dt.date.today()))
             if p and p[0] is None: print('no real photo shows it directly, making the cover'); p[0] = stock.made(f['headline'], f['about'], AI, dt.datetime.now(dt.timezone.utc).date().isoformat())
-            if p and p[0]: used |= mine; return stock.apply(dict(d, title=f['headline'], caption=cap, slides=slides), p)
+            if p and p[0]: used |= mine; return stock.apply(dict(d, title=f['headline'], caption=cap, slides=slides, kick='Casting call' if f['kicker'] == 'Casting' else 'Crew call' if f['kicker'] == 'Crew' else 'Auditions' if f['kicker'] == 'Musicians' else 'Open call'), p)
             return None
         print('does not fit', f['headline'], r.stdout[-200:])
     return None
@@ -121,16 +121,19 @@ def written(d):
 def main():
     """One casting call and one project post for tomorrow (or for the day given)."""
     s = state.load(); AI['ai'] = dict(s.get('ai', {})); day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
-    got = [(q.get('kick') or 'Casting call') == 'Casting call' for q in s['queue'] if q['style'] == 'carousel' and q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day]
+    got = [dt.datetime.fromisoformat(q['slot']).astimezone(NY).strftime('%H:%M') for q in s['queue'] if q['style'] == 'carousel' and q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day]
     missing = []
     for casting in (True, False):
         name = 'casting call' if casting else 'project post'
-        if casting in got: print(name, 'is already there'); continue
-        o = [d for d in options(s, day) if (d['kick'] == 'Casting call') == casting]
+        if WHEN[casting] in got: print(name, 'is already there'); continue
+        o = []                                                               # recent projects only: two weeks, three at the very most; without a fresh casting call the slot gets a project post
+        for limit in (14, 21):
+            a = [d for d in options(s, day, limit) if d['id'][5:] not in {q['id'][9:] for q in s['queue']}]; o += [d for k in ([casting] if casting is False else [True, False]) for d in a if (d['kick'] == 'Casting call') == k and d['id'] not in [e['id'] for e in o]]
+            if o: break
         if not o: print('no project is good enough for a %s, unseen photos left: %d' % (name, photos.left(s))); continue
         d = next((k for k in (safe(k) for k in o[:6]) if k), None)
         if not d: print('none of the projects could be written like our posts for a', name); missing.append(name); continue
-        json.dump(d, open(os.path.join(OUT, d['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print(name, '|', d['title'])
+        d['when'] = '%sT%s' % (day.isoformat(), WHEN[casting]); json.dump(d, open(os.path.join(OUT, d['id'] + '.json'), 'w'), indent=1, ensure_ascii=False); print(name, '|', d['title'])
         s['queue'].append(dict(id='car-' + d['id'], style='carousel', status='new', title=d['title'], kick=d['kick'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).isoformat()))
 
     fresh = state.load(); fresh['ai'] = dict(AI['ai']); state.save(fresh, True, 'pictures made')
