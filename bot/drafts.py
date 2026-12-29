@@ -18,14 +18,14 @@ def main():
     for f in sorted(glob.glob(os.path.join(ROOT, 'carousel', 'drafts', '*.json'))):
         d = json.load(open(f)); d['id'] = 'car-' + d['id']
         if d['id'] in have and d['id'] not in redo: continue
-        mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v2').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
+        mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
         if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
         try:
             for x in d['slides']:
                 if x.get('ai'):
                     raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat())
                     from PIL import Image
-                    x['photo'] = raw.replace('.jpg', '-fill.jpg').replace(os.path.join(OUT, 'ai'), '/tmp'); im = Image.open(raw); images.fill(im).resize(im.size, Image.LANCZOS).save(x['photo'], quality=95)
+                    x['photo'] = raw.replace('.jpg', '-fill.jpg').replace(os.path.join(OUT, 'ai'), '/tmp'); im = Image.open(raw); (im if x['type'] == 'cover' else images.fill(im)).resize(im.size, Image.LANCZOS).save(x['photo'], quality=95)
         except images.NoImage as e: print('SKIPPED', d['id'], e); continue
         for x in d['slides']:
             if x.get('pexels'):

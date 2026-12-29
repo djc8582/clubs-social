@@ -25,3 +25,4 @@ jobs:
       - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py
 # photos that vanish are replaced
 # key added
+# covers keep their dark bottom
