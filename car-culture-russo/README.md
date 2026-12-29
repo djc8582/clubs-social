@@ -1,4 +1,4 @@
-# The Russo Brothers Maxed Out Their Credit Cards. Now Doomsday Made $600M.
+# The Russo Brothers Maxed Out Credit Cards. Now Doomsday Has Made $600M.
 
 ![1](slide_01.jpg)
 

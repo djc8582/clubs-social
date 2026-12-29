@@ -1,4 +1,4 @@
-# Owen Wilson Bombed His First Audition for Ben Stiller. They’ve Made 13 Movies.
+# Owen Wilson Blew His Audition for Ben Stiller. They’ve Made 13 Movies.
 
 ![1](slide_01.jpg)
 
