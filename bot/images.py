@@ -1,7 +1,7 @@
 """AI scenes for culture carousels (OpenAI). Original images only: no real person, no film still, character, costume, poster, logo or text.
 Every image is kept on the drafts branch under its prompt's number, so the same prompt is never paid for twice."""
 import base64, hashlib, io, json, os, re, urllib.error, urllib.request
-MODEL, QUALITY, DAY = 'gpt-image-2.6-sunburst', 'high', 24                       # DAY: never more new images than this in a day
+MODEL, QUALITY, DAY = 'gpt-image-2.6-sunburst', 'high', 45                       # DAY: never more new images than this in a day
 SIZE = {'cover': '1344x1680', 'photo': '1632x1056'}
 LOOK = ('Photograph from a high-end film magazine, shot on 35mm film with an anamorphic lens. Real light from one clear source, deep blacks, rich restrained colour, fine grain, believable texture and small imperfections. One strong, simple composition with a single subject. '
         'Any person is anonymous: from behind, in silhouette, or too far away to make out a face. No text, letters, logos, watermarks, famous people, film characters or recognisable costumes.')
