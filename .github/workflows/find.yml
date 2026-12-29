@@ -1,0 +1,21 @@
+name: find photos
+# Asks Gemini for links to real photos. Links only: nothing is downloaded or posted.
+on:
+  workflow_dispatch:
+  push:
+    paths: [carousel/find.json]
+permissions:
+  contents: write
+concurrency: find
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u bot/find.py
+      - run: |
+          cd /tmp/finds && git init -q -b finds && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm finds
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" finds
