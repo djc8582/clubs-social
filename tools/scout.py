@@ -1,8 +1,9 @@
 """Contact sheets of free photos of things and places (no famous people): Unsplash pages by id, and Openverse searches limited to CC0 / public domain. tools/scout.json -> `scout` branch"""
 import io, json, os, urllib.parse, urllib.request
 from PIL import Image, ImageDraw
-UA = {'User-Agent': 'clubs-social/1.0 (contact sheets)'}; get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read(); os.makedirs('/tmp/scout', exist_ok=True); keep = {}
-for name, w in json.load(open('tools/scout.json')).items():
+UA = {'User-Agent': 'clubs-social/1.0 (contact sheets)'}; get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read(); os.makedirs('/tmp/scout', exist_ok=True); keep = {}; want = json.load(open('tools/scout.json'))
+for k, u in want.pop('take', {}).items(): im = Image.open(io.BytesIO(get(u))).convert('RGB'); im.thumbnail((3000, 3000)); im.save('/tmp/scout/take-%s.jpg' % k, quality=93)          # the chosen ones, full size
+for name, w in want.items():
     c = [('u:' + i, 'https://unsplash.com/photos/%s/download?force=true&w=1600' % i, 'https://unsplash.com/photos/' + i) for i in w.get('unsplash', [])]
     for q in w.get('search', []):
         try: r = json.loads(get('https://api.openverse.org/v1/images/?' + urllib.parse.urlencode(dict(q=q, license='cc0,pdm', page_size=20))))['results']
