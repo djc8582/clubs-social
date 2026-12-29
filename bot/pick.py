@@ -194,9 +194,9 @@ def choose(used, topics, day, skip=(), dealer=False, not_=()):
         if k in not_ or (dealer and t.get('listonly')): continue
         last = topics.get(k); gap = (day - dt.date.fromisoformat(last)).days if last else 60
         if gap < 2: continue
-        items = pick(k, used, day, skip)
+        items = pick(k, used, day, skip) if not dealer else [i for i in pick(k, used, day, skip, 14) if i['roles'] and i['roles'][0] != 'Collaborators'][:5]      # the dealer says who each one needs, so it must say so itself
         if len(items) < 3: continue
-        new = sum(not i['rest'] for i in items); score = new * 2 + len(items) * .5 + min(gap, 20) * .12 - (2.5 if t.get('mix') else 0) + (1.2 if k in ('nyc-casting', 'nyc-film', 'nyc-music') else 0)
+        new = sum(not i['rest'] for i in items); score = new * 2 + len(items) * .5 + min(gap, 20) * .12 - (2.5 if t.get('mix') else 0) + (1.2 if k in ('nyc-casting', 'nyc-film', 'nyc-music') else 0) + (min(3, sum(bool(set(i['roles']) & ACT) for i in items)) * 1.3 if dealer else 0)
         if best is None or score > best[0]: best = (score, k, items)
     return best and best[1:]
 

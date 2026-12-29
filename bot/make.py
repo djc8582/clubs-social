@@ -32,7 +32,7 @@ def spot(x): return 'Online' if x['place'] == 'Online' else ', '.join(k for k in
 def spoken(s): return re.sub(r'\s+', ' ', re.sub(r'\bDPs?\b', 'camera people', s.replace('&', 'and').replace('/', ' ').replace('—', ',').replace('–', ',').replace('R and B', 'R and B'))).strip()
 
 
-KINDS = [('table read', r'table read'), ('sketch', r'sketch'), ('skit', r'\bskit'), ('improv group', r'improv'), ('music video', r'music video'), ('short film', r'short film|\bshort\b'), ('web series', r'web ?series|microseries'), ('play', r'\bplay\b|stage play'), ('documentary', r'documentary'), ('podcast', r'podcast'), ('band', r'\bband\b'), ('album', r'album|\bep\b'), ('film', r'film|movie'), ('zine', r'zine'), ('project', r'.')]
+KINDS = [('table read', r'table read'), ('sketch', r'sketch'), ('skit', r'\bskit'), ('improv comedy', r'improv'), ('music video', r'music video'), ('short film', r'short film|\bshort\b'), ('web series', r'web ?series|microseries'), ('play', r'\bplay\b|stage play'), ('documentary', r'documentary'), ('podcast', r'podcast'), ('band', r'\bband\b'), ('album', r'album|\bep\b'), ('film', r'film|movie'), ('zine', r'zine'), ('photo shoot', r'photo|portrait|\bshots?\b|fashion'), ('project', r'.')]
 WANTED = ['actor', 'lead', 'performer', 'comedian', 'voice', 'dancer', 'singer', 'musician', 'model', 'writer', 'dp', 'filmmaker']
 
 
