@@ -75,17 +75,26 @@ def caption(head, a, kind, pl, low, where, q, t, city, kick):
         head.split(' Seeks ')[0] + ' seeks ' + ' and '.join(low[:2]), q, join(low), 'fully remote' if pl == 'Online' else 'based in ' + city + (', part of it online' if 'hybrid' in where else '') if pl else 'open now', t, thing, ', '.join(others[:2]), others[2], end)
 
 
+def start(x, day, s):
+    """What the writer needs to begin: the project, what kind of post it is and three photos to fall back on. Whether it is worth posting was already judged (worth.py)."""
+    ph = []
+    for i in photos.free(s, ['set', 'camera', 'actor', 'stage'], day):
+        if photos.shoot(i) not in {photos.shoot(k) for k in ph}: ph.append(i)
+    if len(ph) < 3: return None
+    kick = call(asks(x)); return dict(id='auto-' + x['id'], title=pick.title(x['title']), kick=kick, when=day.isoformat() + 'T' + WHEN[True], caption='', slides=[dict(type=t, kicker=kick, pexels=n) for t, n in zip(('cover', 'photo', 'photo'), ph)])
+
+
 def options(s, day, limit=14):
-    done = {re.sub(r'^(car-)?(auto-)?', '', q['id']) for q in s['queue'] if q['style'] == 'carousel'}; last = next((q.get('kick') or 'Casting call' for q in reversed(s['queue']) if q['style'] == 'carousel' and q['status'] != 'dropped'), ''); heads = ' '.join(q['title'].lower() for q in s['queue'] if q['style'] == 'carousel'); rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']; out = []
+    done = {re.sub(r'^(car-)?(auto-)?', '', q['id']) for q in s['queue'] if q['style'] == 'carousel'} | {'0ftwc51x'}; last = next((q.get('kick') or 'Casting call' for q in reversed(s['queue']) if q['style'] == 'carousel' and q['status'] != 'dropped'), ''); heads = ' '.join(q['title'].lower() for q in s['queue'] if q['style'] == 'carousel'); rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']; out = []
     f = os.path.join(ROOT, 'data', 'posted.json'); past = ' '.join(json.load(open(f))).lower().replace('’', "'") if os.path.exists(f) else ''
     import glob
     past += ' '.join(json.load(open(k))['caption'] for k in glob.glob(os.path.join(OUT, '*.json')) if 'auto-' not in k).lower().replace('’', "'")          # and the ones written by hand
     for x in rows:
         if pick.title(x['title']).lower().replace('’', "'") in past or x['title'].lower().replace('’', "'") in past: continue                    # already on the page
-        if not pick.worth.many(x) or x['id'] in done or pick.has(pick.JUNK, x['title'] + ' . ' + x['about']) or len(x['title'].split()) < 2 or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not asks(x) or not pick.has(pick.NEED, x['about'] + ' ' + x['title']) or pick.title(x['title']).lower() in heads: continue
+        if not pick.worth.many(x) or x['id'] in done or len(x['title'].split()) < 2 or pick.blocked(x, day) not in ('', 'title is a name' if pick.has(r'\b(?:' + pick.CRAFT + r')', x['title']) else '') or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not pick.place(x) or pick.title(x['title']).lower() in heads: continue
         if (day - dt.date.fromisoformat(x['posted'])).days > limit: continue
-        d = draft(x, day, s)
-        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 12 + (day - dt.date.fromisoformat(x['posted'])).days * 1.5 - pick.worth.score(x) * 5 - min(len(x['about']), 500) / 40, d))
+        d = start(x, day, s)
+        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 4 + (day - dt.date.fromisoformat(x['posted'])).days * .8 - pick.worth.score(x) * 8 - min(len(x['about']), 500) / 40, d))
     return [d for _, d in sorted(out, key=lambda k: k[0])]
 
 
@@ -128,7 +137,7 @@ def main():
         name = 'casting call' if casting else 'project post'
         if WHEN[casting] in got: print(name, 'is already there'); continue
         o = []                                                               # recent projects only: two weeks, three at the very most; without a fresh casting call the slot gets a project post
-        for limit in (14, 21, 30):
+        for limit in (14, 21):
             a = [d for d in options(s, day, limit) if d['id'][5:] not in {q['id'][9:] for q in s['queue']}]; o += [d for k in ([casting] if casting is False else [True, False]) for d in a if (d['kick'] == 'Casting call') == k and d['id'] not in [e['id'] for e in o]]
             if o: break
         if not o: print('no project is good enough for a %s, unseen photos left: %d' % (name, photos.left(s))); continue

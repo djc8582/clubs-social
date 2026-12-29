@@ -17,7 +17,7 @@ Projects the page has posted, so you know the level (these are all fine):
 
 For every project answer:
 kind: "project" = one definite creative thing is being made or performed and others are asked to join it (a film, sketch, series, play, album, band with a direction, zine, photo series, animation, a table read, a performance).
-      "person" = somebody offers themselves, looks for work, wants to join something, wants to meet people or build contacts, or only says what they do. A person who wants to START something definite (a band, a film) is a project only when the thing itself is described, not just the person.
+      "person" = somebody offers themselves, looks for work, wants to join something, wants to meet people or build contacts, or only says what they do. Somebody who plays or does one thing and is "looking to join or form" something is a person. A person who wants to START something definite (a band, a film) is a project only when the thing itself is described, not just the person.
       "social" = a club, meetup, chat, networking, discussion or hobby group where nothing creative is made.
       "service" = a class, workshop, ad, product, promotion, paid offer for the reader to buy.
       "unclear" = you cannot tell what is being made.

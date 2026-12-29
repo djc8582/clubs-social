@@ -13,7 +13,7 @@ ROLE = [('Lead actor', r'lead (actor|actress|role)|(actor|actress)\w* for (the )
 ACT = {'Lead actor', 'Voice actors', 'Actors', 'Comedians'}; FILM = ACT | {'Writers', 'Directors', 'DPs', 'Camera operator', 'Videographers', 'Editors', 'Sound', 'Filmmakers', 'Crew', 'Composer', 'Animators', 'Producers', 'Makeup artist', 'Stylist'}
 MUSIC = {'Drummer', 'Bassist', 'Guitarist', 'Keys', 'Singers', 'Rappers', 'Musicians', 'Producers', 'Composer'}
 NEED = r'looking for|seeking|\bneed(ed|s|ing)?\b|\bwanted\b|\biso\b|in search of|\bcast(ing)?\b|audition|recruit|welcome|ideal for|perfect for|great for|open to|calling all|join (us|me|a|as|if|the|our)|hiring|submit'
-SELF = (r"\bi(?:'|’)?m (?:an? )?(?:\w+ ){0,3}(?:actor|actress|model|singer|editor|videographer|photographer|filmmaker|dancer|writer|musician|composer|producer)\b(?!.{0,280}(?:looking for (?!work|people to collab|roles|projects|jobs)|seeking|\bneed|wanted|producing|building|form a band))|\bamateur actor|looking to (?:support|act|get into|gain|build my|break into)|interested in acting|passion for acting|"
+SELF = (r"looking to join|want(?:ing)? to join (?:a|an|your)\b|\bi(?:'|’)?m (?:an? )?(?:\w+ ){0,3}(?:actor|actress|model|singer|editor|videographer|photographer|filmmaker|dancer|writer|musician|composer|producer)\b(?!.{0,280}(?:looking for (?!work|people to collab|roles|projects|jobs)|seeking|\bneed|wanted|producing|building|form a band))|\bamateur actor|looking to (?:support|act|get into|gain|build my|break into)|interested in acting|passion for acting|"
         r"i can (?:shoot|edit|act|sing)|let me (?:shoot|edit)|available for|for hire|book me|my (?:services|rates|reel|headshot)|hire me|i(?:'|’)?m open to|big dreams|looking for (?:any |more |some )?(?:work|jobs?|gigs?|roles|opportunit|acting|modeling|projects to)|want to act|experience acting|eager to")
 JUNK = (r'hook-?up|\bfwb\b|benefits|\bsex|\bnude|\bsingle\b.{0,12}(?:haha|and ready)|onlyfans|escort|dating|test post|^test$|\bcrypto|\bforex|meet ?up|matcha|networking|workshop|\bclass(?:es)?\b|course|tutor|newsletter|discord|content creators?\b.{0,30}\bclubs\b|clubs is|close quarters|ticket|18\+ only|merry christmas|follow (?:me|us|my)|subscribe|link in bio|owner[- ]operator|looking to connect with')
 CRAFT = r'film|short|band|series|comed|sketch|music|video|jam|play|read|anthology|musical|project|scene|script|album|podcast|animation|audition|movie|theat|show|skit|call|casting|crew'
@@ -88,6 +88,7 @@ def past(x, today):
         try: c = dt.date(post.year, int(m), int(d)); got.append(c if c >= post - dt.timedelta(20) else c.replace(year=post.year + 1))
         except ValueError: pass
     if got: return max(got) < today
+    if today.month not in (9, 10, 11) and has(r'\bautumn\b|\bfall (?:colou?rs|foliage|landscapes?|leaves|season)\b|\bnew york fall\b', s): return True
     for m in re.findall(r'(?:in|early|mid|late|this|end of|shoot\w*|film\w*)[- ](' + '|'.join(MON) + r')[a-z]*\b', s):
         n = MON.index(m) + 1; y = post.year + (n < post.month - 1)
         if (y, n) < (today.year, today.month): return True
