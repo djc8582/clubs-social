@@ -30,6 +30,15 @@ def page(code):
                 posted=(when[1][:10] if when else ''), about=clean(text(d[1]))[:900] if d else '', cover=html.unescape(im[1]) if im else '')
 
 
+def gone(code):
+    """True only when the site answers and the project is closed. When the site does not answer nobody knows, so False."""
+    import urllib.error
+    try: h = get('/p/%s?r=%d' % (code, int(time.time())))
+    except urllib.error.HTTPError as e: return e.code in (404, 410)
+    except Exception: return False
+    return 'pp-title' not in h and len(h) > 500
+
+
 def main():
     codes, names = [], {}
     for p in ['/sitemap-projects.xml', '/sitemap-projects'] + ['/find/' + t for t in TOPICS]:

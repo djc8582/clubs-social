@@ -26,6 +26,10 @@ jobs:
           pip install -q playwright numpy scipy opencv-python-headless soundfile pillow
       - name: Read the open projects
         run: python3 -u bot/scan.py || echo "keeping the last list"
+      - name: Keep only the projects that belong on the page
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python3 -u bot/worth.py
       - name: Make the reels
         run: CHROME=$(which google-chrome) python3 -u bot/make.py
       - name: Put the videos where Instagram can fetch them

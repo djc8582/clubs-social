@@ -4,7 +4,7 @@ reminded to add the audio. A carousel with status 'waiting' is a draft instead: 
 When something goes wrong the run fails, and GitHub mails the owner."""
 import datetime as dt, os, subprocess, sys, tempfile, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import ask, ig, photos, state, tg
+import ask, ig, photos, scan, state, tg
 LATE = dt.timedelta(hours=3)
 
 
@@ -59,6 +59,7 @@ def post(s):
         if q['status'] != 'new' or now < due: continue
         if now > due + LATE: q['status'] = 'missed'; print('missed', q['id']); continue
         if not s['live'] or s['paused']: continue
+        if q['id'].startswith('car-auto-') and scan.gone(q['id'][9:]): q['status'] = 'dropped'; bad.append('%s was closed on Clubs, so it was not posted' % q['id']); continue
         try: uid, cid = ig.carousel(q['account'], q['urls'], q['caption'], q.get('collab'), bool(q.get('ai'))) if q['style'] == 'carousel' else ig.upload(q['account'], q['url'], q['caption'])           # not visible yet; a video is always a trial reel
         except ig.IG as e:
             q['tries'] = q.get('tries', 0) + 1; print('upload', q['id'], e)

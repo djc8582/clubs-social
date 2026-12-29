@@ -1,0 +1,21 @@
+name: worth
+# Judges the open projects without making anything.
+on:
+  workflow_dispatch:
+  push:
+    paths: [bot/worth.py, .github/workflows/worth.yml]
+permissions:
+  contents: write
+jobs:
+  worth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u bot/worth.py
+      - run: "cd bot && python3 -c \"import scan; print({c: scan.gone(c) for c in ['w5j2abmd', 'kf23ntf6', '9czgoafo', 'bv7eso50', 'kmkg11ra', 'snuorhf1', 'zzzz9999']})\""
+      - run: |
+          git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
+          git add data/worth.json; git commit -qm "projects judged [skip ci]"; git pull -q --rebase; git push -q

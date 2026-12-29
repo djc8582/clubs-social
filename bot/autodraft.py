@@ -82,10 +82,10 @@ def options(s, day, limit=14):
     past += ' '.join(json.load(open(k))['caption'] for k in glob.glob(os.path.join(OUT, '*.json')) if 'auto-' not in k).lower().replace('’', "'")          # and the ones written by hand
     for x in rows:
         if pick.title(x['title']).lower().replace('’', "'") in past or x['title'].lower().replace('’', "'") in past: continue                    # already on the page
-        if x['id'] in done or pick.has(pick.JUNK, x['title'] + ' . ' + x['about']) or len(x['title'].split()) < 2 or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not asks(x) or not pick.has(pick.NEED, x['about'] + ' ' + x['title']) or pick.title(x['title']).lower() in heads: continue
+        if not pick.worth.score(x) or x['id'] in done or pick.has(pick.JUNK, x['title'] + ' . ' + x['about']) or len(x['title'].split()) < 2 or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not asks(x) or not pick.has(pick.NEED, x['about'] + ' ' + x['title']) or pick.title(x['title']).lower() in heads: continue
         if (day - dt.date.fromisoformat(x['posted'])).days > limit: continue
         d = draft(x, day, s)
-        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 12 + (day - dt.date.fromisoformat(x['posted'])).days * 1.5 - min(len(x['about']), 500) / 40, d))
+        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 12 + (day - dt.date.fromisoformat(x['posted'])).days * 1.5 - pick.worth.score(x) * 4 - min(len(x['about']), 500) / 40, d))
     return [d for _, d in sorted(out, key=lambda k: k[0])]
 
 

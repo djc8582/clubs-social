@@ -1,6 +1,7 @@
 """Chooses 3 to 5 open projects for one topic from data/projects.json. Strict on purpose: when in doubt a project is left out.
     python bot/pick.py            shows what every topic would give today"""
 import datetime as dt, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import worth
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRESH, REST, WIDE = 45, 4, 75                                    # days: how old a post may be, and how long a used project rests
 ROLE = [('Lead actor', r'lead (actor|actress|role)|(actor|actress)\w* for (the )?lead|\blead\b(?=[^.]{0,20}(actor|cast))'), ('Voice actors', r'voice[- ]?(over )?(actor|actress|artist|talent)s?|voiceover (artist|talent|actor)s?'),
@@ -51,8 +52,6 @@ TOPICS.update({
     'la': W(['{n} LA projects', 'looking for', 'people now'], '{n} LA projects', 'la', r'.', ['set', 'stage'], '{N} projects in L.A.', '#losangeles #lafilm #lacreatives #indiefilm', short3='{n} Los Angeles projects'),
     'usa': W(['{n} projects', 'outside New York', 'and LA'], '{n} projects across the US', 'us', r'.', ['set', 'camera'], '{N} projects outside New York and L.A.', '#indiefilm #creatives #filmmakers #collaboration'),
     'world': W(['{n} projects', 'around', 'the world'], '{n} projects around the world', 'world', r'.', ['camera', 'set'], '{N} projects around the world', '#filmmakers #photography #creatives #collaboration'),
-    'groups': W(['{n} creative', 'groups you', 'can join'], '{n} creative groups to join', 'any', r'meet ?up|\bclub\b|discussion|collective|troupe|\bgroup\b|writers.? room|connect|community|swap|exchange', ['desk', 'stage'], '{N} creative groups to join', '#creatives #filmcommunity #writersgroup #collaboration', by=set()),
-    'offers': W(['{n} creatives', 'offering', 'to help'], '{n} creatives offering to help', 'any', r'free|direct|shoot|\bbts\b|\bedit|collaborat|support|album art', ['camera', 'desk'], '{N} creatives offering to help', '#videographer #creatives #collaboration #filmmakers', offers=True, listonly=True, by=set()),
     'nyc-mix': W(['{n} New York', 'projects to', 'join now'], '{n} New York projects', 'nyc', r'.', ['stage', 'camera'], '{N} New York projects', '#nyc #nyccreatives #nycartists #collaboration', mix=True),
     'online-mix': W(['{n} projects', 'you can join', 'from home'], '{n} online projects', 'online', r'.', ['desk'], '{N} projects you can join from home', '#creatives #remotecollab #collaboration #artists', mix=True, short3='{n} online creative projects'),
     'mix': W(['{n} projects', 'looking for', 'people'], '{n} creative projects', 'any', r'.', ['camera', 'desk', 'stage'], '{N} projects looking for people', '#creatives #collaboration #filmmakers #musicians', mix=True),
@@ -176,14 +175,14 @@ def pick(topic, used=None, today=None, skip=(), n=5):
     t = TOPICS[topic]; today = today or dt.date.today(); used = used or {}; out, seen = [], []
     rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']
     for x in rows:
-        if x['id'] in skip or ok(x, t, today): continue
+        if x['id'] in skip or not worth.score(x) or ok(x, t, today): continue
         if x['id'] in used and (today - dt.date.fromisoformat(used[x['id']])).days < REST: continue
         n_ = title(x['title'])
         k_ = set(re.findall(r'\w{3,}', n_.lower())) or {n_.lower()}
         if any(k_ <= z or z <= k_ for z in seen): continue                   # the same thing posted twice
         seen.append(k_); r = [] if t.get('offers') else roles(x, t['want'] or set())[:3]
-        out.append(dict(id=x['id'], title=n_, roles=r, needs=', '.join([r[0]] + [k if k in ('DPs',) else k.lower() for k in r[1:]]) if r else tagline(x), place=place(x), format=x['format'], posted=x['posted'], cover=x['cover'], rest=used.get(x['id'], '')))
-    out.sort(key=lambda i: i['posted'], reverse=True); out.sort(key=lambda i: i['rest'])                     # never used first, then newest
+        out.append(dict(id=x['id'], title=n_, roles=r, needs=', '.join([r[0]] + [k if k in ('DPs',) else k.lower() for k in r[1:]]) if r else tagline(x), place=place(x), format=x['format'], posted=x['posted'], cover=x['cover'], want=worth.score(x), rest=used.get(x['id'], '')))
+    out.sort(key=lambda i: i['posted'], reverse=True); out.sort(key=lambda i: -i['want']); out.sort(key=lambda i: i['rest'])                     # never used first, then the ones people want most, then newest
     return out[:n]
 
 
