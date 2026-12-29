@@ -1,3 +1,5 @@
+> **How it works now (2026-12-28), wherever the older plan below differs:** `tick.yml` is an always-on clock. Trial reels post by themselves and the Telegram group gets a copy (video, caption, account, link). They never go to followers on their own. Carousels are drafts: write `carousel/drafts/<name>.json`, `drafts.yml` draws it, the group gets "new draft is on clubs - title" with See it and Post, and Post publishes it on @clubs.create so the song can be added with Edit > Add audio. The repo is public. Every evening the clock starts `make.yml` for the next day's casting reels.
+
 # Plan for clubs-social
 
 You're setting up automatic Instagram posting for two accounts that Dylan and I (Nick) run. The unzipped `clubs-social-kit` folder is next to you, with finished templates and sample posts. Use those templates. Don't redesign them.
