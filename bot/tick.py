@@ -1,6 +1,6 @@
 """One turn of the clock (tick.yml keeps turning it): waits up to 50 s for a tap in the group, then posts what is due.
-Trial reels post by themselves and the group gets a copy. Carousels are drafts: the group gets one line with a Post button,
-and nothing goes to followers until someone taps it. /pause and /resume are obeyed silently.
+Trial reels post by themselves and the group gets a copy. Casting carousels post by themselves too, and the group is
+reminded to add the audio. A carousel with status 'waiting' is a draft instead: one line with a Post button, nothing posts until it is tapped. /pause and /resume are obeyed silently.
 When something goes wrong the run fails, and GitHub mails the owner."""
 import datetime as dt, os, sys, tempfile, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -34,8 +34,12 @@ def drafts(s):
 
 def show(s, q):
     if q['style'] == 'carousel':                                              # the buttons turn into the link where the song is added
-        try: tg.call('editMessageReplyMarkup', chat_id=s['chat'], message_id=q['msg'], reply_markup={'inline_keyboard': [[{'text': 'Posted. Open it to add the song', 'url': q['link'] or 'https://www.instagram.com/' + q['account']}]]})
-        except (RuntimeError, KeyError) as e: print('telegram', str(e)[:200])
+        kb = {'inline_keyboard': [[{'text': 'Open it to add the audio', 'url': q['link'] or 'https://www.instagram.com/' + q['account']}]]}
+        try:
+            if q.get('msg'): tg.call('editMessageReplyMarkup', chat_id=s['chat'], message_id=q['msg'], reply_markup=kb)
+        except RuntimeError as e: print('telegram', str(e)[:200])
+        try: tg.call('sendMessage', chat_id=s['chat'], text='new casting call is on clubs - %s\n\nadd the audio: open it, Edit, Add audio' % q['title'], link_preview_options={'is_disabled': True}, reply_markup=kb)
+        except RuntimeError as e: print('telegram', str(e)[:200])
         return
     """Trial reels can't be seen on the profile, so the group gets a copy. A problem here never matters to the post."""
     try:
@@ -51,7 +55,7 @@ def post(s):
         if q['status'] == 'posting': q['status'] = 'unsure'; bad.append('%s stopped while posting: look at @%s, it is not tried again' % (q['id'], q['account'])); continue
         if q['status'] != 'new' or now < due: continue
         if now > due + LATE: q['status'] = 'missed'; print('missed', q['id']); continue
-        if not s['live'] or (s['paused'] and q['style'] != 'carousel'): continue
+        if not s['live'] or s['paused']: continue
         try: uid, cid = ig.carousel(q['account'], q['urls'], q['caption']) if q['style'] == 'carousel' else ig.upload(q['account'], q['url'], q['caption'])           # not visible yet; a video is always a trial reel
         except ig.IG as e:
             q['tries'] = q.get('tries', 0) + 1; print('upload', q['id'], e)

@@ -31,7 +31,7 @@ def main():
         run(sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), t, o); os.remove(t); [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
         new.append(dict(id=d['id'], account='clubs.create', style='carousel', title=d['title'], page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
-                        caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting')); print('drawn', d['id'], len(js))
+                        caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting' if d.get('draft') else 'new')); print('drawn', d['id'], len(js))
     if not new: return
     for a in (['config', 'user.name', 'clubs-social'], ['config', 'user.email', 'clubs-social@users.noreply.github.com'], ['add', '-A'], ['commit', '-qm', 'drafts']): run('git', '-C', OUT, *a)
     run('git', '-C', OUT, 'push', '-q', url, 'drafts'); s['queue'] += [q for q in new if q['id'] not in have]; state.save(s, True, 'new drafts')
