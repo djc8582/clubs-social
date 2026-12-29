@@ -2,6 +2,7 @@
 Only facts from the project page: its title, who it asks for, where, and one sentence in the poster's own words."""
 import datetime as dt, json, os, random, re, sys, zoneinfo
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import pick, state
+WHEN = '14:30'                                             # when @clubs.create usually posts casting calls (median of its posts, New York)
 NY = zoneinfo.ZoneInfo('America/New_York'); OUT = os.path.join(ROOT, 'carousel', 'drafts')
 KIND = [('music video', r'music video', ['camera', 'set']), ('web series', r'web ?series|microseries|episod|\bseries\b', ['set', 'camera']), ('comedy project', r'sketch|skit|improv', ['actor', 'stage']), ('musical', r'musical', ['stage']), ('play', r'theat|\bplay\b|monologue', ['stage']), ('audio drama', r'radio drama|voice act|podcast', ['studio', 'desk']),
         ('documentary', r'documentar', ['camera']), ('animation', r'animat', ['desk']), ('feature film', r'feature', ['set', 'camera']), ('comedy short', r'(?=.*comed)(?=.*short)', ['actor', 'set']), ('horror short', r'(?=.*horror)(?=.*short)', ['set', 'actor']), ('short film', r'short|film|movie', ['camera', 'actor', 'set']), ('band', r'\bband\b', ['band', 'studio']), ('project', r'.', ['actor', 'stage'])]
@@ -42,14 +43,22 @@ def draft(x, day):
     find = ['On your phone: download Clubs, search “%s” and tap Apply.' % t, 'On the web: go to clubsapp.org and search the same name.', 'Have your own project? You can post it on Clubs for free too.', '*Comment CREATE and we’ll DM you the link.*']
     slides = [dict(type='cover', kicker='Casting call', pexels=ph[0], text=wrap(head.split(' Seeks ')[0]) + '\n' + wrap('Seeks ' + head.split(' Seeks ')[1] + '.', 24)), dict(type='intro', kicker='Casting call', text=intro), dict(type='photo', kicker='In their words', pexels=ph[1], text='“%s”' % q),
               dict(type='body', paras=['The project: %s\nLooking for: %s\nWhere: %s' % (t, join(low), where), '*Read the full post on Clubs before you apply.*']), dict(type='photo', kicker='How to apply', pexels=ph[2], text='The project is live on Clubs. _It’s free to apply, on your phone or on the web._'), dict(type='body', paras=find), dict(type='fixed', file='fixed-follow.jpg'), dict(type='fixed', file='fixed-download.jpg')]
+    return dict(id='auto-' + x['id'], title=head, when=day.isoformat() + 'T' + WHEN, caption=caption(head, a, kind, pl, low, where, q, t, city), slides=slides)
+
+
+def caption(head, a, kind, pl, low, where, q, t, city):
+    """The page's own way of writing a casting call."""
+    thing = {'band': 'band', 'musical': 'musical', 'play': 'play', 'web series': 'series', 'music video': 'music video', 'audio drama': 'audio drama', 'documentary': 'documentary'}.get(kind, 'short film'); others = [o for o in ('film', 'series', 'album', 'play') if o != thing and not (o == 'film' and thing == 'short film')][:3]
     tag = {'NYC': '#nyccasting #nycactors', 'LA': '#lacasting #laactors'}.get(city, '#actors #auditions')
-    capt = '%s.\n\n%s “%s”\n\nLooking for %s. %s.\n\nTag someone who should see this.\n\nComment CREATE and we’ll DM you the link, or search “%s” on Clubs. It’s free to apply.\n\n#castingcall %s #indiefilm #shortfilm' % (head, 'In their words:', q, join(low), where[:1].upper() + where[1:], t, tag)
-    return dict(id='auto-' + x['id'], title=head, when=day.isoformat() + 'T10:00', caption=capt, slides=slides)
+    return '%s. Here’s how to apply.\n\nIn their words: “%s” The team is looking for %s, and it’s %s. Full details are on the project page.\n\nTo apply, search “%s” on Clubs. It’s free in the app or on the web at clubsapp.org.\n\nClubs is a creative collaboration app where you post your %s, %s or %s, review everyone who swipes in, and build your team in one place. Posting your own project is free too.\n\nComment CREATE and we’ll DM you the link to the project.\nSave this if you know someone who’d be perfect for it.\n\n#castingcall %s #indiefilm #shortfilm' % (
+        head.split(' Seeks ')[0] + ' seeks ' + ' and '.join(low[:2]), q, join(low), 'fully remote' if pl == 'Online' else 'based in ' + city + (', part of it online' if 'hybrid' in where else '') if pl else 'open now', t, thing, ', '.join(others[:2]), others[2], tag)
 
 
 def options(s, day):
     done = {re.sub(r'^(car-)?(auto-)?', '', q['id']) for q in s['queue'] if q['style'] == 'carousel'}; heads = ' '.join(q['title'].lower() for q in s['queue'] if q['style'] == 'carousel'); rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']; out = []
+    f = os.path.join(ROOT, 'data', 'posted.json'); past = ' '.join(json.load(open(f))).lower().replace('’', "'") if os.path.exists(f) else ''
     for x in rows:
+        if pick.title(x['title']).lower().replace('’', "'") in past or x['title'].lower().replace('’', "'") in past: continue                    # already on the page
         if x['id'] in done or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not set(pick.roles(x, pick.ACT)) & pick.ACT or not pick.has(pick.NEED, x['about'] + ' ' + x['title']) or pick.title(x['title']).lower() in heads: continue
         if (day - dt.date.fromisoformat(x['posted'])).days > 60: continue
         d = draft(x, day)
