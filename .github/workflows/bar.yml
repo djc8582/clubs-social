@@ -1,0 +1,19 @@
+name: bar
+# Our own past covers, side by side. Reads only.
+on:
+  push:
+    paths: [tools/bar.py]
+permissions:
+  contents: write
+jobs:
+  bar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow && python3 -u tools/bar.py
+      - run: |
+          cd /tmp/bar && git init -q -b bar-look && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm bar
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" bar-look
