@@ -1,6 +1,6 @@
 """Draws every carousel in carousel/drafts that has no slides yet, puts them on the `drafts` branch and lines them up for Telegram.
 A draft file: id, title (the Telegram line), when (New York time), caption, slides (photos by Pexels number)."""
-import datetime as dt, glob, json, os, shutil, subprocess, sys, urllib.request, zoneinfo
+import datetime as dt, glob, hashlib, json, os, shutil, subprocess, sys, urllib.request, zoneinfo
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import images, state
 NY = zoneinfo.ZoneInfo('America/New_York'); REPO = 'djc8582/clubs-social'; OUT = '/tmp/drafts'; run = lambda *a, **k: subprocess.run(a, check=True, **k)
 
@@ -18,10 +18,14 @@ def main():
     for f in sorted(glob.glob(os.path.join(ROOT, 'carousel', 'drafts', '*.json'))):
         d = json.load(open(f)); d['id'] = 'car-' + d['id']
         if d['id'] in have and d['id'] not in redo: continue
-        if d.get('hold') and os.path.exists(os.path.join(OUT, d['id'], 'README.md')) and d['id'] not in redo: continue
+        mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v2').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
+        if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
         try:
             for x in d['slides']:
-                if x.get('ai'): x['photo'] = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat())
+                if x.get('ai'):
+                    raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat())
+                    from PIL import Image
+                    x['photo'] = raw.replace('.jpg', '-fill.jpg').replace(os.path.join(OUT, 'ai'), '/tmp'); im = Image.open(raw); images.fill(im).resize(im.size, Image.LANCZOS).save(x['photo'], quality=95)
         except images.NoImage as e: print('SKIPPED', d['id'], e); continue
         for x in d['slides']:
             if x.get('pexels'):
@@ -35,7 +39,7 @@ def main():
         t = os.path.join(ROOT, 'carousel', 'drafts', '_job.json'); json.dump(d, open(t, 'w')); o = os.path.join(OUT, d['id']); shutil.rmtree(o, True)
         run(sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), t, o); os.remove(t); [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
-        drawn = True
+        drawn = True; open(os.path.join(o, 'mark.txt'), 'w').write(mark)
         if d.get('hold'): print('drawn for a look only', d['id']); continue
         new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
                         caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting' if d.get('draft') else 'new')); print('drawn', d['id'], len(js))
