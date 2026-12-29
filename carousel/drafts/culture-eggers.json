@@ -1,8 +1,7 @@
 {
  "id": "culture-eggers",
  "title": "Robert Eggers’ High School Play Was Nosferatu. Werwulf Just Opened to $20M.",
- "when": "2027-01-05T19:00",
- "hold": true,
+ "when": "2027-01-02T17:00",
  "caption": "At 17, Robert Eggers and his friend Ashley Kelly-Tata put on Nosferatu at their New Hampshire high school. A local theater owner saw it and asked them to do it again at his theater.\n\nLater, a short film introduced him to cinematographer Jarin Blaschke and editor Louise Ford. The Witch took four years to finance, and they waited together. They’ve now made five features with him, and Werwulf just opened to about $20 million.\n\nYour first crew could be your forever crew. Comment CREATE and we’ll send you the invite to Clubs.\n\n[robert eggers, werwulf, nosferatu, the witch, jarin blaschke, louise ford, horror film, indie film]",
  "sources": [
   "https://theasc.com/article/robert-eggers-nosferatu/",
@@ -17,7 +16,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "Robert Eggers’\nHigh School Play Was\nNosferatu. Werwulf\nJust Opened to $20M.",
-   "ai": "A lone figure with a lantern, seen from behind, stands at the edge of a black medieval forest under an immense cold moon. Ground fog up to the knees, bare twisted branches, frost on dead grass. The lantern is the only warm light in a blue-black world."
+   "pexels": 28217301
   },
   {
    "type": "intro",
@@ -28,7 +27,12 @@
    "type": "photo",
    "kicker": "The school play",
    "text": "He was 17. _He cast himself as the vampire._",
-   "ai": "A high school stage in the 1990s seen from the wings: homemade black and white painted scenery of crooked houses, one teenage actor in a long black coat in silhouette casting an enormous shadow up the painted wall. One hard footlight, dust, a few heads in the audience."
+   "commons": {
+    "id": "a72c618d",
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJjdXJ0YWluX3JlZF9zdGFnZV90aGVhdGVyLWltYWdlLWt5YmR3Y2VsLmpwZw.jpg",
+    "page": "https://www.rawpixel.com/image/6038875/red-curtain-free-public-domain-cc0-photo",
+    "credit": ""
+   }
   },
   {
    "type": "body",
@@ -43,7 +47,7 @@
    "type": "photo",
    "kicker": "The short film",
    "text": "One short film _found him his crew._",
-   "ai": "A tiny night film shoot inside an old decaying room: a camera operator in silhouette crouches behind a camera, another person holds a single candle toward an empty antique bed. Peeling wallpaper, deep shadow, candlelight only."
+   "pexels": 7674720
   },
   {
    "type": "body",
@@ -58,7 +62,7 @@
    "type": "photo",
    "kicker": "The wait",
    "text": "The Witch took four years _to get financed._",
-   "ai": "A bare one-room wooden farmhouse alone in a wide grey winter field at dawn, a wall of dark forest behind it. One small lit window. A single person in a long plain cloak stands far off in the field facing the trees. Mist."
+   "pexels": 30230531
   },
   {
    "type": "body",
@@ -73,7 +77,7 @@
    "type": "photo",
    "kicker": "The same crew",
    "text": "Five movies. _The same four people._",
-   "ai": "Four people in silhouette walk in a line along a windswept ridge at dusk carrying film gear: a camera on a tripod, a case, a rolled backdrop, a long coat on a hanger blowing in the wind. Low red sun, storm clouds, heather."
+   "pexels": 5826828
   },
   {
    "type": "body",

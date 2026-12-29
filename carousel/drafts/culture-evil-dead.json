@@ -1,8 +1,7 @@
 {
  "id": "culture-evil-dead",
  "title": "They Made a $1,600 Horror Short to Beg for Money. It Became Evil Dead.",
- "when": "2027-01-05T19:00",
- "hold": true,
+ "when": "2027-01-04T17:00",
  "caption": "Sam Raimi and Bruce Campbell met in high school in Michigan and made Super 8 movies with their friends. To get money for a real one, they shot a 32-minute horror short for $1,600 and showed it to anyone who might invest.\n\nThey made The Evil Dead in a freezing Tennessee cabin with no plumbing, with a crew of friends and family. The assistant editor was Joel Coen. Stephen King loved it, and there have now been six movies. Raimi went on to make Spider-Man, and put Campbell in all three.\n\nMake the small one first. Comment CREATE and we’ll send you the invite to Clubs.\n\n[evil dead, sam raimi, bruce campbell, rob tapert, joel coen, stephen king, horror, indie film]",
  "sources": [
   "https://en.wikipedia.org/wiki/The_Evil_Dead",
@@ -18,7 +17,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "They Made a $1,600\nHorror Short to Beg\nfor Money. It Became\nEvil Dead.",
-   "ai": "A small rotting log cabin alone in a black forest at night, one window burning orange, thick fog lit from behind by a single hard white light through the bare trees. A lone person with a film camera on a plank stands in the foreground, seen from behind, tiny."
+   "pexels": 34084908
   },
   {
    "type": "intro",
@@ -29,7 +28,7 @@
    "type": "photo",
    "kicker": "The high school",
    "text": "They met in 1975 _and picked up a Super 8 camera._",
-   "ai": "A 1970s suburban Michigan backyard at dusk: two teenagers in silhouette, one filming with a small Super 8 camera, the other mid-fall off a garage roof onto old mattresses. Autumn leaves, one porch light, long blue shadows."
+   "pexels": 38756267
   },
   {
    "type": "body",
@@ -44,7 +43,7 @@
    "type": "photo",
    "kicker": "The short",
    "text": "They made a small one _to prove they could make a big one._",
-   "ai": "A living room in the late 1970s with the lights off: a small film projector throws a bright beam across the room onto a bedsheet pinned to the wall. A few adults in silhouette sit stiffly on a couch watching the blank glowing sheet. Smoke in the beam, wood panelling."
+   "pexels": 20728625
   },
   {
    "type": "body",
@@ -59,7 +58,7 @@
    "type": "photo",
    "kicker": "The cabin",
    "text": "No plumbing. No dolly. _They burned the furniture to stay warm._",
-   "ai": "Inside a freezing derelict cabin at night: a small film crew in heavy coats in silhouette huddles around a stone fireplace where a broken wooden chair is burning. A camera bolted to a long wooden plank leans in the foreground. Frost on the window."
+   "pexels": 5551172
   },
   {
    "type": "body",
@@ -74,7 +73,7 @@
    "type": "photo",
    "kicker": "The record",
    "text": "King called it ferociously original. _That changed everything._",
-   "ai": "A grand old Detroit movie palace at night seen from the back of the balcony, about a thousand people in silhouette recoiling together, one shaft of cold projector light through smoke, blank white screen, ornate gold ceiling."
+   "pexels": 7991583
   },
   {
    "type": "body",

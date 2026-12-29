@@ -1,0 +1,103 @@
+{
+ "id": "culture-nolan",
+ "title": "Christopher Nolan’s First Movie Cost £3,000. His Mom Made Sandwiches.",
+ "when": "2027-01-03T17:00",
+ "caption": "Christopher Nolan’s first movie cost about £3,000. He shot it on weekends for a year, because everybody in it had a job. They wore their own clothes. His mom made sandwiches.\n\nHe met his producer, Emma Thomas, on his first day of college. She has produced every movie since, including The Odyssey, which made over a billion dollars and leads the Golden Globes with nine nominations.\n\nYour first crew is probably just your friends. Comment CREATE and we’ll send you the invite to Clubs.\n\n[christopher nolan, the odyssey, emma thomas, following, memento, golden globes, indie film, film students]",
+ "sources": [
+  "https://www.wikiwand.com/en/Christopher_Nolan",
+  "https://www.looper.com/1311204/untold-truth-christopher-nolan",
+  "https://www.bfi.org.uk/sight-and-sound/interviews/christopher-nolan-showmans-odyssey-oppenheimer",
+  "https://en.wikipedia.org/wiki/Jeremy_Theobald",
+  "https://www.itv.com/news/2026-08-09/the-odyssey-becomes-highest-grossing-film-of-christopher-nolans-career",
+  "https://www.mprnews.org/story/2026/12/07/christopher-nolans-the-odyssey-leads-golden-globes-nominations-with-9-nods",
+  "https://www.criterion.com/current/posts/2596"
+ ],
+ "photo_of": "Christopher Nolan, or a still from The Odyssey",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Culture",
+   "text": "Christopher Nolan’s\nFirst Movie Cost\n£3,000. His Mom\nMade Sandwiches.",
+   "pexels": 19262884
+  },
+  {
+   "type": "intro",
+   "kicker": "Culture",
+   "text": "The Odyssey made over a billion dollars and leads the Golden Globes with nine nominations. _Christopher Nolan made his first movie on weekends, with his friends, in their own clothes._"
+  },
+  {
+   "type": "photo",
+   "kicker": "The film society",
+   "text": "He met his producer _on his first day of college._",
+   "pexels": 39633884
+  },
+  {
+   "type": "body",
+   "paras": [
+    "Nolan studied English at University College London. *Emma Thomas lived in the same building, and they both joined the film society.*",
+    "*They showed movies and charged people to get in.*",
+    "The money went toward making their own shorts, with the society’s cameras.",
+    "*They’re married now. She has produced every movie since.*"
+   ]
+  },
+  {
+   "type": "photo",
+   "kicker": "The weekends",
+   "text": "They all had jobs. _So they shot on weekends._",
+   "pexels": 16870390
+  },
+  {
+   "type": "body",
+   "paras": [
+    "The first feature was called Following. *It took about a year, because that was the only time everybody was free.*",
+    "*It cost around £3,000.*",
+    "Film was expensive, so they rehearsed every scene until they could get it in one or two takes.",
+    "*Nolan ran the camera himself.*"
+   ]
+  },
+  {
+   "type": "photo",
+   "kicker": "The cast",
+   "text": "The lead was a friend _from the film society._",
+   "pexels": 35482440
+  },
+  {
+   "type": "body",
+   "paras": [
+    "Jeremy Theobald had been in Nolan’s short films. *He played the lead in Following, and he helped produce it.*",
+    "*Nolan’s mom made the sandwiches.*",
+    "It played festivals in 1998 and won awards. Memento came next, with about $4 million and a crew of a hundred.",
+    "*Nolan says that’s still the biggest jump he’s ever made.*"
+   ]
+  },
+  {
+   "type": "photo",
+   "kicker": "The record",
+   "text": "From £3,000 _to a billion dollars._",
+   "commons": {
+    "id": "93e6b03a",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Erechtheion_of_Athens_at_sunset.jpg",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=51098295",
+    "credit": ""
+   }
+  },
+  {
+   "type": "body",
+   "paras": [
+    "The Odyssey passed a billion in less than a month. It’s the biggest movie of his career. *Emma Thomas produced it with him.*",
+    "*When he got to make Batman Begins, Jeremy Theobald got a part in it.*",
+    "Post your project on Clubs, review everyone who swipes in, and build your crew. It’s free.",
+    "Comment *CREATE for the invite.*"
+   ],
+   "top": 358.5
+  },
+  {
+   "type": "fixed",
+   "file": "fixed-follow.jpg"
+  },
+  {
+   "type": "fixed",
+   "file": "fixed-download.jpg"
+  }
+ ]
+}
