@@ -1,0 +1,88 @@
+"""Pictures that are about the post. The old covers were weak because the scene followed the anecdote (a steel mill for the Russo brothers) or the mood
+(a dark stage for a boxing comedy), and nobody checked them. Now: 1. a brief says what a stranger must recognise, 2. two scenes are made,
+3. a judge who sees ONLY the picture has to pick its headline out of six, then scores it. Three rounds; nothing good enough = the post is held back.
+Culture posts about real people or a real film never get a made-up cover: they need the real photo (data/covers/<id>.jpg), like every past post.
+    python bot/cover.py by-the-light shadow-boxer        new pictures for these drafts"""
+import base64, io, json, os, random, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import images, post, state
+BRIEF = '''You are the photo editor of an Instagram page that posts creative projects looking for people. A cover has one second. Someone who has NOT read the headline should be able to say what the project is.
+HEADLINE: %s
+FACTS: %s
+
+Answer as JSON:
+"subject": the one thing in the headline a stranger must recognise (the boxer, the subway train, the band playing, the city). Not a mood, not a side detail, not film equipment unless the project is about filming.
+"must_show": 2 or 3 plain, visible things that make it unmistakable. If the project has a genre (comedy, horror) one of them carries it. If it has a famous city, one of them is that city.
+"covers": 2 different scenes for the cover, 35 to 60 words each. Literal and specific: who, doing what, where, what light. The subject is big, about half the picture. Caught in the middle of the action. Something a good photographer would really shoot, a little surprising, never a stock-photo pose, never a lone silhouette in fog.
+"inside": 2 scenes, 25 to 45 words each, for two smaller pictures further on: first the story or the work itself, then the people or the place you would join. Different from the cover and from each other.
+"decoys": 5 headlines in the same style for OTHER projects of a similar kind, so the choice between them and the real one is hard but fair.
+Never real or famous people, film characters, costumes, logos, brands or readable text.%s'''
+PICK = '''This is the cover picture of an Instagram post, without its headline. Which headline belongs to it? Look only at what is in the picture.
+%s
+JSON: "pick": the number, "sees": what the picture shows in one sentence'''
+SCORE = '''You are a hard to please art director. Cover picture for: "%s"
+JSON:
+"subject": 0-10, how clearly the picture shows what the headline is about (10: obvious without reading; 5: only the mood fits; 0: something else)
+"stop": 0-10, would you stop scrolling. 8 is a strong magazine cover, 5 is stock photography
+"wrong": anything broken, fake looking, unintentionally funny, wrong hands or instruments, readable text, or a famous face. Empty string when there is nothing
+"better": one sentence on what to change'''
+LOOK = ('Photograph by an editorial photographer on assignment, 35mm lens, natural colour, real skin and fabric, real places with everyday clutter. Clear light with a direction, rich but true colours, sharp subject. Candid: nobody looks at the camera. '
+        'Ordinary unknown people. No text, letters, logos, watermarks, famous people, film characters or recognisable costumes.')
+
+
+def see(path, text, side=768):
+    from PIL import Image
+    im = Image.open(path).convert('RGB'); im.thumbnail((side, side)); b = io.BytesIO(); im.save(b, 'JPEG', quality=88)
+    return post.ask([{'role': 'user', 'content': [{'type': 'text', 'text': text}, {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()}}]}])
+
+
+def num(x):
+    m = re.search(r'\d+(\.\d+)?', str(x)); return float(m[0]) if m else 0
+
+
+def judge(path, headline, decoys):
+    """-> (passed, points, note). First blind, then with the headline."""
+    c = list(decoys)[:5] + [headline]; random.Random(headline + path).shuffle(c); p = see(path, PICK % '\n'.join('%d. %s' % (i + 1, h) for i, h in enumerate(c))); right = int(num(p.get('pick'))) == c.index(headline) + 1
+    v = see(path, SCORE % headline); a, b, w = num(v.get('subject')), num(v.get('stop')), str(v.get('wrong') or '').strip(); ok = right and a >= 8 and b >= 7 and not w
+    return ok, a + b + 4 * right - 4 * bool(w), 'blind %s, subject %d, stop %d%s | sees: %s | better: %s' % ('right' if right else 'WRONG', a, b, ', wrong: ' + w if w else '', p.get('sees', ''), v.get('better', ''))
+
+
+def pictures(headline, facts, s, day, rounds=3):
+    """-> [cover prompt, inside prompt, inside prompt] whose pictures passed, or None."""
+    note = ''; best = None
+    for r in range(rounds):
+        b = post.ask([{'role': 'user', 'content': BRIEF % (headline, facts, note)}]); print('brief', b.get('subject'), '|', b.get('must_show')); notes = []
+        for sc in b['covers'][:2]:
+            p = images.make(sc, 'cover', images.NEW, s, day, LOOK); ok, pts, why = judge(p, headline, b['decoys']); print('cover', 'PASS' if ok else 'no', pts, why, '|', sc[:140]); notes.append('"%s" -> %s' % (sc, why))
+            if ok and (best is None or pts > best[0]): best = (pts, sc)
+        if best: break
+        note = '\n\nThese were tried and turned down, so do something clearly different:\n' + '\n'.join(notes) + (note and '\n' + note.strip().split('\n', 1)[-1])
+    if not best: return None
+    out = [best[1]]
+    for sc in b['inside'][:2]:
+        for t in range(3):
+            p = images.make(sc, 'photo', images.NEW, s, day, LOOK); v = see(p, SCORE % headline); w = str(v.get('wrong') or '').strip(); print('inside', v.get('subject'), v.get('stop'), w, '|', sc[:110])
+            if not w and num(v.get('subject')) >= 5 and num(v.get('stop')) >= 6: break
+            sc = post.ask([{'role': 'user', 'content': 'Rewrite this photo scene so that the problem is gone, 25 to 45 words, literal, no text or logos in it. It illustrates "%s". Scene: %s\nProblem: %s %s\nJSON: "scene"' % (headline, sc, w, v.get('better', ''))}])['scene']
+        else: return None
+        out.append(sc)
+    return out
+
+
+def apply(slides, scenes):
+    """Puts the three scenes on the slides in order: cover, first photo, second photo."""
+    it = iter(scenes)
+    for x in slides:
+        if x['type'] in ('cover', 'photo'): [x.pop(k, None) for k in ('pexels', 'px', 'photo')]; x['ai'] = next(it); x['look'] = 'project'
+    return slides
+
+
+if __name__ == '__main__':
+    import datetime as dt
+    s = state.load(); day = dt.datetime.now(dt.timezone.utc).date().isoformat(); bad = []
+    for n in sys.argv[1:]:
+        f = os.path.join(ROOT, 'carousel', 'drafts', n + '.json'); d = json.load(open(f)); h = d['slides'][0]['text'].replace('\n', ' ').rstrip('.'); print('=====', h)
+        try: p = pictures(h, d['caption'].split('\n\n')[1], s, day)
+        except (images.NoImage, post.NoWriter, KeyError) as e: print('stopped', type(e).__name__, e); p = None
+        if not p: bad.append(n); continue
+        apply(d['slides'], p); json.dump(d, open(f, 'w'), indent=1, ensure_ascii=False)
+    state.save(s, False); print('no good picture for', bad)

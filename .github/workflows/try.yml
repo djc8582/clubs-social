@@ -11,6 +11,7 @@ jobs:
     timeout-minutes: 20
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q playwright pillow numpy && python3 -u tools/trywrite.py

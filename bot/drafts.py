@@ -1,7 +1,7 @@
 """Draws every carousel in carousel/drafts that has no slides yet, puts them on the `drafts` branch and lines them up for Telegram.
 A draft file: id, title (the Telegram line), when (New York time), caption, slides (photos by Pexels number)."""
 import datetime as dt, glob, hashlib, json, os, shutil, subprocess, sys, urllib.request, zoneinfo
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import images, photos, state
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import cover, images, photos, state
 NY = zoneinfo.ZoneInfo('America/New_York'); REPO = 'djc8582/clubs-social'; OUT = '/tmp/drafts'; run = lambda *a, **k: subprocess.run(a, check=True, **k)
 
 
@@ -22,10 +22,12 @@ def main():
         if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
         if d['id'] in have and d['id'] not in redo and (d['id'] not in soon or os.path.exists(mf) and open(mf).read() == mark): continue      # a queued one is redrawn when its look changes, never within an hour of posting
         day = dt.datetime.fromisoformat(d['when']).date() if d.get('when') else dt.date.today()
+        real = os.path.join(ROOT, 'data', 'covers', d['id'][4:] + '.jpg')                     # the real photo of the person or film, when somebody has given one
+        if os.path.exists(real): d['slides'][0].pop('ai', None); d['slides'][0]['photo'] = real
         try:
             for x in d['slides']:
                 if x.get('ai'):
-                    raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat())
+                    raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat(), cover.LOOK if x.get('look') else None)
                     from PIL import Image
                     x['photo'] = raw.replace('.jpg', '-fill.jpg').replace(os.path.join(OUT, 'ai'), '/tmp'); im = Image.open(raw); (im if x['type'] == 'cover' else images.fill(im)).resize(im.size, Image.LANCZOS).save(x['photo'], quality=95)
         except images.NoImage as e: print('SKIPPED', d['id'], e); continue
@@ -44,6 +46,7 @@ def main():
             wrong.append(d['id']); shutil.rmtree(o, True); [q.update(status='held') for q in s['queue'] if q['id'] == d['id'] and q['status'] in ('new', 'waiting')]; continue
         [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
+        [q.update(ai=any(x.get('ai') for x in d['slides'])) for q in s['queue'] if q['id'] == d['id']]
         drawn = True; open(os.path.join(o, 'mark.txt'), 'w').write(mark)
         if d.get('hold'): print('drawn for a look only', d['id']); continue
         new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], kick=d.get('kick') or d['slides'][0].get('kicker'), collab='nickbenakcasting' if (d.get('kick') or d['slides'][0].get('kicker')) == 'Casting call' else '', page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],

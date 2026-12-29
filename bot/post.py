@@ -1,7 +1,7 @@
 """One project post in the exact form of the past @clubs.create posts (compared with six of them on 2026-12-28).
 build(fields) -> slides + caption. check(fields, source) -> what is wrong with the writing. write(project) -> fields, by OpenAI, from the project's own words only."""
 import json, os, re, urllib.error, urllib.request
-MODELS = ['gpt-5-mini', 'gpt-4.1-mini']
+MODELS = ['gpt-6.2-sol', 'gpt-6.1-sol', 'gpt-5.4', 'gpt-4.1']                          # the first one the key can use
 FIELDS = ['kicker', 'headline', 'intro', 'intro_italic', 'line_kicker', 'line', 'line_italic', 'project', 'looking', 'extra', 'location', 'own', 'lead', 'about', 'types', 'save', 'send', 'tags']
 
 
