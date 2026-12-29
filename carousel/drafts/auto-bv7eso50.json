@@ -8,7 +8,8 @@
   {
    "type": "cover",
    "kicker": "Photographers",
-   "text": "NYC Street Fashion Zine Seeks Photographers, Writers and Editors."
+   "text": "NYC Street Fashion Zine Seeks Photographers, Writers and Editors.",
+   "pexels": 11404259
   },
   {
    "type": "intro",
@@ -18,7 +19,8 @@
   {
    "type": "photo",
    "kicker": "The project",
-   "text": "Street fashion inspired by personal travel stories. _All of it goes into one digital zine._"
+   "text": "Street fashion inspired by personal travel stories. _All of it goes into one digital zine._",
+   "pexels": 11855651
   },
   {
    "type": "body",
@@ -30,7 +32,8 @@
   {
    "type": "photo",
    "kicker": "How to join",
-   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._"
+   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._",
+   "pexels": 11880946
   },
   {
    "type": "body",
@@ -49,6 +52,5 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ],
- "hold": "photos"
+ ]
 }

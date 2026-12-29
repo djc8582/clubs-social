@@ -8,7 +8,8 @@
   {
    "type": "cover",
    "kicker": "Casting",
-   "text": "Chicago Screenwriter Seeks Actors for New Short Film Scripts."
+   "text": "Chicago Screenwriter Seeks Actors for New Short Film Scripts.",
+   "pexels": 26082755
   },
   {
    "type": "intro",
@@ -18,7 +19,8 @@
   {
    "type": "photo",
    "kicker": "The project",
-   "text": "New scripts are being written right now. _The writer wants to meet the actors first._"
+   "text": "New scripts are being written right now. _The writer wants to meet the actors first._",
+   "pexels": 8089647
   },
   {
    "type": "body",
@@ -30,7 +32,8 @@
   {
    "type": "photo",
    "kicker": "How to join",
-   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._"
+   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._",
+   "pexels": 19224452
   },
   {
    "type": "body",
@@ -49,6 +52,5 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ],
- "hold": "photos"
+ ]
 }

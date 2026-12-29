@@ -8,7 +8,8 @@
   {
    "type": "cover",
    "kicker": "Collaborators",
-   "text": "NYC and Miami SFX Makeup Project Seeks Filmmakers and Artists."
+   "text": "NYC and Miami SFX Makeup Project Seeks Filmmakers and Artists.",
+   "pexels": 8259341
   },
   {
    "type": "intro",
@@ -18,7 +19,8 @@
   {
    "type": "photo",
    "kicker": "The project",
-   "text": "Every character is original and built by hand. _Makeup, prosthetics and practical effects._"
+   "text": "Every character is original and built by hand. _Makeup, prosthetics and practical effects._",
+   "pexels": 31718971
   },
   {
    "type": "body",
@@ -30,7 +32,8 @@
   {
    "type": "photo",
    "kicker": "How to join",
-   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._"
+   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._",
+   "pexels": 31718967
   },
   {
    "type": "body",
@@ -49,6 +52,5 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ],
- "hold": "photos"
+ ]
 }

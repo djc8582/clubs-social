@@ -8,7 +8,8 @@
   {
    "type": "cover",
    "kicker": "Crew",
-   "text": "Short Film Headed for NYC Festivals Seeks an Editor, Remote."
+   "text": "Short Film Headed for NYC Festivals Seeks an Editor, Remote.",
+   "pexels": 13710686
   },
   {
    "type": "intro",
@@ -18,7 +19,8 @@
   {
    "type": "photo",
    "kicker": "The project",
-   "text": "The film is shot and the rough cut is solid. _Now it needs someone to finish it._"
+   "text": "The film is shot and the rough cut is solid. _Now it needs someone to finish it._",
+   "pexels": 6714952
   },
   {
    "type": "body",
@@ -30,7 +32,8 @@
   {
    "type": "photo",
    "kicker": "How to join",
-   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._"
+   "text": "The project is live on Clubs. _It’s free to apply, on your phone or on the web._",
+   "pexels": 7991578
   },
   {
    "type": "body",
@@ -49,6 +52,5 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ],
- "hold": "photos"
+ ]
 }
