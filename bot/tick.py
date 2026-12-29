@@ -4,7 +4,7 @@ reminded to add the audio. A carousel with status 'waiting' is a draft instead: 
 When something goes wrong the run fails, and GitHub mails the owner."""
 import datetime as dt, os, subprocess, sys, tempfile, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import ig, photos, state, tg
+import ask, ig, photos, state, tg
 LATE = dt.timedelta(hours=3)
 
 
@@ -19,6 +19,9 @@ def read(s):
             try: tg.call('answerCallbackQuery', callback_query_id=c['id'], text=say)
             except RuntimeError: pass
             continue
+        try:
+            if ask.answer(s, m): continue
+        except (RuntimeError, OSError) as e: print('photo', str(e)[:200]); continue
         t = (m.get('text') or '').split('@')[0].strip().lower()
         if t in ('/pause', '/resume'): s['paused'] = t == '/pause'; print(t)
 
@@ -71,7 +74,7 @@ def post(s):
 
 def main():
     s = state.load(); before = repr(s)
-    for f in (read, drafts):
+    for f in (read, drafts, ask.sunday):
         try: f(s)
         except (RuntimeError, OSError) as e: print(e)                         # Telegram being down must not stop the posts
     bad = post(s); today = dt.date.today(); age = (today - dt.date.fromisoformat(s['keys_made'])).days

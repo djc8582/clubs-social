@@ -1,7 +1,7 @@
 {
  "id": "culture-ted-lasso",
  "title": "Ted Lasso Started With a Shared PlayStation in Amsterdam.",
- "when": "2027-01-05T19:00",
+ "when": "2026-12-30T17:00",
  "hold": true,
  "caption": "Around 2001, Jason Sudeikis, Brendan Hunt and Joe Kelly were doing improv in Amsterdam. Sudeikis got everyone to chip in for a PlayStation. Hunt made him buy FIFA too, and taught him soccer.\n\nTwelve years later, Sudeikis played a clueless American coach in an NBC Sports ad, with Hunt next to him. In 2015 the three of them got back in a room to see what else he could be. Ted Lasso now has 13 Emmys, and season 5 is on the way.\n\nThe friends you mess around with might be your writers’ room. Comment CREATE and we’ll send you the invite to Clubs.\n\n[ted lasso, jason sudeikis, brendan hunt, joe kelly, boom chicago, apple tv, improv, premier league]",
  "sources": [
@@ -18,7 +18,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "Ted Lasso Started\nWith a Shared\nPlayStation in\nAmsterdam.",
-   "img": "179d201ecf7ecff2.jpg"
+   "photo_given": true
   },
   {
    "type": "intro",
@@ -29,7 +29,12 @@
    "type": "photo",
    "kicker": "The dressing room",
    "text": "They split the cost of a PlayStation. _One of them only wanted to skate._",
-   "ai": "A small improv theater in Amsterdam seen from backstage: three performers in silhouette at the edge of a bright little stage, about to walk on, a full intimate audience beyond them in warm haze. Ropes, brick wall, a bicycle leaning in the wings."
+   "commons": {
+    "id": "f4f04cc0",
+    "url": "https://cdn.stocksnap.io/img-thumbs/960w/CQHIFVY4HE.jpg",
+    "page": "https://stocksnap.io/photo/gamer-football-CQHIFVY4HE",
+    "credit": ""
+   }
   },
   {
    "type": "body",
@@ -44,7 +49,12 @@
    "type": "photo",
    "kicker": "The ad",
    "text": "Twelve years later, _NBC needed a commercial._",
-   "ai": "An empty rain-soaked English football pitch at dawn seen from the dugout, one person in a tracksuit in silhouette standing alone in the centre circle looking the wrong way. Floodlights in mist, wet green grass, empty old stands."
+   "commons": {
+    "id": "2520f4c6",
+    "url": "https://cdn.stocksnap.io/img-thumbs/960w/KTQZYM7YXM.jpg",
+    "page": "https://stocksnap.io/photo/still-items-KTQZYM7YXM",
+    "credit": ""
+   }
   },
   {
    "type": "body",
@@ -59,7 +69,7 @@
    "type": "photo",
    "kicker": "The idea",
    "text": "They got back in a room _and kept going._",
-   "ai": "Late at night in a small messy apartment, three friends in silhouette are mid-argument and laughing: one stands on the couch pointing at a wall covered in blank paper notes, one throws a crumpled ball of paper, one doubles over laughing on the floor. A single warm floor lamp, takeout boxes, city lights in the window."
+   "pexels": 18383829
   },
   {
    "type": "body",
@@ -74,7 +84,12 @@
    "type": "photo",
    "kicker": "The record",
    "text": "Thirteen Emmys. _One shared console._",
-   "ai": "A huge stadium at night seen from high in the stands, tens of thousands of people in silhouette with scarves raised, blazing floodlights and drifting smoke over a bright green pitch."
+   "commons": {
+    "id": "7481d964",
+    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3Bid2s5Nzkta3oyZHo4bmYuanBn.jpg",
+    "page": "https://www.rawpixel.com/image/6111492/photo-image-public-domain-person-free",
+    "credit": ""
+   }
   },
   {
    "type": "body",
@@ -94,5 +109,6 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ]
+ ],
+ "photo_of": "Jason Sudeikis as Ted Lasso"
 }

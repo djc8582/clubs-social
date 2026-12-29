@@ -2,6 +2,14 @@
 import json, os, urllib.error, urllib.request, uuid
 
 
+def file(i):
+    """What somebody sent to the group."""
+    t = (os.environ.get('TELEGRAM_BOT_TOKEN') or '').strip(); p = call('getFile', file_id=i)['file_path']
+    try:
+        with urllib.request.urlopen('https://api.telegram.org/file/bot%s/%s' % (t, p), timeout=120) as r: return r.read()
+    except (urllib.error.URLError, OSError): raise RuntimeError('telegram: the file did not come')
+
+
 def call(m, _file=None, **k):
     t = (os.environ.get('TELEGRAM_BOT_TOKEN') or '').strip(); url = 'https://api.telegram.org/bot%s/%s' % (t, m)
     if _file:

@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - run: git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
+      - run: git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com; pip install -q --break-system-packages pillow
       - env:
           WAIT: "50"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

@@ -40,11 +40,14 @@ def write(s): json.dump(s, open(F, 'w'), indent=1, ensure_ascii=False)
 def save(s, push=False, why='state'):
     global _base
     if not push or not os.environ.get('GITHUB_ACTIONS'): write(s); return True
-    d = os.path.dirname(F); keep = {f: open(os.path.join(d, f), 'rb').read() for f in os.listdir(d) if f != 'state.json' and git('status', '--porcelain', 'data/' + f).stdout.strip()}
+    d = os.path.dirname(F); keep = {}                                    # files this run made or changed, laid over the newest copy
+    for l in git('status', '--porcelain', '-uall', '-z', 'data', 'carousel/drafts').stdout.split('\0'):
+        f = l[3:]; p = os.path.join(ROOT, f)
+        if f and f != 'data/state.json' and os.path.isfile(p) and (f.startswith('data/') or f.endswith('.json') and l[:2] != '??'): keep[p] = open(p, 'rb').read()
     for i in range(8):
         if git('fetch', '-q', 'origin', 'main').returncode == 0:
             git('reset', '-q', '--hard', 'FETCH_HEAD'); theirs = dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {})); theirs['chat'] = theirs['chat'] or s['chat']; m = merge(_base, s, theirs); write(m)
-            for f, b in keep.items(): open(os.path.join(d, f), 'wb').write(b)
+            for f, b in keep.items(): os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'wb').write(b)
             git('add', 'data', 'carousel/drafts')                       # drafts made by the machine are kept too, so they can be drawn again
             if git('diff', '--cached', '--quiet').returncode == 0: ok = True
             else: git('commit', '-qm', why + ' [skip ci]'); ok = git('push', '-q', 'origin', 'HEAD:main').returncode == 0

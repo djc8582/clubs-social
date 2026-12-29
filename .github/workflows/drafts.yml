@@ -13,6 +13,7 @@ jobs:
     timeout-minutes: 40
     env:
       GITHUB_TOKEN: ${{ github.token }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +22,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: |
           git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
-          pip install -q playwright pillow numpy
+          pip install -q playwright pillow numpy 'opencv-python-headless<5'
       - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py
 # photos that vanish are replaced
 # key added
@@ -33,3 +34,4 @@ jobs:
 # exactly like the past posts
 # pictures about the post
 # culture covers show the film or show
+# faces are found by themselves

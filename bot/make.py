@@ -32,12 +32,31 @@ def spot(x): return 'Online' if x['place'] == 'Online' else ', '.join(k for k in
 def spoken(s): return re.sub(r'\s+', ' ', re.sub(r'\bDPs?\b', 'camera people', s.replace('&', 'and').replace('/', ' ').replace('—', ',').replace('–', ',').replace('R and B', 'R and B'))).strip()
 
 
+KINDS = [('table read', r'table read'), ('sketch', r'sketch'), ('skit', r'\bskit'), ('improv group', r'improv'), ('music video', r'music video'), ('short film', r'short film|\bshort\b'), ('web series', r'web ?series|microseries'), ('play', r'\bplay\b|stage play'), ('documentary', r'documentary'), ('podcast', r'podcast'), ('band', r'\bband\b'), ('album', r'album|\bep\b'), ('film', r'film|movie'), ('zine', r'zine'), ('project', r'.')]
+WANTED = ['actor', 'lead', 'performer', 'comedian', 'voice', 'dancer', 'singer', 'musician', 'model', 'writer', 'dp', 'filmmaker']
+
+
+def role(x): return next((r for w in WANTED for r in x['roles'] if w in r.lower()), x['roles'][0] if x['roles'] else 'people')
+
+
+def best_first(items):
+    """The project most people could say yes to opens the reel: the one looking for actors or performers."""
+    return sorted(items, key=lambda x: next((i for i, w in enumerate(WANTED) if any(w in r.lower() for r in x['roles'])), 99))
+
+
+def hook(x):
+    """On screen from the first frame: what it is, and who it needs."""
+    k = next(k for k, rx in KINDS if re.search(rx, (x['title'] + ' ' + x.get('about', '')[:200]).lower())); p = {'New York': 'NYC', 'Los Angeles': 'LA'}.get(x['place'], x['place'] or ''); return [('%s %s' % (p, k)).strip().upper(), 'NEEDS ' + role(x).upper() if x['roles'] else 'IS OPEN RIGHT NOW']
+
+
 def lines(t, items, seed):
-    """The dealer's words. Only what the project page says: its title and who it asks for."""
-    r = random.Random(seed); n = len(items); say = t['say'].replace('{N}', WORD[n]); hello = r.choice(['Sit down. I got %s tonight.', 'You made it. I got %s tonight.', 'Take a seat. %s, fresh deck.', 'Pull up a chair. I got %s.']) % say; hello = hello[:1].upper() + hello[1:]
-    hello = re.sub(r'(?<=\. )([a-z])', lambda m: m[1].upper(), hello); tpl = ['%s. They need %s.', "%s. That one's for %s.", '%s. Looking for %s.', '%s. Calling %s.']; r.shuffle(tpl); out = [hello]
+    """The dealer's words. Only what the project page says: its title and who it asks for. No hello: the first line is already the first project."""
+    r = random.Random(seed); n = len(items); tpl = ['%s. They need %s.', "%s. That one's for %s.", '%s. Looking for %s.', '%s. Calling %s.']; r.shuffle(tpl); out = []; sing = {'lead actor': 'a lead', 'camera operator': 'a camera operator', 'composer': 'a composer', 'drummer': 'a drummer', 'bassist': 'a bassist', 'guitarist': 'a guitarist', 'stylist': 'a stylist', 'makeup artist': 'a makeup artist'}
     for i, x in enumerate(items):
-        ro = [spoken(k) for k in x['roles'][:2]]; ro = [k if k.startswith('R and') else k.lower() for k in ro]; sing = {'lead actor': 'a lead', 'camera operator': 'a camera operator', 'composer': 'a composer', 'drummer': 'a drummer', 'bassist': 'a bassist', 'guitarist': 'a guitarist', 'stylist': 'a stylist', 'makeup artist': 'a makeup artist'}
+        ro = [spoken(k) for k in x['roles'][:2]]; ro = [k if k.startswith('R and') else k.lower() for k in ro]
+        if not i and not x['roles']: out.append('%s. %s.' % ('You can do this one from home' if x['place'] == 'Online' else 'This one’s in %s, and it’s open' % (x['place'] or 'your city'), spoken(x['title']))); continue
+        if not i:
+            w = spoken(role(x)).lower(); w = sing.get(w, w); out.append('%s %s. %s.' % ('You can do this from home. They need' if x['place'] == 'Online' else 'Somebody in %s needs' % (x['place'] or 'your city'), w, spoken(x['title']))); continue
         if any(k.rstrip('s') in x['title'].lower() for k in ro) or not ro: out.append(('And ' if i == n - 1 else '') + spoken(x['title']) + '. Could be you.'); continue
         who = ' and '.join(sing.get(k, k) for k in ro); out.append(('And ' if i == n - 1 else '') + ('%s. They still need %s.' if i == n - 1 else tpl[i % 4]) % (spoken(x['title']), who))
     return out + ['All on Clubs. Free to apply. So, you in?']
@@ -59,11 +78,11 @@ def caption(t, items):
 def render(style, topic, items, out, day, s):
     t = pick.TOPICS[topic]; n = len(items); os.makedirs(MEDIA, exist_ok=True); tmp = os.path.join(ROOT, 'casting-list' if style == 'list' else 'casting-ps2', 'job.json')
     if style == 'dealer':
-        a, b = t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[:2], t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
+        items = best_first(items); a, b = t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[:2], t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
         for i, x in enumerate(items):
             low = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, low)] + ['clap', 'reel', 'script', 'cam', 'mask', 'tv', 'wave', 'vinyl', 'drum', 'guitar', 'mic']; art = next(k for k in c if k not in seen); seen.append(art)
             its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'] or 'Clubs', format=x['format'], art=art, pal=i + day.toordinal() % 6))
-        json.dump(dict(title=[' '.join(a), b], tag=t['short'].format(n='').strip().upper(), items=its), open(tmp, 'w')); vd = os.path.join(ROOT, 'media', 'voice'); voice(lines(t, items, '%s%s' % (day, topic)), vd)
+        json.dump(dict(title=[' '.join(a), b], tag=t['short'].format(n='').strip().upper(), hook=hook(items[0]), items=its), open(tmp, 'w')); vd = os.path.join(ROOT, 'media', 'voice'); voice(lines(t, items, '%s%s' % (day, topic)), vd)
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-ps2', 'render.py'), tmp, vd, out], check=True)
     else:
         json.dump(dict(slug='x', headline=t['head'], short=t['short'], date=day.strftime('%b ') + str(day.day), photo=photo(t['photo'], s, day), items=[dict(id=x['id'], title=x['title'], needs=x['needs'], where=spot(x)) for x in items]), open(tmp, 'w'))
