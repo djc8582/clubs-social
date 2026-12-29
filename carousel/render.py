@@ -48,6 +48,7 @@ def main(spec, out):
             f = out / f'slide_{i:02d}.jpg'
             if d['type'] == 'fixed': Image.open(ROOT / 'assets' / d['file']).convert('RGB').save(f, quality=95); continue
             tmp.write_text(slide(d, spec.parent), encoding='utf8'); pg.goto(tmp.as_uri()); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(200)
+            pg.evaluate("()=>{const h=document.querySelector('.h');if(!h)return;h.style.whiteSpace='nowrap';let z=104;while(h.scrollWidth>962&&z>84){z--;h.style.fontSize=z+'px';h.style.lineHeight=z*.976+'px'}}")          # a long line makes the headline smaller, it never breaks
             low = pg.evaluate("()=>Math.max(...[...document.querySelectorAll('.t,.h')].map(e=>e.getBoundingClientRect().bottom),0)")
             if low > (1205 if d['type'] == 'intro' else 1290): print(f'WARNING slide {i}: text runs too low ({low:.0f}px), shorten it')
             Image.open(io.BytesIO(pg.screenshot())).convert('RGB').save(f, quality=95)
