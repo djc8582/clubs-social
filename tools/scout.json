@@ -1,4 +1,5 @@
-{"ted": {"pexels": ["writers room sticky notes wall", "friends brainstorming night apartment", "screenplay pages coffee table overhead"], "search": ["writers room", "sticky notes wall", "whiteboard ideas"]},
- "eggers": {"pexels": ["school auditorium stage empty curtain", "gothic castle fog night", "full moon forest dark wolf", "old black and white film projector"]},
- "evil": {"pexels": ["abandoned cabin in woods fog", "super 8 film camera hands", "fake blood makeup hand horror", "film reel projector beam dark"]},
- "russo": {"pexels": ["credit cards cut stack dark", "independent film crew small apartment shoot", "Cleveland skyline night", "movie theater crowd premiere screen"]}}
+{"dune": {"search": ["sand dunes desert", "storyboard drawing", "desert dune person walking", "pencil sketch notebook"], "pexels": ["sahara sand dunes golden light", "lone person walking desert dunes", "hand drawing pencil sketch paper dark"]},
+ "ody": {"search": ["stormy sea waves", "16mm film camera", "London street black and white", "greek temple sunset"], "pexels": ["stormy dark ocean waves", "vintage film camera black and white", "London street black and white fog"]},
+ "egg": {"search": ["theater stage curtain", "farmhouse winter fog", "castle fog"], "pexels": ["empty theater stage red curtain", "lonely wooden house foggy field"]},
+ "evil": {"search": ["abandoned cabin woods", "log cabin night", "fireplace fire dark", "movie theater audience"], "pexels": ["old cabin dark forest night", "wood fire fireplace dark"]},
+ "russo": {"search": ["snow street night town", "old telephone", "movie theater marquee night"], "pexels": ["snowy mountain town main street night", "vintage phone dark room", "cinema marquee night"]}}

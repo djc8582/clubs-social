@@ -50,7 +50,7 @@ OPEN = [("These are some creative opportunities you won't want to pass on.", ["Y
 
 def opener(items, day):
     """The first line is for everybody who makes things, never one city or one job. A new one each time. -> (what he says, what the screen says)"""
-    say, big = OPEN[(day.toordinal() // 2 + 0) % len(OPEN)]; n = len(items); return say % NUM[n] if '%' in say else say, [b % n if '%' in b else b for b in big]
+    say, big = OPEN[(day.toordinal() + 0) % len(OPEN)]; n = len(items); return say % NUM[n] if '%' in say else say, [b % n if '%' in b else b for b in big]
 
 
 def lines(t, items, seed, say):
