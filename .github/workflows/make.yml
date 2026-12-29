@@ -43,4 +43,5 @@ jobs:
       - name: Draft tomorrow's casting carousel
         env:
           IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
-        run: (python3 bot/history.py || true); python3 -u bot/autodraft.py && python3 -u bot/drafts.py
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: (python3 bot/history.py || true); python3 -u bot/autodraft.py && python3 -u bot/drafts.py; r=$?; if [ -f /tmp/missing ]; then echo "no post for: $(cat /tmp/missing)"; exit 1; fi; exit $r

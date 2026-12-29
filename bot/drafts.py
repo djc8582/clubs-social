@@ -15,7 +15,7 @@ def main():
     url = 'https://x-access-token:%s@github.com/%s' % (os.environ['GITHUB_TOKEN'], REPO)
     if subprocess.run(['git', 'clone', '-q', '-b', 'drafts', url, OUT], capture_output=True).returncode: run('git', 'init', '-q', '-b', 'drafts', OUT)
     soon = {q['id'] for q in s['queue'] if q['status'] in ('new', 'waiting') and dt.datetime.fromisoformat(q['slot']) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=1)}
-    redo = os.environ.get('REDO', '').split(); new = []; drawn = False
+    redo = os.environ.get('REDO', '').split(); new = []; wrong = []; drawn = False
     for f in sorted(glob.glob(os.path.join(ROOT, 'carousel', 'drafts', '*.json'))):
         d = json.load(open(f)); d['id'] = 'car-' + d['id']
         mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
@@ -39,16 +39,20 @@ def main():
                     open(p, 'wb').write(b)
                 x['px'] = n; photos.take(s, n, day)
         t = os.path.join(ROOT, 'carousel', 'drafts', '_job.json'); json.dump(d, open(t, 'w')); o = os.path.join(OUT, d['id']); shutil.rmtree(o, True)
-        run(sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), t, o); os.remove(t); [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
+        r = subprocess.run([sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), t, o]).returncode; os.remove(t)
+        if r:                                                                      # never let a post out that is not like ours
+            wrong.append(d['id']); shutil.rmtree(o, True); [q.update(status='held') for q in s['queue'] if q['id'] == d['id'] and q['status'] in ('new', 'waiting')]; continue
+        [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
         drawn = True; open(os.path.join(o, 'mark.txt'), 'w').write(mark)
         if d.get('hold'): print('drawn for a look only', d['id']); continue
         new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], kick=d.get('kick') or d['slides'][0].get('kicker'), collab='nickbenakcasting' if (d.get('kick') or d['slides'][0].get('kicker')) == 'Casting call' else '', page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
                         caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting' if d.get('draft') else 'new')); print('drawn', d['id'], len(js))
     if not drawn and not os.path.isdir(os.path.join(OUT, 'ai')): return
-    if not subprocess.run(['git', '-C', OUT, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip(): print('nothing new'); return
+    if not subprocess.run(['git', '-C', OUT, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip(): print('nothing new'); wrong and (state.save(s, True, 'held back'), sys.exit('held back: ' + ', '.join(wrong))); return
     for a in (['config', 'user.name', 'clubs-social'], ['config', 'user.email', 'clubs-social@users.noreply.github.com'], ['add', '-A'], ['commit', '-qm', 'drafts']): run('git', '-C', OUT, *a)
     run('git', '-C', OUT, 'push', '-q', url, 'drafts'); s['queue'] += [q for q in new if q['id'] not in have]; state.save(s, True, 'new drafts')
+    if wrong: sys.exit('held back, not like our posts: ' + ', '.join(wrong))
 
 
 if __name__ == '__main__': main()
