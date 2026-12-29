@@ -1,0 +1,24 @@
+name: drafts
+# Draws new carousel drafts. Nothing here posts.
+on:
+  workflow_dispatch:
+  push:
+    paths: [carousel/drafts/*.json, .github/workflows/drafts.yml]
+permissions:
+  contents: write
+concurrency: drafts
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
+          pip install -q playwright pillow
+      - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py

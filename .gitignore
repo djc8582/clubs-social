@@ -7,3 +7,5 @@ silent.mp4
 .env*
 media/
 */job.json
+carousel/drafts/px-*
+carousel/drafts/_job.json
