@@ -1,0 +1,14 @@
+name: collabtest
+# Uploads only. Nothing is published.
+on:
+  push:
+    paths: [bot/collabtest.py]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 bot/collabtest.py; python3 bot/history.py show | cut -c1-120
