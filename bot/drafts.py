@@ -14,12 +14,13 @@ def main():
     s = state.load(); have = {q['id'] for q in s['queue']}; shutil.rmtree(OUT, True)
     url = 'https://x-access-token:%s@github.com/%s' % (os.environ['GITHUB_TOKEN'], REPO)
     if subprocess.run(['git', 'clone', '-q', '-b', 'drafts', url, OUT], capture_output=True).returncode: run('git', 'init', '-q', '-b', 'drafts', OUT)
+    soon = {q['id'] for q in s['queue'] if q['status'] in ('new', 'waiting') and dt.datetime.fromisoformat(q['slot']) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=1)}
     redo = os.environ.get('REDO', '').split(); new = []; drawn = False
     for f in sorted(glob.glob(os.path.join(ROOT, 'carousel', 'drafts', '*.json'))):
         d = json.load(open(f)); d['id'] = 'car-' + d['id']
-        if d['id'] in have and d['id'] not in redo: continue
         mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
         if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
+        if d['id'] in have and d['id'] not in redo and (d['id'] not in soon or os.path.exists(mf) and open(mf).read() == mark): continue      # a queued one is redrawn when its look changes, never within an hour of posting
         try:
             for x in d['slides']:
                 if x.get('ai'):
