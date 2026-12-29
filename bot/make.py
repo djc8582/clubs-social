@@ -113,7 +113,7 @@ def main():
         taken |= set(ids); s['topics'][topic] = ds; s['used'].update({k: ds for k in ids}); log('made', qid, style, [x['title'] for x in items])
         s['queue'].append(dict(id=qid, account='nickbenakcasting', style=style, topic=topic, ids=ids, slot=slot('nickbenakcasting', i, day), url=RAW + 'media/%s.mp4' % qid, caption=caption(pick.TOPICS[topic], items), status='new'))
     st = json.load(open(os.path.join(HERE, 'stories.json'))); done = {q['id'] for q in s['queue']} | set(s.get('stories_done', [])); left = [x for x in st if x['id'] not in done]
-    for i in range(2):
+    for i in ((0, 1) if len(left) > 8 else (1,)):                          # two a day while there are plenty, else one, at 8 PM
         if ('clubs.create', slot('clubs.create', i, day)) in have or not left: continue
         x = left.pop(0); s['queue'].append(dict(id=x['id'], account='clubs.create', style='story', slot=slot('clubs.create', i, day), url=RAW + 'story-videos/' + x['file'], caption=x['caption'], status='new')); s.setdefault('stories_done', []).append(x['id'])
     if len(left) <= 4: notes.append('%s story videos left after these for @clubs.create.' % (len(left) or 'No'))
