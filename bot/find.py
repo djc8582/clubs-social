@@ -4,8 +4,12 @@ import concurrent.futures as cf, json, os, re, sys, urllib.error, urllib.request
 MODELS = ['gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-2.5-flash']
 ASK = '''Search Google for real, existing photos for the cover of an Instagram post. Do not generate or describe imaginary images.
 Wanted: %s
-Rules: at least 1500 px on the short side, sharp, no watermark, no text on top, a clean outline so the subject can be cut out. Prefer official press photos, studio stills, Getty or Wikimedia Commons pages. No fan art, no AI images.
+Rules: at least 1500 px on the short side, sharp, no watermark, no text on top, fills a tall 4:5 frame on its own with the main thing in the upper half. Prefer official press photos, studio stills, Getty or Wikimedia Commons pages. No fan art, no AI images.
 Only list pages you really found in search. Give the 6 best as JSON and nothing else: [{"page": "https://...", "what": "what the photo shows", "owner": "who took or owns it", "free": "yes, no or unknown", "why": "why it works as a cover"}]'''
+STOCK = '''Search Google for real, free stock photographs on pexels.com. Do not imagine any.
+Wanted: %s
+Rules: only photo pages whose address looks like https://www.pexels.com/photo/some-words-1234567/ that you really found in search. No AI pictures, no illustrations. Dramatic light, close up, one clear subject.
+Give up to 10 as JSON and nothing else: [{"page": "https://www.pexels.com/photo/...", "what": "what the photo shows"}]'''
 
 
 class NoFinder(RuntimeError): pass
@@ -49,7 +53,7 @@ def alive(url):
 
 
 def find(want):
-    text, seen = gemini(ASK % want); got = parse(text)
+    text, seen = gemini(STOCK % want[6:] if want.startswith('stock:') else ASK % want); got = parse(text)
     with cf.ThreadPoolExecutor(6) as ex: st = list(ex.map(lambda x: alive(x['page']), got))
     return dict(want=want, options=[dict(x, check=c) for x, c in zip(got, st) if c not in ('dead', 'not a page')], searched=[u for u, _ in seen][:12], raw='' if got else text[:1500])
 

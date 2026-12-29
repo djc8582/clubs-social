@@ -22,7 +22,6 @@ jobs:
       - run: |
           git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
           pip install -q playwright pillow numpy
-      - run: if ls data/covers/*/main.* >/dev/null 2>&1; then pip install -q 'rembg[cpu]' scipy; fi
       - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py
 # photos that vanish are replaced
 # key added

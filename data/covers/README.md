@@ -1,7 +1,9 @@
 # Cover photos
-Put photos in `data/covers/<post id>/` and the cover is made by itself (for example `data/covers/culture-russo/`).
-- `main.jpg`: the person or thing in front. It is cut out. Sharp, at least 1000 px.
-- `back.jpg` (optional): goes behind it.
-- `style.json` (optional): `{"color": "#2fbf4a", "bg": "glow" | "photo", "back": "circle" | "cut" | "full", "side": "left" | "right", "pos": "left" | "right", "big": "$600M"}`
+`wanted.json` lists the culture posts: the headline and the exact path to save a photo to.
+Commit one photo to that path on `main` and the cover is made by itself. The whole photo fills the cover, no AI. Nothing is added except the fade, the headline and the word Clubs.
 
-png and webp work too. A folder whose photos can't be used is skipped and the post is not drawn. Culture posts stay on hold until `"hold": true` is taken out of the draft.
+- jpg, png or webp, always named `main`. Sharp, at least 1080 x 1350. Tall photos fit best. No text or watermark on it.
+- The headline covers the bottom 40%, so the face or main thing belongs in the upper half.
+- `style.json` next to it (optional): `{"x": 0.5, "y": 0.35}` is the part of the photo to keep in the middle, from 0 (left, top) to 1 (right, bottom).
+
+A folder whose photo can't be used is skipped and the post is not drawn. Culture posts stay on hold until `"hold": true` is taken out of the draft.

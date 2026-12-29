@@ -1,0 +1,27 @@
+[
+ {
+  "id": "culture-eggers",
+  "headline": "Robert Eggers’ High School Play Was Nosferatu. Werwulf Just Opened to $20M.",
+  "save_to": "data/covers/culture-eggers/main.jpg"
+ },
+ {
+  "id": "culture-evil-dead",
+  "headline": "They Made a $1,600 Horror Short to Beg for Money. It Became Evil Dead.",
+  "save_to": "data/covers/culture-evil-dead/main.jpg"
+ },
+ {
+  "id": "culture-owen-wilson",
+  "headline": "Owen Wilson Blew His Audition for Ben Stiller. They’ve Made 13 Movies.",
+  "save_to": "data/covers/culture-owen-wilson/main.jpg"
+ },
+ {
+  "id": "culture-russo",
+  "headline": "The Russo Brothers Maxed Out Credit Cards. Now Doomsday Has Made $600M.",
+  "save_to": "data/covers/culture-russo/main.jpg"
+ },
+ {
+  "id": "culture-ted-lasso",
+  "headline": "Ted Lasso Started With a Shared PlayStation in Amsterdam.",
+  "save_to": "data/covers/culture-ted-lasso/main.jpg"
+ }
+]

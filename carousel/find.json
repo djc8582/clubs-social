@@ -1,5 +1,18 @@
 {
- "russo": ["The Russo brothers, Anthony and Joe, standing together, ideally at an Avengers: Doomsday event, chest up, both faces sharp", "The Doctor Doom mask from official Avengers: Doomsday images, straight on and large in the frame"],
- "owen-wilson": ["Owen Wilson and Ben Stiller together in Zoolander, both faces visible, ideally the walk-off scene"],
- "ted-lasso": ["Jason Sudeikis as Ted Lasso on the soccer field, waist up"]
+ "russo": [
+  "stock:a hand holding several credit cards, close up, dark background",
+  "stock:a packed dark movie theater audience seen from behind, facing a bright screen",
+  "The Doctor Doom mask from official Avengers: Doomsday images, large in the frame",
+  "Joe and Anthony Russo together, chest up, both faces sharp"
+ ],
+ "ted-lasso": [
+  "stock:hands holding a PlayStation controller, close up, dark room, TV glow",
+  "stock:a soccer ball on wet grass under stadium floodlights at night, low angle",
+  "Jason Sudeikis as Ted Lasso on the soccer field, waist up"
+ ],
+ "owen-wilson": [
+  "stock:a fashion runway show, models walking toward the camera under bright lights",
+  "stock:an actor auditioning in front of a camera, close up, dark room",
+  "Owen Wilson and Ben Stiller together in Zoolander, both faces visible"
+ ]
 }

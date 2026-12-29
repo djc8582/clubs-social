@@ -29,7 +29,7 @@ def main():
         day = dt.datetime.fromisoformat(d['when']).date() if d.get('when') else dt.date.today()
         real = os.path.join(ROOT, 'data', 'covers', d['id'][4:] + '.jpg')                     # the real photo of the person or film, when somebody has given one
         if os.path.exists(real): [d['slides'][0].pop(k, None) for k in ('ai', 'img')]; d['slides'][0]['photo'] = real
-        elif os.path.isdir(real[:-4]):                                              # photos put there by a person or by their own finder: the cover is a collage of them
+        elif os.path.isdir(real[:-4]):                                              # photos put there by a person or by their own finder: the whole photo is the cover
             import collage
             try: d['slides'][0]['photo'] = collage.make(real[:-4], '/tmp/collage-%s.jpg' % d['id']); [d['slides'][0].pop(k, None) for k in ('ai', 'img')]
             except Exception as e: print('SKIPPED', d['id'], 'the cover photos do not work:', e); continue
