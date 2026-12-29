@@ -1,4 +1,4 @@
-# NYC Classical Music Portfolio Building Seeks Musicians
+# NYC Composer Seeks Classical Musicians to Play New Work Live
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-NYC Classical Music Portfolio Building seeks musicians. Here’s how to apply.
+NYC composer seeks classical musicians to play new compositions live. Here’s how to apply.
 
 
 
-In their words: “Looking for talented, advanced-level classical musicians to play my compositions live.” The team is looking for musicians, and it’s based in NYC. Full details are on the project page.
+A composer based at Columbia University is looking for talented, advanced classical musicians to play their compositions live. They get a recording of the work, and you get one to add to your performance reel. Full details are on the project page.
 
 
 
@@ -30,14 +30,20 @@ To apply, search “Classical Music Portfolio Building” on Clubs. It’s free 
 
 
 
-Clubs is a creative collaboration app where you post your short film, series, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+Clubs is a creative collaboration app where you post your composition, album, film or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
 
 
 
 Comment CREATE and we’ll DM you the link to the project.
 
-Save this if you know someone who’d be perfect for it.
+Save this if your performance reel needs something nobody has heard before.
+
+Send it to the friend who still practices scales for fun.
 
 
 
-\#auditions \#musicians \#nycmusicians \#newband
+Link in bio to post your first project.
+
+
+
+[classical music, classical musicians, composer, new music, contemporary classical, live performance, chamber music, violinist, cellist, pianist, string quartet, performance reel, recording session, musicians wanted, columbia university, nyc musicians, nyc classical, music students, emerging composers, gen z creatives, find collaborators, clubs app]

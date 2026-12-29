@@ -1,4 +1,4 @@
-# NYC Subway Film ‘By The Light’ Seeks DPs
+# NYC Subway Film ‘By The Light’ Seeks DPs, a New One for Every Shot
 
 ![1](slide_01.jpg)
 
@@ -38,6 +38,12 @@ Comment CREATE and we’ll DM you the link to the project.
 
 Save this if you’ve ever missed your stop because the light was that good.
 
+Send it to the friend who films out of the train window every single time.
 
 
-\#nycfilm \#cinematography \#directorofphotography \#nycsubway \#castingcall
+
+Link in bio to post your first project.
+
+
+
+[cinematography, director of photography, dp, cinematographers, nyc subway, subway film, natural light, available light, indie film, short film, experimental film, collaborative film, film crew, crew call, street cinematography, nyc film, nyc filmmakers, new york city, nyc creatives, gen z creatives, find collaborators, clubs app]

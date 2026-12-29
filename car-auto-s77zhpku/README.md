@@ -1,4 +1,4 @@
-# NYC Rock/Techno Band Seeks Drummer and Bassist
+# NYC Rock/Techno Band Seeks Drums, Bass, Guitar and Vocals
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-NYC Rock/Techno Band seeks a drummer and a bassist. Here’s how to apply.
+NYC rock/techno band seeks drums, bass, guitar and vocalists. Here’s how to apply.
 
 
 
-In their words: “We can work on our original work together.” The team is looking for a drummer, a bassist and a guitarist, and it’s based in NYC. Full details are on the project page.
+The band starts with a singer who plays guitar and synthesizer. They’re looking for drums, bass, guitar and vocalists to work on original songs together, and it’s based in NYC. Full details are on the project page.
 
 
 
@@ -30,14 +30,20 @@ To apply, search “Rock/Techno Band” on Clubs. It’s free in the app or on t
 
 
 
-Clubs is a creative collaboration app where you post your band, film, series or album, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+Clubs is a creative collaboration app where you post your band, album, film or series, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
 
 
 
 Comment CREATE and we’ll DM you the link to the project.
 
-Save this if you know someone who’d be perfect for it.
+Save this if you’ve been waiting for a reason to plug in again.
+
+Send it to the friend who owns a synthesizer and no bandmates.
 
 
 
-\#auditions \#musicians \#nycmusicians \#newband
+Link in bio to post your first project.
+
+
+
+[rock band, techno, band auditions, join a band, drummer, bassist, guitarist, vocalist, singer, synthesizer, original music, new band, musicians wanted, nyc musicians, nyc band, nyc drummer, brooklyn musicians, electronic rock, bandmates, gen z creatives, find collaborators, clubs app]

@@ -1,4 +1,4 @@
-# NYC Music Video ‘Unexpected Roads’ Seeks Crew
+# NYC Music Video ‘Unexpected Roads’ Seeks Crew for a City Night
 
 ![1](slide_01.jpg)
 
@@ -22,7 +22,7 @@ NYC music video “Unexpected Roads” seeks a crew for one cinematic New York n
 
 
 
-An independent singer-songwriter is making a video about strangers, romance and adventure, with 90s supermodel glamour and a little James Bond. The project is looking for a director or videographer, camera operator, editor, stylist, makeup and hair, producers and PAs, all in New York. Ask about dates and pay before you commit.
+An independent singer-songwriter is making a video about strangers, romance and adventure, with 90s supermodel glamour and a little James Bond. The project is looking for a director or videographer, camera operator, editor, stylist, makeup and hair, producers and PAs, all in New York. Ask about dates and pay before you commit. Full details are on the project page.
 
 
 
@@ -30,7 +30,7 @@ To apply, search “NYC Music Video” on Clubs. It’s free in the app or on th
 
 
 
-Clubs is a creative collaboration app where you post your music video, series, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+Clubs is a creative collaboration app where you post your music video, album, series or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
 
 
 
@@ -38,6 +38,12 @@ Comment CREATE and we’ll DM you the link to the project.
 
 Save this if you’ve always wanted to shoot the city at night.
 
+Send it to the friend who looks like they’re in a music video on the way to the deli.
 
 
-\#musicvideo \#nycfilm \#filmcrew \#nycstylist \#makeupartist
+
+Link in bio to post your first project.
+
+
+
+[music video, music video crew, videographer, director, camera operator, film editor, stylist, makeup artist, hair stylist, producer, production assistant, film crew, crew call, singer songwriter, indie artist, nyc film, nyc filmmakers, new york at night, nyc creatives, gen z creatives, find collaborators, clubs app]

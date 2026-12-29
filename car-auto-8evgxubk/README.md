@@ -1,4 +1,4 @@
-# NYC Existential Short Seeks Actors
+# NYC Existential Comedy Short Seeks Actors, Shot in a Weekend
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-NYC Existential Short seeks actors. Here’s how to apply.
+NYC existential comedy short seeks actors for a one weekend shoot. Here’s how to apply.
 
 
 
-In their words: “I want to cast a couple of friends and we can create a 5 minute short over a weekend.” The team is looking for actors, and it’s based in NYC, part of it online. Full details are on the project page.
+The writer behind it makes semi-comedic, existential pieces and wants to cast a couple of people for a 5 minute short, made over a weekend. They already have the gear. Full details are on the project page.
 
 
 
@@ -36,8 +36,14 @@ Clubs is a creative collaboration app where you post your short film, series, al
 
 Comment CREATE and we’ll DM you the link to the project.
 
-Save this if you know someone who’d be perfect for it.
+Save this if your best jokes are also a little concerning.
+
+Send it to the friend who turns every hangout into a talk about the meaning of life.
 
 
 
-\#castingcall \#nyccasting \#nycactors \#indiefilm \#shortfilm
+Link in bio to post your first project.
+
+
+
+[short film, comedy short, existential comedy, dark comedy, indie film, casting call, actors, comedy actors, weekend shoot, student film, micro short, film acting, nyc actors, nyc casting, nyc film, nyc filmmakers, new york city, emerging actors, gen z creatives, find collaborators, clubs app]

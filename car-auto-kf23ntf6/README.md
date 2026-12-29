@@ -1,4 +1,4 @@
-# Florida Weekly Comedy Sketch Group Seeks Actors and Writers
+# Florida Sketch Comedy Group Seeks Writers and Performers, Weekly
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-Florida Weekly Comedy Sketch Group seeks actors and writers. Here’s how to apply.
+Florida sketch comedy group seeks writers and performers for new sketches every week. Here’s how to apply.
 
 
 
-In their words: “Craft, film, and perform original comedy sketches weekly.” The team is looking for actors and writers, and it’s based in Florida. Full details are on the project page.
+The group crafts, films and performs original comedy sketches weekly. It’s ideal for writers and performers who love satire and silliness, and it meets in person in Florida. Full details are on the project page.
 
 
 
@@ -30,14 +30,20 @@ To apply, search “Weekly Comedy Sketch Group” on Clubs. It’s free in the a
 
 
 
-Clubs is a creative collaboration app where you post your short film, series, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+Clubs is a creative collaboration app where you post your comedy sketch, series, film or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
 
 
 
 Comment CREATE and we’ll DM you the link to the project.
 
-Save this if you know someone who’d be perfect for it.
+Save this if your notes app is mostly sketch ideas.
+
+Send it to the friend who can’t tell a story without doing the voices.
 
 
 
-\#castingcall \#actors \#auditions \#indiefilm \#shortfilm
+Link in bio to post your first project.
+
+
+
+[sketch comedy, comedy, comedy writers, comedy sketch, satire, improv, performers, actors, casting call, funny videos, comedy group, florida actors, florida comedy, florida creatives, miami creatives, orlando actors, tampa actors, writers wanted, emerging comedians, gen z creatives, find collaborators, clubs app]

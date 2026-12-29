@@ -22,7 +22,7 @@ NYC comedy short “The Shadow Boxer” seeks a lead actor and crew, and it want
 
 
 
-It’s a comedy shot like an epic, and the joke lands at the very end. The team is looking for a lead actor, a DP and sound, plus an editor, colorist and composer for post. The shoot is about half a day in New York, in a studio apartment, on the streets and subway, and in a park. The script is only a few pages, and they’ll send it if you ask.
+It’s a comedy shot like an epic, and the joke lands at the very end. The team is looking for a lead actor, a DP and sound, plus an editor, colorist and composer for post. The shoot is about half a day in New York. The script is only a few pages, and they’ll send it if you ask. Full details are on the project page.
 
 
 
@@ -38,6 +38,12 @@ Comment CREATE and we’ll DM you the link to the project.
 
 Save this if you know someone who’s dramatic about everything.
 
+Send it to the friend who narrates their own life in a trailer voice.
 
 
-\#castingcall \#nyccasting \#nycactors \#comedyshort \#shortfilm
+
+Link in bio to post your first project.
+
+
+
+[comedy short, short film, indie film, casting call, lead actor, actors, director of photography, sound recordist, film editor, colorist, film composer, film crew, cinematic, boxing film, nyc actors, nyc casting, nyc film, nyc filmmakers, emerging actors, gen z creatives, find collaborators, clubs app]

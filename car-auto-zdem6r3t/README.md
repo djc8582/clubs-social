@@ -1,4 +1,4 @@
-# Brooklyn Comedy Sketch Anthology Film Seeks Actors and Writers
+# Brooklyn Sketch Film Seeks Writers, Actors and Filmmakers
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-Brooklyn Comedy Sketch Anthology Film seeks actors and writers. Here’s how to apply.
+Brooklyn sketch anthology film seeks writers, actors and filmmakers. Here’s how to apply.
 
 
 
-In their words: “Creating a series of short comedic sketches for a collaborative anthology film.” The team is looking for actors, writers and filmmakers, and it’s based in Brooklyn, part of it online. Full details are on the project page.
+The project is a series of short comedic sketches for a collaborative anthology film. The team is looking for writers, actors and filmmakers to join, and it’s based in Brooklyn. Full details are on the project page.
 
 
 
@@ -36,8 +36,14 @@ Clubs is a creative collaboration app where you post your short film, series, al
 
 Comment CREATE and we’ll DM you the link to the project.
 
-Save this if you know someone who’d be perfect for it.
+Save this if you’ve ever said “that should be a sketch” out loud.
+
+Send it to the friend who keeps pitching you bits at dinner.
 
 
 
-\#castingcall \#actors \#auditions \#indiefilm \#shortfilm
+Link in bio to post your first project.
+
+
+
+[sketch comedy, anthology film, comedy film, short film, indie film, casting call, actors, comedy writers, screenwriters, filmmakers, film crew, collaborative film, brooklyn actors, brooklyn filmmakers, brooklyn creatives, nyc actors, nyc comedy, nyc filmmakers, emerging actors, gen z creatives, find collaborators, clubs app]

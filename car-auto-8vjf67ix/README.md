@@ -1,4 +1,4 @@
-# Online Screenplay Table Read Series Seeks Actors and Writers
+# Online Screenplay Table Read Seeks Writers and Actors, Every Month
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-Online Screenplay Table Read Series seeks actors and writers. Here’s how to apply.
+Online screenplay table read seeks writers and actors, every month. Here’s how to apply.
 
 
 
-In their words: “A monthly remote table read of new scripts.” The team is looking for actors and writers, and it’s fully remote. Full details are on the project page.
+The project is a monthly remote table read of new scripts. Writers submit, actors perform, and everyone gives feedback. It’s a way to hone your craft from anywhere. Full details are on the project page.
 
 
 
@@ -30,14 +30,20 @@ To apply, search “Screenplay Table Read Series” on Clubs. It’s free in the
 
 
 
-Clubs is a creative collaboration app where you post your series, film, album or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
+Clubs is a creative collaboration app where you post your screenplay, short film, series or play, review everyone who swipes in, and build your team in one place. Posting your own project is free too.
 
 
 
 Comment CREATE and we’ll DM you the link to the project.
 
-Save this if you know someone who’d be perfect for it.
+Save this if your laptop has a finished script nobody has ever read out loud.
+
+Send it to the friend who does every voice when they read a menu.
 
 
 
-\#castingcall \#actors \#auditions \#indiefilm \#shortfilm
+Link in bio to post your first project.
+
+
+
+[table read, screenplay, screenwriting, screenwriters, scriptwriting, actors, casting call, script feedback, remote acting, online table read, voice acting, new scripts, writers group, emerging writers, emerging actors, indie film, remote collaboration, acting practice, gen z creatives, find collaborators, clubs app]
