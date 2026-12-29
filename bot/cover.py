@@ -14,7 +14,7 @@ Answer as JSON:
 "must_show": 2 or 3 plain, visible things that make it unmistakable. If the project has a genre (comedy, horror) one of them carries it. If it has a famous city, one of them is that city.
 "covers": 2 different scenes for the cover, 35 to 60 words each. Literal and specific: who, doing what, where, what light. The subject is big, about half the picture. Caught in the middle of the action. Something a good photographer would really shoot, a little surprising, never a stock-photo pose, never a lone silhouette in fog.
 "inside": 2 scenes, 25 to 45 words each, for two smaller pictures further on: first the story or the work itself, then the people or the place you would join. Different from the cover and from each other.
-"decoys": 5 headlines in the same style for OTHER projects of a similar kind, so the choice between them and the real one is hard but fair.
+"decoys": 5 headlines in the same style for OTHER projects: the same page, but each clearly about a different subject, activity or place (never another version of this one).
 For a comedy the picture itself has a joke in it that works without words.
 Never real or famous people, film characters, costumes, logos, brands or readable text.%s'''
 PICK = '''This is the cover picture of an Instagram post, without its headline. Which headline belongs to it? Look only at what is in the picture.
@@ -75,20 +75,23 @@ def apply(slides, scenes):
     """Puts the three scenes on the slides in order: cover, first photo, second photo."""
     it = iter(scenes)
     for x in slides:
-        if x['type'] in ('cover', 'photo'): [x.pop(k, None) for k in ('pexels', 'px', 'photo')]; x['ai'] = next(it); x['look'] = 'project'
+        if x['type'] in ('cover', 'photo'): [x.pop(k, None) for k in ('pexels', 'px', 'photo', 'img')]; x['ai'] = next(it); x['look'] = 'project'
     return slides
 
 
 if __name__ == '__main__':
     import datetime as dt
-    s = state.load(); day = dt.datetime.now(dt.timezone.utc).date().isoformat(); bad = []
+    s = state.load(); day = dt.datetime.now(dt.timezone.utc).date().isoformat(); bad = []; done = {}
+
     def one(n):
         f = os.path.join(ROOT, 'carousel', 'drafts', n + '.json'); d = json.load(open(f)); h = d['slides'][0]['text'].replace('\n', ' ').rstrip('.'); print('=====', h)
         try: p = pictures(h, d['caption'].split('\n\n')[1], s, day)
         except (images.NoImage, post.NoWriter, KeyError) as e: print('stopped', type(e).__name__, e); p = None
         if not p: bad.append(n); return
-        apply(d['slides'], p); json.dump(d, open(f, 'w'), indent=1, ensure_ascii=False)
+        apply(d['slides'], p); done[f] = d
     with cf.ThreadPoolExecutor(4) as ex: list(ex.map(one, sys.argv[1:]))
     print('no good picture for', bad)
-    for a in (['add', 'carousel/drafts'], ['commit', '-qm', 'New pictures'], ['pull', '-q', '--rebase'], ['push', '-q', 'origin', 'HEAD:main']): state.git(*a)
-    state.save(s, True, 'pictures made')
+    state.save(s, True, 'pictures made')                                      # this takes the newest main, so the drafts are written after it
+    for f, d in done.items(): json.dump(d, open(f, 'w'), indent=1, ensure_ascii=False)
+    state.save(state.load(), True, 'new pictures')
+    if any(json.load(open(f)) != d for f, d in done.items()): sys.exit('the new pictures were not saved')

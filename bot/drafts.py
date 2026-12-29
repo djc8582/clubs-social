@@ -26,6 +26,7 @@ def main():
         if os.path.exists(real): d['slides'][0].pop('ai', None); d['slides'][0]['photo'] = real
         try:
             for x in d['slides']:
+                if x.get('img'): x['photo'] = os.path.join(OUT, 'ai', x['img']); x['ai'] = ''; continue        # a finished picture, picked by hand
                 if x.get('ai'):
                     raw = images.make(x['ai'], x['type'], os.path.join(OUT, 'ai'), s, dt.datetime.now(dt.timezone.utc).date().isoformat(), cover.LOOK if x.get('look') else None)
                     from PIL import Image
@@ -46,10 +47,10 @@ def main():
             wrong.append(d['id']); shutil.rmtree(o, True); [q.update(status='held') for q in s['queue'] if q['id'] == d['id'] and q['status'] in ('new', 'waiting')]; continue
         [os.remove(os.path.join(o, k)) for k in os.listdir(o) if not k.endswith('.jpg')]; js = sorted(os.listdir(o))
         open(os.path.join(o, 'README.md'), 'w').write('# %s\n\n%s\n\n## Caption\n\n%s\n' % (d['title'], '\n\n'.join('![%d](%s)' % (i + 1, k) for i, k in enumerate(js)), d['caption'].replace('\n', '\n\n').replace('#', '\\#')))
-        [q.update(ai=any(x.get('ai') for x in d['slides'])) for q in s['queue'] if q['id'] == d['id']]
+        [q.update(ai=any(x.get('ai') or x.get('img') for x in d['slides'])) for q in s['queue'] if q['id'] == d['id']]
         drawn = True; open(os.path.join(o, 'mark.txt'), 'w').write(mark)
         if d.get('hold'): print('drawn for a look only', d['id']); continue
-        new.append(dict(ai=any(x.get('ai') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], kick=d.get('kick') or d['slides'][0].get('kicker'), collab='nickbenakcasting' if (d.get('kick') or d['slides'][0].get('kicker')) == 'Casting call' else '', page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
+        new.append(dict(ai=any(x.get('ai') or x.get('img') for x in d['slides']), id=d['id'], account='clubs.create', style='carousel', title=d['title'], kick=d.get('kick') or d['slides'][0].get('kicker'), collab='nickbenakcasting' if (d.get('kick') or d['slides'][0].get('kicker')) == 'Casting call' else '', page='https://github.com/%s/blob/drafts/%s/README.md' % (REPO, d['id']), urls=['https://raw.githubusercontent.com/%s/drafts/%s/%s' % (REPO, d['id'], k) for k in js],
                         caption=d['caption'], slot=dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY).astimezone(dt.timezone.utc).isoformat(), status='waiting' if d.get('draft') else 'new')); print('drawn', d['id'], len(js))
     if not drawn and not os.path.isdir(os.path.join(OUT, 'ai')): return
     if not subprocess.run(['git', '-C', OUT, 'status', '--porcelain'], capture_output=True, text=True).stdout.strip(): print('nothing new'); wrong and (state.save(s, True, 'held back'), sys.exit('held back: ' + ', '.join(wrong))); return

@@ -45,7 +45,7 @@ def save(s, push=False, why='state'):
         if git('fetch', '-q', 'origin', 'main').returncode == 0:
             git('reset', '-q', '--hard', 'FETCH_HEAD'); theirs = dict(NEW, **(json.load(open(F)) if os.path.exists(F) else {})); theirs['chat'] = theirs['chat'] or s['chat']; m = merge(_base, s, theirs); write(m)
             for f, b in keep.items(): open(os.path.join(d, f), 'wb').write(b)
-            git('add', 'data')
+            git('add', 'data', 'carousel/drafts')                       # drafts made by the machine are kept too, so they can be drawn again
             if git('diff', '--cached', '--quiet').returncode == 0: ok = True
             else: git('commit', '-qm', why + ' [skip ci]'); ok = git('push', '-q', 'origin', 'HEAD:main').returncode == 0
             if ok: _keep(s, m); _base = copy.deepcopy(s); return True
