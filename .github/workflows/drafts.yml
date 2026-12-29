@@ -24,3 +24,4 @@ jobs:
           pip install -q playwright pillow
       - run: CHROME=$(which google-chrome) python3 -u bot/drafts.py
 # photos that vanish are replaced
+# key added
