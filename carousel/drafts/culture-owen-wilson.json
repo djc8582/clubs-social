@@ -17,7 +17,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "Owen Wilson Blew\nHis Audition for\nBen Stiller. They’ve\nMade 13 Movies.",
-   "ai": "A young actor with shaggy hair, seen from behind, hurries out of a side door of a film studio into golden Los Angeles evening light, crumpled script pages flying out of his hand in the wind. Long shadow across the empty backlot street, tall palm trees and sound stages glowing orange, one parked vintage car."
+   "img": "de04b0bcf170f0ca.jpg"
   },
   {
    "type": "intro",
@@ -93,6 +93,5 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ],
- "real_photo": "Owen Wilson and Ben Stiller together"
+ ]
 }

@@ -16,7 +16,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "The Russo Brothers\nMaxed Out Credit\nCards. Doomsday\nHas Made $600M.",
-   "ai": "Two young men seen from behind, small, stand at the edge of a snowy industrial overlook in Cleveland at blue hour, one of them with a film camera on his shoulder. Below them steel mills glow furnace orange through steam and falling snow. Heavy winter coats, breath in the cold air."
+   "img": "1a6c7908e76fc6a6.jpg"
   },
   {
    "type": "intro",
@@ -92,6 +92,5 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ],
- "real_photo": "the Russo brothers, best at the Doomsday premiere or on its set"
+ ]
 }

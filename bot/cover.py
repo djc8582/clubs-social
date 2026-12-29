@@ -1,7 +1,8 @@
 """Pictures that are about the post. The old covers were weak because the scene followed the anecdote (a steel mill for the Russo brothers) or the mood
 (a dark stage for a boxing comedy), and nobody checked them. Now: 1. a brief says what a stranger must recognise, 2. two scenes are made,
 3. a judge who sees ONLY the picture has to pick its headline out of six, then scores it. Three rounds; nothing good enough = the post is held back.
-Culture posts about real people or a real film never get a made-up cover: they need the real photo (data/covers/<id>.jpg), like every past post.
+Culture covers show the world of the film or show in the headline (a soccer team for Ted Lasso, a model walk-off for Zoolander), never the anecdote. The real people and characters
+themselves only come from a photo somebody gives: data/covers/<id>.jpg replaces the cover.
     python bot/cover.py by-the-light shadow-boxer        new pictures for these drafts"""
 import base64, concurrent.futures as cf, io, json, os, random, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import images, post, state
