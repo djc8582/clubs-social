@@ -1,0 +1,25 @@
+name: write
+# Writes the casting post for the days in data/write.request (one date a line), for filling a gap.
+on:
+  push:
+    paths: [data/write.request]
+permissions:
+  contents: write
+concurrency: repo
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: |
+          git config user.name clubs-social; git config user.email clubs-social@users.noreply.github.com
+          pip install -q playwright pillow numpy 'opencv-python-headless<5'
+          export CHROME=$(which google-chrome); python3 -u bot/worth.py; python3 bot/history.py || true
+          for d in $(cat data/write.request); do echo "== $d"; python3 -u bot/autodraft.py $d && python3 -u bot/drafts.py || true; done
