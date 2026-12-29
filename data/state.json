@@ -6,7 +6,7 @@
  "used": {
   "rmqko5pb": "2026-12-29",
   "sdukhbrn": "2026-12-29",
-  "zdem6r3t": "2026-12-29",
+  "zdem6r3t": "2027-01-03",
   "zdw2xjcs": "2026-12-29",
   "2llsc2p7": "2026-12-29",
   "44izm58g": "2026-12-29",
@@ -81,7 +81,11 @@
   "bucd68ws": "2027-01-01",
   "cjfoenm3": "2027-01-01",
   "wzplwejl": "2027-01-01",
-  "zb3wlm3e": "2027-01-01"
+  "zb3wlm3e": "2027-01-01",
+  "0qgluz3d": "2027-01-03",
+  "3tt8u2eq": "2027-01-03",
+  "4a5iav6d": "2027-01-03",
+  "9evbw1ri": "2027-01-03"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -96,7 +100,7 @@
   "films": "2027-01-02",
   "crew": "2027-01-02",
   "weekend": "2027-01-03",
-  "nyc-films": "2026-11-01",
+  "nyc-films": "2027-01-03",
   "music": "2027-01-04",
   "world": "2027-01-05",
   "mix": "2026-11-01"
@@ -1189,6 +1193,23 @@
    "slot": "2027-01-01T23:00:00+00:00",
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-stage-1.mp4",
    "caption": "5 theater and dance projects open on Clubs right now:\n\n1. 24-Hour Monologue Challenge: actors (Philadelphia, hybrid)\n2. Improv Comedy Musical: actors, musicians (New York, in person)\n3. CHiLL RADiO LiVE: stylist, dancers, collaborators (Los Angeles, in person)\n4. Immersive Dance Theater Experience: actors (Helsinki, hybrid)\n5. PXbJ Join Our Dance Crew: crew, dancers (Berlin, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#theater #dancers #theatre #performers",
+   "status": "new"
+  },
+  {
+   "id": "2027-01-03-nyc-films-1",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "nyc-films",
+   "ids": [
+    "0qgluz3d",
+    "3tt8u2eq",
+    "4a5iav6d",
+    "9evbw1ri",
+    "zdem6r3t"
+   ],
+   "slot": "2027-01-03T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-nyc-films-1.mp4",
+   "caption": "5 New York films open on Clubs right now:\n\n1. By The Light: DPs (New York, in person)\n2. Devised Film: actors, writers, collaborators (New York, hybrid)\n3. World Travel Short Films: editors, filmmakers (Brooklyn, in person)\n4. The Sprint Short Film: actors (Brooklyn, in person)\n5. Comedy Sketch Anthology Film: actors, writers, filmmakers (Brooklyn, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#nycfilm #shortfilm #nycfilmmakers #indiefilm",
    "status": "new"
   }
  ],
