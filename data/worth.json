@@ -47,14 +47,6 @@
 "want": 10,
 "why": "Cinematographers pitch and shoot their own portraits of subway light."
 },
-"0vo0hdan": {
-"h": "ced23b660189",
-"kind": "project",
-"ok": false,
-"room": 6,
-"want": 6,
-"why": "Cool concept for an indie-burlesque EP, but text is very minimal."
-},
 "0zylrnm7": {
 "h": "b981a3ac9335",
 "kind": "project",
@@ -158,14 +150,6 @@
 "room": 8,
 "want": 6,
 "why": "Weekend workshop invites filmmakers and storytellers to storyboard a short."
-},
-"2w0qwo3q": {
-"h": "c57a7c5230d5",
-"kind": "project",
-"ok": false,
-"room": 6,
-"want": 4,
-"why": "Collaborative travel blog post, rather generic writing project."
 },
 "3gxlkjik": {
 "h": "19495173b333",
@@ -391,14 +375,6 @@
 "want": 8,
 "why": "Two actors can make a five-minute existential comedy in one weekend."
 },
-"8vjf67ix": {
-"h": "fbce5cadb3f7",
-"kind": "project",
-"ok": true,
-"room": 9,
-"want": 8,
-"why": "Writers hear their scripts aloud, and actors get fresh material."
-},
 "8yrt6c7e": {
 "h": "352d89d24b1f",
 "kind": "social",
@@ -462,14 +438,6 @@
 "room": 9,
 "want": 8,
 "why": "Cross-cultural travel comedy offers recurring roles across a series."
-},
-"aemsq7cy": {
-"h": "3a9b6ccebcc0",
-"kind": "project",
-"ok": false,
-"room": 6,
-"want": 4,
-"why": "Tech sprint and UX design prototype rather than artistic creative project."
 },
 "apgh0v8o": {
 "h": "609b5dfd0285",
@@ -607,22 +575,6 @@
 "want": 8,
 "why": "Deliberately overcinematic comedy with a half-day shoot and named roles."
 },
-"d4kh971v": {
-"h": "2e7c294452ad",
-"kind": "social",
-"ok": false,
-"room": 0,
-"want": 0,
-"why": "Joke hate group with no creative goal."
-},
-"d8d6dcc4": {
-"h": "a305edb2869d",
-"kind": "project",
-"ok": true,
-"room": 5,
-"want": 7,
-"why": "Documentary in Rome seeking street art photographers and videographers."
-},
 "dh97hgpx": {
 "h": "69b7b4b4e959",
 "kind": "project",
@@ -743,6 +695,14 @@
 "want": 7,
 "why": "A weekend prompt gives photographers a reason to tell local stories."
 },
+"h5h5ssq6": {
+"h": "b193fb86cf8d",
+"kind": "person",
+"ok": false,
+"room": 1,
+"want": 3,
+"why": "Solo artist seeking mentoring and development opportunities rather than creative collaborators."
+},
 "h72s539a": {
 "h": "8d1bf746151a",
 "kind": "unclear",
@@ -814,14 +774,6 @@
 "room": 9,
 "want": 5,
 "why": "Film fans watch and discuss comedies rather than make them."
-},
-"k50116eg": {
-"h": "82374614433e",
-"kind": "project",
-"ok": false,
-"room": 4,
-"want": 6,
-"why": "Ambitious cyberpunk proof-of-concept that forgets to specify who can join."
 },
 "k715z568": {
 "h": "e4177439e64b",
@@ -1038,14 +990,6 @@
 "room": 0,
 "want": 3,
 "why": "A stage actor wants film experience but isn't making anything yet."
-},
-"nsuevjgf": {
-"h": "df336fe91bcf",
-"kind": "project",
-"ok": false,
-"room": 5,
-"want": 2,
-"why": "Tech and developer innovation project, not arts-focused."
 },
 "nsxuatd1": {
 "h": "b654f0691984",
@@ -1375,14 +1319,6 @@
 "want": 6,
 "why": "Named stage adaptation seeks production help, but roles are loosely defined."
 },
-"v79nes7p": {
-"h": "dec18495efff",
-"kind": "unclear",
-"ok": false,
-"room": 0,
-"want": 0,
-"why": "Just a test post."
-},
 "v7tz7wzv": {
 "h": "24a16f042e1f",
 "kind": "project",
@@ -1455,14 +1391,6 @@
 "want": 4,
 "why": "Broadway fans can chat over matcha, but nothing is being made."
 },
-"w87fr95k": {
-"h": "a78024e4c6d7",
-"kind": "project",
-"ok": false,
-"room": 8,
-"want": 6,
-"why": "Collaborative monthly styled fashion shoots, but listed online with no location."
-},
 "wcn5h3mi": {
 "h": "f45edab7dae1",
 "kind": "project",
@@ -1478,22 +1406,6 @@
 "room": 8,
 "want": 8,
 "why": "Beginners can shoot and edit improvised scenes into a collage."
-},
-"wfk1plj8": {
-"h": "f221fe1c0094",
-"kind": "project",
-"ok": true,
-"room": 7,
-"want": 7,
-"why": "Voice-over short film series seeking voice actors and filmmakers."
-},
-"wpko59s0": {
-"h": "097a269540a2",
-"kind": "project",
-"ok": false,
-"room": 2,
-"want": 4,
-"why": "Needs someone to produce a Christmas pop song for YouTube."
 },
 "wwk2kxkn": {
 "h": "24b6976da581",
@@ -1550,14 +1462,6 @@
 "room": 2,
 "want": 7,
 "why": "Two-day Brooklyn R&B shoot seeks a videographer with their own gear."
-},
-"xmfx1eud": {
-"h": "4c62fd5b980d",
-"kind": "project",
-"ok": true,
-"room": 8,
-"want": 7,
-"why": "Engaging weekend writing challenge open to many short story writers."
 },
 "xzpsv0qo": {
 "h": "855b2dbb8091",
