@@ -1,0 +1,16 @@
+name: key
+# One tiny question to OpenAI, to see that the account has credit.
+on:
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/key.yml]
+permissions: {}
+jobs:
+  key:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: "cd bot && python3 -c \"import post; print('ANSWER', post.ask([{'role': 'user', 'content': 'Reply with JSON: {\\\"ok\\\": true}'}]))\""
