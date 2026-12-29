@@ -1,5 +1,5 @@
 """python render.py list.json voice_dir out.mp4   (add: sheet "0,1.2,it[0]+1,out+1,pick"  for test frames in sheet.jpg)
-voice_dir: line_0..N-1.wav (one per project, the first is the hook and its card is in the air on frame one), line_N.wav (goodbye; one of its words must be "So")
+voice_dir: line_0.wav (the opener, while the projects flash by), line_1..N.wav (one per project), line_N+1.wav (goodbye; one of its words must be "So")
 and lines.json = [{"text", "dur", "words": [[word, start, end], ...]}] in the same order."""
 import json,sys,subprocess,base64,threading,http.server,time,os
 import numpy as np,cv2
@@ -10,11 +10,11 @@ def rd(i): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'{VD
 y=[rd(i) for i in range(len(L))]
 for l in L: l['words']=[[w[0],w[1]/SP,w[2]/SP] for w in l['words']]
 def ends(l): return l['words'][-1][2]
-at=[];it=[];t=0
+at=[.08];it=[];t=at[0]+ends(L[0])+.3
 for i in range(N):
-    s=float(q(t)) if i else -.2;it.append(s);at.append(s+.24 if i else .08);t=max(at[-1]+ends(L[i])+.22,s+BT*5)
+    s=float(q(t));it.append(s);at.append(s+.24);t=max(s+.24+ends(L[i+1])+.22,s+BT*5)
 out=float(q(t));at.append(out+.15);W=L[-1]['words'];k=next(i for i,w in enumerate(W) if w[0].lower().startswith('so'));look=at[-1]+W[k][1]-.1;pick=at[-1]+ends(L[-1])+.8;D=round(pick+.8,2)
-TL=dict(items=it,out=out,look=look,pick=pick);lines=[]
+TL=dict(bt=BT,items=it,out=out,look=look,pick=pick);lines=[]
 for l,a in zip(L,at):
     pg=[];c=[];n=0
     for w in l['words']:
@@ -56,7 +56,7 @@ def bp(z,a,b): return sosfilt(butter(2,[a,b],'band',fs=SR,output='sos'),z)
 def tt(d): return np.arange(int(d*SR))/SR
 u=tt(.3);wh=bp(rng.standard_normal(len(u)),900,5200)*np.sin(np.pi*np.clip(u/.3,0,1))**2;u=tt(.05);sn=bp(rng.standard_normal(len(u)),1800,9000)*np.exp(-u*110);u=tt(.12);th=np.sin(2*np.pi*150*u*np.exp(-u*3))*np.exp(-u*40)+.4*bp(rng.standard_normal(len(u)),500,3000)*np.exp(-u*70)
 bl=lambda f,d=.09:(np.sign(np.sin(2*np.pi*f*tt(d)))*.4+np.sin(2*np.pi*f*tt(d)))*np.exp(-tt(d)*32)
-for k in np.arange(.02,it[0]-.55,1/(1.55*9)): add(k,sn,.16+.05*rng.random())
+for k in np.arange(0,it[0]-.4,BT): add(k,sn,.7);add(k-.05,wh,.22)
 for i,s in enumerate(it): add(s-.03,wh,.5);add(s,sn,.8);add(s+.4,sn,.3);add((it[i+1] if i<N-1 else out-.05)+.24,th,.55)
 add(look+.55,bl(620),.16);add(pick-.85,bl(780,.06),.13);add(pick-.45,bl(780,.06),.13)
 for j,f in enumerate((784,1047,1568)): add(pick+j*.075,bl(f,.3),.17)

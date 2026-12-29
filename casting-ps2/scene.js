@@ -112,8 +112,7 @@ function pose(p,q,s=1){return{p,q,s}}const QF=new T.Quaternion();
 window.frame=t=>{const it=TL.items,out=TL.out,N=it.length,amp=ENV[Math.min(ENV.length-1,Math.floor(t*60))]||0;let k=-1;for(let i=0;i<N;i++)if(t>=it[i])k=i;const last=t>=out;
  // camera: intro push, dealing two-shot, top shot, last look
  let cp,ct,fov=40;const br=V(Math.sin(t*.9)*.008,Math.sin(t*1.3)*.006,0);const tOver=out,tEnd=TL.look;
- if(t<it[0]-.18){const u=t/(it[0]-.18);cp=V(lp(-.17,-.06,sm(u)),lp(.36,.45,sm(u)),lp(.95,.78,eo(u)));ct=V(0,.36,-.6);fov=42}
- else if(t<tOver-.0){const u=(t-it[0])/(out-it[0]);cp=V(lp(.21,.14,u),.6,1.08);ct=V(.175,.335,-.6);fov=41}
+ if(t<tOver-.0){const u=Math.max(0,(t-it[0])/(out-it[0]));cp=V(lp(.21,.14,u),.6,1.08);ct=V(.175,.335,-.6);fov=41}
  else if(t<tEnd){const u=(t-tOver)/(tEnd-tOver);cp=V(lp(-.03,.03,u),lp(1.04,.98,u),lp(.44,.4,u));ct=V(0,0,.135);fov=56}
  else{const u=eo((t-tEnd)/1.6);cp=V(.05,.56,lp(.62,.46,u));ct=V(.0,.475,-.6);fov=40}
  cam.position.copy(cp.add(br));cam.fov=fov;cam.updateProjectionMatrix();cam.lookAt(ct);cam.updateMatrixWorld();
@@ -123,7 +122,7 @@ window.frame=t=>{const it=TL.items,out=TL.out,N=it.length,amp=ENV[Math.min(ENV.l
  J.head.rotation.set(-.02+amp*.09+(t<it[0]-.25&&t>.5?.05:0)-(t>=tEnd?.04:0)+.05*throwK,Math.sin(t*.7)*.09-.1*throwK,Math.sin(t*1.7)*.035+(t>=tEnd+.55?.09*eo((t-tEnd-.55)*4):0));
  const bl=(t%2.7)>2.58||(t>=tEnd+1.02&&t<tEnd+1.12);J.fm.map=J.F[amp>.52?2:amp>.16?1:bl?3:0];
  // hands
- const intro=t<it[0]-.36,dk=V(.105,.15,-.33);let L_=dk.clone(),R_,ru=[.55,.7,-.2],lu=[-.55,.75,-.1];
+ const intro=false,dk=V(.105,.15,-.33);let L_=dk.clone(),R_,ru=[.55,.7,-.2],lu=[-.55,.75,-.1];
  const riff=cl((t-.1)/(it[0]-.62));if(intro){const w=.09+.05*Math.sin(t*2);L_=V(.12+.0*w,.2+Math.sin(t*4)*.008,-.33);R_=V(-.12,.2+Math.cos(t*4)*.008,-.33);const e=sm((t-(it[0]-.62))/.26);L_.lerp(dk,e);R_.lerp(V(.0,.18,-.31),e)}
  else{const rest=V(-.16,.075,-.3),pk=V(.045,.185,-.27),th=V(-.13,.25,-.16);R_=rest.clone().lerp(pk,pick);if(throwK>0)R_=rest.clone().lerp(th,throwK);const dd=t-it[0];if(dd<-.06)R_=pk.clone()}
  if(last&&t<tEnd){L_=V(.24,.05,-.36);R_=V(-.24,.05,-.36);ru=[0,1,0];lu=[0,1,0]}if(t>=tEnd){L_=V(.2,.06,-.36);R_=V(-.2,.06,-.36)}
@@ -131,9 +130,11 @@ window.frame=t=>{const it=TL.items,out=TL.out,N=it.length,amp=ENV[Math.min(ENV.l
  // intro: a spring of cards from hand to hand
  J.rf.forEach((c,i)=>{const on=intro&&t<it[0]-.5;c.visible=on;if(!on)return;const u=((t*1.55+i/9)%1),a=J.h[0].position,b=J.h[1].position;c.position.lerpVectors(a,b,u).add(V(0,.05+.17*Math.sin(u*Math.PI),.05));c.rotation.set(-.3,.25*Math.sin(u*6),lp(.9,-.9,u))});if(intro)J.deck.visible=true;
  // the project cards
- cards.forEach((c,i)=>{const s=it[i],d=t-s,nx=i<N-1?it[i+1]:out-.05,o=slot(i);c.visible=d>-.3;c.bl.visible=false;c.renderOrder=0;if(!c.visible)return;const hp=J.h[0].position.clone().add(V(.01,.03,.06)),hq=new T.Quaternion().setFromEuler(new T.Euler(-.5,Math.PI+.3,.4));
+ cards.forEach((c,i)=>{const s=it[i],d=t-s,nx=i<N-1?it[i+1]:out-.05,o=slot(i);const fl0=t<it[0]-.3;c.visible=fl0?Math.floor(t/TL.bt)%N==i:d>-.3;c.bl.visible=false;c.renderOrder=0;if(!c.visible)return;const hp=J.h[0].position.clone().add(V(.01,.03,.06)),hq=new T.Quaternion().setFromEuler(new T.Euler(-.5,Math.PI+.3,.4));
   const sway=new T.Quaternion().setFromEuler(new T.Euler(Math.sin(t*2.3+i)*.05,Math.sin(t*1.7+i)*.13,-.035+Math.sin(t*1.3)*.012));const cpz=cam.localToWorld(V(.064,.05,-.985)),cq=cam.quaternion.clone().multiply(sway);const tq=new T.Quaternion().setFromEuler(new T.Euler(-Math.PI/2,0,o.r));
-  if(d<0){c.position.copy(hp);c.quaternion.copy(hq);c.scale.setScalar(.62)}
+  if(fl0){// the opener: every project flashes by, one a beat
+   const u=cl((t%TL.bt+(t<TL.bt?.12:0))/.2),e=eo(u);c.position.copy(cpz);c.position.x+=(1-e)*.05;c.quaternion.copy(cq).multiply(new T.Quaternion().setFromEuler(new T.Euler(0,(1-e)*1.35,(1-e)*.12)));c.scale.setScalar(lp(.86,1,e)+.05*Math.sin(u*Math.PI))}
+  else if(d<0){c.position.copy(hp);c.quaternion.copy(hq);c.scale.setScalar(.62)}
   else if(t<nx-.12){const u=cl(d/.46),e=eo(u),ov=1+.09*Math.sin(cl(u)*Math.PI);c.position.lerpVectors(hp,cpz,e);c.position.y+=.05*Math.sin(u*Math.PI);c.quaternion.copy(cq).multiply(new T.Quaternion().setFromEuler(new T.Euler(0,(1-e)*Math.PI*3,(1-e)*.6)));c.scale.setScalar(lp(.62,1,e)*ov)}
   else{const u=cl((t-nx+.12)/.4),e=sm(u);c.position.lerpVectors(cpz,o.p,e);c.position.y+=.12*Math.sin(u*Math.PI);c.quaternion.copy(cq).slerp(tq,e);c.scale.setScalar(lp(1,.85,e));if(u>=1){c.position.copy(o.p);c.quaternion.copy(tq)}c.bl.visible=u>.6;c.bl.position.set(o.p.x+.008,.002,o.p.z+.01)}});
  const fl=(Math.sin(t*23)*Math.sin(t*7.3)>.86)?.55:1;J.neon2.forEach(m=>m.material.opacity=fl);J.neon.forEach(m=>m.material.opacity=.9+.1*Math.sin(t*5));J.cone.material.opacity=.9+.1*Math.sin(t*3);
@@ -145,14 +146,14 @@ window.frame=t=>{const it=TL.items,out=TL.out,N=it.length,amp=ENV[Math.min(ENV.l
 function HUD(g,t,k,last){const it=TL.items,tx=(s,x,y,f,a='left')=>{g.font=f;g.textAlign=a;g.lineJoin='round';g.strokeStyle='rgba(0,0,10,.9)';g.lineWidth=5;g.strokeText(s,x,y);g.fillText(s,x,y)};g.fontStretch='normal';
  const chrome=(y,h)=>{const q=g.createLinearGradient(0,y-h,0,y);q.addColorStop(0,'#fffbe6');q.addColorStop(.48,'#ffd45a');q.addColorStop(.52,'#c97a12');q.addColorStop(1,'#ffe9a0');return q};
  const a=t<it[0]-.3?1:0;
- if(a){// title, already there on the first frame
+ if(a&&!X.hook){// title, already there on the first frame
   g.save();g.translate(W/2,0);g.textAlign='center';const T1=X.title;let y=520;T1.forEach((s,i)=>{let fs=i?74:118;g.font=`italic 900 ${fs}px Ar`;while(g.measureText(s).width>464){fs--;g.font=`italic 900 ${fs}px Ar`}y+=i?fs*.92:0;g.lineJoin='round';g.strokeStyle='#12060a';g.lineWidth=16;g.strokeText(s,0,y+3);g.strokeStyle='#8e1030';g.lineWidth=7;g.strokeText(s,0,y);g.fillStyle=chrome(y,fs*.76);g.fillText(s,0,y)});g.restore()}
- else if(!last&&k==0&&X.hook){// what the first project needs, readable on the first frame
+ else if(!last&&k<0&&X.hook){// why to stay, readable on the first frame
   g.save();g.translate(W/2,0);g.textAlign='center';let y=132;X.hook.forEach((s,i)=>{let fs=i?56:50;g.font=`italic 900 ${fs}px Ar`;while(g.measureText(s).width>472){fs--;g.font=`italic 900 ${fs}px Ar`}y+=i?fs*.98:0;g.lineJoin='round';g.strokeStyle='#12060a';g.lineWidth=13;g.strokeText(s,0,y+3);g.strokeStyle='#8e1030';g.lineWidth=6;g.strokeText(s,0,y);if(i)g.fillStyle=chrome(y,fs*.76);else g.fillStyle='#fff';g.fillText(s,0,y)});g.restore()}
  else if(!last){g.fillStyle='rgba(8,10,34,.62)';g.beginPath();g.moveTo(26,122);g.lineTo(300,122);g.lineTo(284,156);g.lineTo(26,156);g.fill();g.fillStyle='#2cff9c';g.fillRect(26,122,5,34);g.fillStyle='#fff';g.font='italic 800 18px Ar';g.textAlign='left';g.fillText(X.tag,42,145);
   const n=it.length;for(let i=0;i<n;i++){const x=338+i*26,on=i<=k;g.fillStyle=on?(i==k?'#ffd45a':'#2cff9c'):'rgba(255,255,255,.22)';g.beginPath();g.arc(x,139,9,0,7);g.fill();if(on){g.fillStyle='#0b0b14';g.font='800 12px Ar';g.textAlign='center';g.fillText(i+1,x,143.5)}}}
  // talk box
- const ln=X.lines[last?X.lines.length-1:Math.max(0,k)];if(!ln)return;const bx=26,by=632,bw=420,bh=116,rt=t-ln.t;let parts=ln.words.filter(w=>rt>=w[1]-.03);const pg=ln.pages.findLast(p=>rt>=p.t-.05)||ln.pages[0];
+ const ln=X.lines[last?X.lines.length-1:k+1];if(!ln)return;const bx=26,by=632,bw=420,bh=116,rt=t-ln.t;let parts=ln.words.filter(w=>rt>=w[1]-.03);const pg=ln.pages.findLast(p=>rt>=p.t-.05)||ln.pages[0];
  const q=g.createLinearGradient(0,by,0,by+bh);q.addColorStop(0,'rgba(34,52,128,.9)');q.addColorStop(1,'rgba(6,8,34,.93)');g.fillStyle=q;rr(g,bx,by,bw,bh,9);g.fill();g.lineWidth=3;g.strokeStyle='#dfe6ff';rr(g,bx,by,bw,bh,9);g.stroke();g.lineWidth=1.5;g.strokeStyle='rgba(20,24,70,.9)';rr(g,bx+4,by+4,bw-8,bh-8,6);g.stroke();
  g.fillStyle='#b3163c';rr(g,bx+14,by-17,104,28,6);g.fill();g.strokeStyle='#dfe6ff';g.lineWidth=2;g.stroke();g.fillStyle='#fff';g.font='800 16px Ar';g.textAlign='center';g.fillText('DEALER',bx+66,by+3);
  g.font='700 25px Ar';g.textAlign='left';let x=bx+20,y=by+48;pg.w.forEach(w=>{const ww=g.measureText(w[0]+' ').width;if(x+ww-7>bx+bw-18){x=bx+20;y+=34}if(rt>=w[1]-.04){g.fillStyle='rgba(0,0,0,.7)';g.fillText(w[0],x+2,y+2);g.fillStyle='#fff';g.fillText(w[0],x,y)}x+=ww});

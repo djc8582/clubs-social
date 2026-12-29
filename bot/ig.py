@@ -68,6 +68,13 @@ def publish(acct, uid, cid):
     return mid, link
 
 
+def comment(acct, mid, text):
+    """Our own first comment, unless we (or a person on the account) already left one that asks for CREATE. Instagram has no way to pin it from here."""
+    for c in call(acct, mid + '/comments?fields=text,from&limit=50').get('data', []):
+        if (c.get('from') or {}).get('username', '').lower() == acct and 'comment create' in (c.get('text') or '').lower(): return ''
+    return call(acct, mid + '/comments', dict(message=text)).get('id', '')
+
+
 if __name__ == '__main__':
     bad = 0
     for a in ACCOUNTS:

@@ -41,7 +41,7 @@ def show(s, q):
         try:
             if q.get('msg'): tg.call('editMessageReplyMarkup', chat_id=s['chat'], message_id=q['msg'], reply_markup=kb)
         except RuntimeError as e: print('telegram', str(e)[:200])
-        try: tg.call('sendMessage', chat_id=s['chat'], text='new %s is on clubs - %s\n\nadd the audio: open it, Edit, Add audio%s' % ('culture post' if '-culture-' in q['id'] else 'casting call' if q.get('kick') == 'Casting call' else 'project post', q['title'], '\nthen accept the collab on @%s' % q['collab'] if q.get('collab') else ''), link_preview_options={'is_disabled': True}, reply_markup=kb)
+        try: tg.call('sendMessage', chat_id=s['chat'], text='new %s is on clubs - %s\n\nadd the audio: open it, Edit, Add audio\nthen pin our “Comment create” comment%s' % ('culture post' if '-culture-' in q['id'] else 'casting call' if q.get('kick') == 'Casting call' else 'project post', q['title'], '\nthen accept the collab on @%s' % q['collab'] if q.get('collab') else ''), link_preview_options={'is_disabled': True}, reply_markup=kb)
         except RuntimeError as e: print('telegram', str(e)[:200])
         return
     """Trial reels can't be seen on the profile, so the group gets a copy. A problem here never matters to the post."""
@@ -72,12 +72,23 @@ def post(s):
     return bad
 
 
+def ask_create(s):
+    """The comment under every carousel, the same words as always. Tried 3 times, for posts of the last day."""
+    now = dt.datetime.now(dt.timezone.utc)
+    for q in list(s['queue']):
+        if q['style'] != 'carousel' or q['status'] != 'posted' or q.get('said') or not q.get('media') or q.get('said_tries', 0) >= 3 or now - dt.datetime.fromisoformat(q['slot']) > dt.timedelta(days=1): continue
+        q['said_tries'] = q.get('said_tries', 0) + 1; state.save(s, True, 'comment ' + q['id'])
+        try: q['said'] = ig.comment(q['account'], q['media'], 'Comment create and we will send you the link to %s \U0001F44A' % ('Clubs' if '-culture-' in q['id'] else 'find this project')) or 'there'; print('comment', q['id'], q['said'])
+        except ig.IG as e: print('comment', q['id'], e)
+        state.save(s, True, 'comment ' + q['id'])
+
+
 def main():
     s = state.load(); before = repr(s)
     for f in (read, drafts, ask.sunday):
         try: f(s)
         except (RuntimeError, OSError) as e: print(e)                         # Telegram being down must not stop the posts
-    bad = post(s); today = dt.date.today(); age = (today - dt.date.fromisoformat(s['keys_made'])).days
+    bad = post(s); ask_create(s); today = dt.date.today(); age = (today - dt.date.fromisoformat(s['keys_made'])).days
     if age >= 50 and age % 3 == 2 and s.get('warned') != today.isoformat(): s['warned'] = today.isoformat(); bad.append('The Instagram keys are %d days old and stop at about 60: make new ones' % age)
     if photos.left(s) < photos.LOW and today.toordinal() % 3 == 0 and s.get('low') != today.isoformat(): s['low'] = today.isoformat(); bad.append('Only %d unseen photos are left: add more to bot/photos.json' % photos.left(s))
     if repr(s) != before: state.save(s, True, 'state')
