@@ -100,7 +100,7 @@ def safe(d):
 
 def written(d):
     """The project picked above, written and laid out like the past posts, or None. Drawn once here with a grey photo, so a post that breaks the form never gets a place."""
-    import subprocess, tempfile, cover, post
+    import subprocess, tempfile, cover, post, stock
     from PIL import Image
     x = next(k for k in json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows'] if 'auto-' + k['id'] == d['id']); t = pick.title(x['title']); ph = [k['pexels'] for k in d['slides'] if k.get('pexels')]; tmp = tempfile.mkdtemp(); Image.new('RGB', (1080, 1350), '#333').save(tmp + '/g.jpg')
     for _ in range(2):
@@ -109,7 +109,10 @@ def written(d):
         slides, cap = post.build(f, t, ph); json.dump(dict(slides=[dict(k, photo='g.jpg') if 'pexels' in k else k for k in slides]), open(tmp + '/d.json', 'w'))
         r = subprocess.run([sys.executable, os.path.join(ROOT, 'carousel', 'render.py'), tmp + '/d.json', tmp + '/o'], capture_output=True, text=True)
         if r.returncode == 0:                                                      # then pictures of its own, judged; without good ones the next project gets its turn
-            p = cover.pictures(f['headline'], f['about'], AI, dt.datetime.now(dt.timezone.utc).date().isoformat()); return dict(d, title=f['headline'], caption=cap, slides=cover.apply(slides, p)) if p else None
+            s = state.load(); used = AI.setdefault('used', set(s.get('photos', {}))); mine = set(used); music = f['kicker'] == 'Musicians'      # real photos first, AI only when no real cover fits
+            p = stock.pictures(f['headline'], f['about'], mine, photos.free(s, ['band', 'studio'] if music else ['actor', 'set', 'stage', 'camera'], dt.date.today()))
+            if p and p[0] is not None: used |= mine; return stock.apply(dict(d, title=f['headline'], caption=cap, slides=slides), p)
+            print('no real cover, making one'); p = cover.pictures(f['headline'], f['about'], AI, dt.datetime.now(dt.timezone.utc).date().isoformat()); return dict(d, title=f['headline'], caption=cap, slides=cover.apply(slides, p)) if p else None
         print('does not fit', f['headline'], r.stdout[-200:])
     return None
 

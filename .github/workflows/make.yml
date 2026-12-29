@@ -44,6 +44,7 @@ jobs:
         env:
           IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 bot/history.py || true
           r=0; python3 -u bot/autodraft.py && python3 -u bot/drafts.py || r=$?

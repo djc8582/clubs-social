@@ -71,9 +71,9 @@ def pictures(headline, facts, used, vetted=(), inside=True):
     """-> [cover, inside, inside]: a Pexels number, a Commons photo, or {'ai': scene} when nothing real fits. None when even that fails. used grows."""
     b = post.ask([{'role': 'user', 'content': BRIEF % (headline, facts)}]); tmp = tempfile.mkdtemp(); print('searches', b.get('cover'), b.get('inside'), b.get('wiki')); two = list(b.get('inside') or [])[:2] if inside else []
     with cf.ThreadPoolExecutor(5) as ex: a = [ex.submit(pexels, q) for q in list(b['cover'])[:3]]; i = [ex.submit(pexels, q) for q in two]; w = ex.submit(commons, b.get('wiki')); a = [x for f in a for x in f.result()]; i = [f.result() for f in i]; w = w.result()
-    print('found', len(a), [len(k) for k in i], 'commons', len(w)); out = [best(a + w, headline, b['decoys'], True, used, tmp, (7, 6)) or best(list(vetted)[:12], headline, b['decoys'], True, used, tmp, (7, 6)) or None]; out[0] and used.add(key(out[0]))
+    print('found', len(a), [len(k) for k in i], 'commons', len(w)); out = [best(a + w + list(vetted)[:12], headline, b['decoys'], True, used, tmp, (7, 6))]; out[0] and used.add(key(out[0]))
     for k in i:
-        c = best(k + w, headline, [], False, used, tmp, (5, 5)) or next((v for v in vetted if key(v) not in used), None)
+        c = best(k + list(vetted)[:8], headline, [], False, used, tmp, (6, 5)) or next((v for v in vetted if key(v) not in used), None)
         if c is None: return None
         used.add(key(c)); out.append(c)
     return out
