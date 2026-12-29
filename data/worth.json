@@ -151,14 +151,6 @@
 "want": 6,
 "why": "Weekend workshop invites filmmakers and storytellers to storyboard a short."
 },
-"2w0qwo3q": {
-"h": "c57a7c5230d5",
-"kind": "project",
-"ok": false,
-"room": 6,
-"want": 6,
-"why": "Beginner-friendly group writing project with one travel post as the deliverable."
-},
 "3gxlkjik": {
 "h": "19495173b333",
 "kind": "project",
@@ -639,14 +631,6 @@
 "want": 9,
 "why": "Family drama meets body horror; seeks one ensemble-savvy screenwriting partner."
 },
-"eujn5c1i": {
-"h": "f5ee38baa004",
-"kind": "unclear",
-"ok": false,
-"room": 0,
-"want": 1,
-"why": "No clear creative output or role to join."
-},
 "ew342937": {
 "h": "1bf5da755c9e",
 "kind": "project",
@@ -1055,14 +1039,6 @@
 "want": 6,
 "why": "One volunteer composer needed; the film’s story and tone are unspecified."
 },
-"poouwop6": {
-"h": "970421bdf359",
-"kind": "person",
-"ok": false,
-"room": 0,
-"want": 3,
-"why": "Actor seeking roles in other people's student and indie projects."
-},
 "qdp1tpgf": {
 "h": "15830a11b46f",
 "kind": "project",
@@ -1158,6 +1134,14 @@
 "room": 7,
 "want": 7,
 "why": "Playful photo shoot casts dancers doing everything but dancing."
+},
+"s71iyad3": {
+"h": "59598d42070f",
+"kind": "project",
+"ok": true,
+"room": 7,
+"want": 8,
+"why": "Futuristic New York gives screenwriters and filmmakers a clear setting to explore."
 },
 "s77zhpku": {
 "h": "15e5150fe6ce",
@@ -1406,30 +1390,6 @@
 "room": 8,
 "want": 8,
 "why": "Beginners can shoot and edit improvised scenes into a collage."
-},
-"wfk1plj8": {
-"h": "f221fe1c0094",
-"kind": "project",
-"ok": true,
-"room": 9,
-"want": 8,
-"why": "Filmmakers and voice actors can experiment across a short-film series."
-},
-"wpko59s0": {
-"h": "097a269540a2",
-"kind": "project",
-"ok": false,
-"room": 2,
-"want": 6,
-"why": "One songwriter-producer needed for a Christmas pop track with synced lyrics."
-},
-"wsm3c87t": {
-"h": "1c2f77c83d0d",
-"kind": "unclear",
-"ok": false,
-"room": 0,
-"want": 1,
-"why": "An age warning doesn't explain what's being made or who's needed."
 },
 "wwk2kxkn": {
 "h": "24b6976da581",

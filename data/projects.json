@@ -1,6 +1,22 @@
 {
-"read": "2026-12-29T19:59",
+"read": "2026-12-29T20:08",
 "rows": [
+{
+"id": "s71iyad3",
+"title": "Short Film: Neo-York",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"dystopia",
+"filmmaker",
+"screenwriter",
+"short film",
+"urban"
+],
+"posted": "2026-12-29",
+"about": "Writing and producing a short film set in a futuristic New York City. Seeking screenwriters and filmmakers excited about urban dystopias.",
+"cover": ""
+},
 {
 "id": "knf379rk",
 "title": "Drummer looking to join/form a band",
@@ -146,6 +162,23 @@
 "cover": ""
 },
 {
+"id": "8vjf67ix",
+"title": "Screenplay Table Read Series",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actors",
+"feedback",
+"remote",
+"screenplay",
+"table read",
+"writers"
+],
+"posted": "2026-12-22",
+"about": "A monthly remote table read of new scripts. Writers submit, actors perform, and everyone gives feedback. Join us to hone your craft.",
+"cover": ""
+},
+{
 "id": "kf23ntf6",
 "title": "Weekly Comedy Sketch Group",
 "place": "Florida",
@@ -240,7 +273,7 @@
 ],
 "posted": "2026-12-16",
 "about": "Let's do a one-day photo challenge using pomegranates as the main subject. All photography enthusiasts encouraged to join.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/19933d4c-1d39-449c-b856-85fc8b109e99/bb05b3f8-a8a9-4def-8045-68f46e5499dc.jpg?width=1200&resize=contain&quality=75"
+"cover": ""
 },
 {
 "id": "0ftwc51x",
