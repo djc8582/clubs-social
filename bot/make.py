@@ -82,7 +82,7 @@ def render(style, topic, items, out, day, s):
         items = best_first(items); say, big = opener(items, day); a, b = t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[:2], t.get('short3', t['short']).format(n=n).upper().split(' ', 2)[2]; its = []; seen = []
         for i, x in enumerate(items):
             low = (x['title'] + ' ' + x['needs']).lower(); c = [k for k, rx in ART if re.search(rx, low)] + ['clap', 'reel', 'script', 'cam', 'mask', 'tv', 'wave', 'vinyl', 'drum', 'guitar', 'mic']; art = next(k for k in c if k not in seen); seen.append(art)
-            its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'] or 'Clubs', format=x['format'], art=art, pal=i + day.toordinal() % 6))
+            its.append(dict(title=x['title'], needs=x['needs'], place='From anywhere' if x['place'] == 'Online' else x['place'] or 'Open now', format=x['format'], art=art, pal=i + day.toordinal() % 6))
         json.dump(dict(title=[' '.join(a), b], tag=t['short'].format(n='').strip().upper(), hook=big, items=its), open(tmp, 'w')); vd = os.path.join(ROOT, 'media', 'voice'); voice(lines(t, items, '%s%s' % (day, topic), say), vd)
         subprocess.run([sys.executable, os.path.join(ROOT, 'casting-ps2', 'render.py'), tmp, vd, out], check=True)
     else:
