@@ -16,7 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q pillow
-      - run: timeout 900 python3 -u bot/stock.py $(cat carousel/stock.txt)
+      - env: {SHEETS: /tmp/st}
+        run: timeout 900 python3 -u bot/stock.py $(cat carousel/stock.txt)
       - if: always()
         run: |
           mkdir -p /tmp/st && cp carousel/drafts/*.json /tmp/st/ && cd /tmp/st && python3 - <<'P'

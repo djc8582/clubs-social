@@ -1,19 +1,38 @@
 """Real, free photos for a post: Pexels first (found through Google search by Gemini), then Wikimedia Commons (public domain, CC0 or CC BY, credited in the caption), then the vetted list in photos.json.
 Things, places and ordinary people only, never a famous person or a film character. The judge from cover.py has to recognise the post from the cover. An AI picture is only made when no cover passes.
     python bot/stock.py shadow-boxer culture-russo        new photos for these drafts"""
-import concurrent.futures as cf, datetime as dt, io, json, os, re, sys, tempfile, urllib.error, urllib.parse, urllib.request
+import base64, concurrent.futures as cf, datetime as dt, io, json, os, re, sys, tempfile, urllib.error, urllib.parse, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import cover, find, images, photos, post, state
 UA = {'User-Agent': 'clubs-social/1.0 (https://github.com/djc8582/clubs-social)'}
 BRIEF = '''You are the photo editor of an Instagram page about creative projects. Plan the search for REAL stock photos for this post.
 HEADLINE: %s
 FACTS: %s
 JSON:
-"cover": 3 different searches of 3 to 6 words for the cover photo. A stranger who sees only the photo should guess the headline. Concrete things a photographer really shot: who or what, doing what, what light. For a film or show: its world, a place or an object from it, never its actors or characters.
+"cover": 6 different searches of 3 to 6 words for the cover photo. Our covers look like stills from a good film: a PLACE with atmosphere (the Empire State Building at sunset, palm trees on a Palm Beach street, a neon street in the rain, an empty school corridor), or ONE striking shape (a singer's silhouette in smoke, a man in front of a fire). One strong colour, strong light, depth, emptiness around the subject. Never literal: no people posing with instruments or scripts, no rehearsals, meetings, studios, cameras, clapperboards or microphone close-ups.
+  At least 3 of the 6 are about the city, state or place in the headline at its most cinematic (time of day, weather, light, neon). The others are one bold image for the mood or genre: for music a silhouette, a crowd in coloured light, a neon club street; for comedy something slightly absurd in a beautiful place. For a film or show: a place from its world, never its actors or characters.
 "inside": 2 searches for two smaller photos further on: the work itself, then the people or the place.
 "wiki": 1 search for a real, named place or object in the story that an encyclopedia has a photo of, or "" when there is none
-"decoys": 5 headlines in the same style, each clearly about a different subject'''
+"decoys": []'''
 SEARCH = '''Search Google for photo pages on pexels.com: %s
 Use searches like "pexels.com photo %s". Give up to 12 addresses of single photos that you really found, one per line, each like https://www.pexels.com/photo/some-words-1234567/ . No AI pictures, no illustrations, no videos. Nothing else.'''
+
+
+BAR = '''Picture 1 is a grid of covers from our Instagram page: the standard. Picture 2 is a new photo that may become the cover of: "%s"
+The headline goes over its lower 40%% later. Judge like a tough art director who protects the look of this page. Most stock photos fail.
+JSON:
+"level": 0-10, would it sit in that grid as one of the BEST covers (9: yes, better than most of them; 7: fits without being noticed as weaker; 5: ordinary stock photo; 3: dull, cluttered or posed)
+"fit": 0-10, does the place, mood or subject suit the headline (8: right place or clearly the right mood; 5: neutral; 2: wrong place or wrong mood)
+"upper": 0-10, is there something strong in the upper 60%% of the picture
+"wrong": a real problem only: a famous face, a film character, a wrong city that people would recognise, big readable words or a brand that take over, a watermark, looks AI-made, blurry. Else ""
+"sees": the photo in one sentence'''
+
+
+def bar(path, headline):
+    """-> (passed, points, note): held against our own covers (bar.jpg)."""
+    from PIL import Image
+    pic = lambda p, side: (lambda im, b: (im.thumbnail((side, side)), im.save(b, 'JPEG', quality=88), {'type': 'image_url', 'image_url': {'url': 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()}})[2])(Image.open(p).convert('RGB'), io.BytesIO())
+    v = post.ask([{'role': 'user', 'content': [{'type': 'text', 'text': BAR % headline}, pic(os.path.join(HERE, 'bar.jpg'), 1500), pic(path, 900)]}]); l, f, u, w = cover.num(v.get('level')), cover.num(v.get('fit')), cover.num(v.get('upper')), str(v.get('wrong') or '').strip()
+    return l >= 8 and f >= 7 and u >= 7 and not w, 2 * l + f + u - 6 * bool(w), 'level %d, fit %d, upper %d%s | %s' % (l, f, u, ', wrong: ' + w if w else '', v.get('sees', ''))
 
 
 def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60).read()
@@ -59,19 +78,24 @@ def best(cands, headline, decoys, tall, used, tmp, need):
         p = fetch(c, tall, tmp)
         if not p: return None
         try:
-            if tall: ok, pts, why = cover.judge(p, headline, decoys); m = re.search(r'subject (\d+), stop (\d+)', why); return (int(m[1]) >= need[0] and int(m[2]) >= need[1] and 'WRONG' not in why and 'wrong:' not in why, pts, why, c)
+            if tall: ok, pts, why = bar(p, headline); return ok, pts, why, c, p
             v = cover.see(p, cover.SCORE % headline); a, b, w = cover.num(v.get('subject')), cover.num(v.get('stop')), str(v.get('wrong') or '').strip(); return (a >= need[0] and b >= need[1] and not w, a + b, '%d %d %s' % (a, b, w), c)
         except (KeyError, ValueError, OSError, post.NoWriter) as e: print('not judged', key(c), type(e).__name__); return None
     with cf.ThreadPoolExecutor(6) as ex: got = [g for g in ex.map(one, cands) if g]
     for g in sorted(got, key=lambda g: -g[1])[:6]: print('  ', 'PASS' if g[0] else 'no', g[1], key(g[3])[:60], '|', g[2][:170])
+    if tall and os.environ.get('SHEETS'):                                    # the ten best, to look at
+        from PIL import Image, ImageDraw
+        g10 = sorted(got, key=lambda g: -g[1])[:10]; o = Image.new('RGB', (5 * 330, 2 * 440), 'white'); d = ImageDraw.Draw(o)
+        for j, g in enumerate(g10): o.paste(Image.open(g[4]).resize((324, 405)), (j % 5 * 330, j // 5 * 440)); d.text((j % 5 * 330 + 4, j // 5 * 440 + 408), '%s %d' % (key(g[3])[:28], g[1]), fill='black', font_size=18)
+        os.makedirs(os.environ['SHEETS'], exist_ok=True); o.save('%s/sheet-%s.jpg' % (os.environ['SHEETS'], re.sub(r'\W+', '-', headline)[:50]), quality=88)
     return max((g for g in got if g[0]), key=lambda g: g[1], default=(0, 0, 0, None))[3]
 
 
 def pictures(headline, facts, used, vetted=(), inside=True):
     """-> [cover, inside, inside]: a Pexels number, a Commons photo, or {'ai': scene} when nothing real fits. None when even that fails. used grows."""
     b = post.ask([{'role': 'user', 'content': BRIEF % (headline, facts)}]); tmp = tempfile.mkdtemp(); print('searches', b.get('cover'), b.get('inside'), b.get('wiki')); two = list(b.get('inside') or [])[:2] if inside else []
-    with cf.ThreadPoolExecutor(5) as ex: a = [ex.submit(pexels, q) for q in list(b['cover'])[:3]]; i = [ex.submit(pexels, q) for q in two]; w = ex.submit(commons, b.get('wiki')); a = [x for f in a for x in f.result()]; i = [f.result() for f in i]; w = w.result()
-    print('found', len(a), [len(k) for k in i], 'commons', len(w)); out = [best(a + w + list(vetted)[:12], headline, b['decoys'], True, used, tmp, (7, 6))]; out[0] and used.add(key(out[0]))
+    with cf.ThreadPoolExecutor(9) as ex: a = [ex.submit(pexels, q) for q in list(b['cover'])[:6]]; i = [ex.submit(pexels, q) for q in two]; w = ex.submit(commons, b.get('wiki')); a = [x for f in a for x in f.result()]; i = [f.result() for f in i]; w = w.result()
+    print('found', len(a), [len(k) for k in i], 'commons', len(w)); out = [best(a + w + list(vetted)[:12], headline, b.get('decoys'), True, used, tmp, (7, 6))]; out[0] and used.add(key(out[0]))
     for k in i:
         c = best(k + list(vetted)[:8], headline, [], False, used, tmp, (6, 5)) or next((v for v in vetted if key(v) not in used), None)
         if c is None: return None
