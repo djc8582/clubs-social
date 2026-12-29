@@ -149,7 +149,8 @@
    "slot": "2026-12-31T22:00:00+00:00",
    "status": "new",
    "kick": "Auditions",
-   "collab": ""
+   "collab": "",
+   "ai": true
   },
   {
    "id": "car-shadow-boxer",
@@ -171,7 +172,8 @@
    "slot": "2026-12-30T19:30:00+00:00",
    "status": "new",
    "kick": "Casting call",
-   "collab": "nickbenakcasting"
+   "collab": "nickbenakcasting",
+   "ai": true
   },
   {
    "id": "car-unexpected-roads",
@@ -193,7 +195,8 @@
    "slot": "2027-01-01T22:00:00+00:00",
    "status": "new",
    "kick": "Crew call",
-   "collab": ""
+   "collab": "",
+   "ai": true
   },
   {
    "id": "car-auto-sdukhbrn",
@@ -235,7 +238,8 @@
    "slot": "2027-01-02T19:30:00+00:00",
    "status": "new",
    "kick": "Casting call",
-   "collab": "nickbenakcasting"
+   "collab": "nickbenakcasting",
+   "ai": true
   },
   {
    "ai": false,
@@ -284,7 +288,7 @@
    "status": "new"
   },
   {
-   "ai": false,
+   "ai": true,
    "id": "car-auto-kf23ntf6",
    "account": "clubs.create",
    "style": "carousel",
@@ -307,7 +311,7 @@
    "status": "new"
   },
   {
-   "ai": false,
+   "ai": true,
    "id": "car-auto-s77zhpku",
    "account": "clubs.create",
    "style": "carousel",
@@ -330,7 +334,7 @@
    "status": "new"
   },
   {
-   "ai": false,
+   "ai": true,
    "id": "car-auto-zdem6r3t",
    "account": "clubs.create",
    "style": "carousel",
