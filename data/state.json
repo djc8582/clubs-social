@@ -23,13 +23,19 @@
   "a1xu2fav": "2026-12-30",
   "c7mgo2wm": "2026-12-30",
   "o7p9i3by": "2026-12-30",
-  "u9kpt9qw": "2026-12-30"
+  "u9kpt9qw": "2026-12-30",
+  "0zylrnm7": "2026-12-30",
+  "8evgxubk": "2026-12-30",
+  "kf23ntf6": "2026-12-30",
+  "kyn8ky50": "2026-12-30",
+  "nkb0qk5m": "2026-12-30"
  },
  "topics": {
   "nyc-film": "2026-12-29",
   "online-acting": "2026-12-29",
   "online-film": "2026-12-30",
-  "nyc-photo": "2026-12-30"
+  "nyc-photo": "2026-12-30",
+  "comedy": "2026-12-30"
  },
  "queue": [
   {
@@ -593,6 +599,23 @@
    "slot": "2026-12-31T01:00:00+00:00",
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_D_guess_band_1930s.mp4",
    "caption": "Four students. One dorm. Guess the band.\n\nTell us which clue you got it on.\n\n#guesstheband #musictrivia #musichistory #bandmates #collaboration",
+   "status": "new"
+  },
+  {
+   "id": "2026-12-30-comedy-1",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "comedy",
+   "ids": [
+    "0zylrnm7",
+    "8evgxubk",
+    "kf23ntf6",
+    "kyn8ky50",
+    "nkb0qk5m"
+   ],
+   "slot": "2026-12-30T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-30-comedy-1.mp4",
+   "caption": "5 comedy projects open on Clubs right now:\n\n1. Weekly Comedy Sketch Group: actors, writers (Florida, in person)\n2. Existential Short: actors (New York, hybrid)\n3. No Rules, Just Rules: comedians, DPs, editors (Los Angeles, hybrid)\n4. Absurd Comedy Short Film: directors, collaborators (London, hybrid)\n5. Spooky Improv Challenge Night: actors (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#comedy #sketchcomedy #improv #comedians",
    "status": "new"
   }
  ],
