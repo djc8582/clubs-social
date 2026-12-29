@@ -38,7 +38,7 @@ def show(s, q):
         try:
             if q.get('msg'): tg.call('editMessageReplyMarkup', chat_id=s['chat'], message_id=q['msg'], reply_markup=kb)
         except RuntimeError as e: print('telegram', str(e)[:200])
-        try: tg.call('sendMessage', chat_id=s['chat'], text='new casting call is on clubs - %s\n\nadd the audio: open it, Edit, Add audio' % q['title'], link_preview_options={'is_disabled': True}, reply_markup=kb)
+        try: tg.call('sendMessage', chat_id=s['chat'], text='new %s is on clubs - %s\n\nadd the audio: open it, Edit, Add audio%s' % ('culture post' if q.get('ai') else 'casting call', q['title'], '\nand turn on Add AI label on the same screen' if q.get('ai') else ''), link_preview_options={'is_disabled': True}, reply_markup=kb)
         except RuntimeError as e: print('telegram', str(e)[:200])
         return
     """Trial reels can't be seen on the profile, so the group gets a copy. A problem here never matters to the post."""
