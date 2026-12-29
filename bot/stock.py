@@ -27,6 +27,10 @@ JSON:
 "sees": the photo in one sentence'''
 
 
+FILM = ('A still from a real independent film, shot on 35mm film with available light. Natural film grain, soft contrast, slightly underexposed, deep shadows, one dominant colour, a lot of empty space around one clear subject in the upper half, the lower third plain and dark. '
+        'Real skin, real worn clothes, real imperfect places. Not glossy, not sharpened, not HDR, no perfect faces, nobody looks at the camera. Ordinary unknown people. No text, letters, logos, watermarks, famous people or existing film characters.')
+
+
 def bar(path, headline):
     """-> (passed, points, note): held against our own covers (bar.jpg)."""
     from PIL import Image
