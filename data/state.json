@@ -25,9 +25,9 @@
   "u9kpt9qw": "2026-12-30",
   "0zylrnm7": "2026-01-01",
   "8evgxubk": "2026-01-01",
-  "kf23ntf6": "2026-01-01",
-  "kyn8ky50": "2026-01-01",
-  "nkb0qk5m": "2026-01-01",
+  "kf23ntf6": "2027-01-01",
+  "kyn8ky50": "2027-01-01",
+  "nkb0qk5m": "2027-01-01",
   "6xt643cw": "2026-01-01",
   "gxmd6o18": "2026-01-01",
   "kqxwmkjm": "2026-01-01",
@@ -35,7 +35,7 @@
   "vgbzs7ov": "2026-01-01",
   "1nsc5yqk": "2026-01-01",
   "dh97hgpx": "2026-01-01",
-  "qdp1tpgf": "2026-01-01",
+  "qdp1tpgf": "2027-01-01",
   "t0cezkul": "2026-12-30",
   "ymzbknle": "2026-01-01",
   "asbtzb8n": "2026-12-31",
@@ -81,7 +81,7 @@
   "bucd68ws": "2026-01-01",
   "cjfoenm3": "2026-01-01",
   "wzplwejl": "2026-01-01",
-  "zb3wlm3e": "2026-01-01",
+  "zb3wlm3e": "2027-01-01",
   "0qgluz3d": "2027-01-03",
   "3tt8u2eq": "2027-01-03",
   "4a5iav6d": "2027-01-03",
@@ -103,13 +103,18 @@
   "r5iykaa5": "2026-12-31",
   "vsu8133g": "2026-12-31",
   "w87fr95k": "2026-12-31",
-  "zoeefx9w": "2026-12-31"
+  "zoeefx9w": "2026-12-31",
+  "6h4v92bh": "2027-01-01",
+  "bv7eso50": "2027-01-01",
+  "ek15bx59": "2027-01-01",
+  "lgnbk2l2": "2027-01-01",
+  "tm334yr8": "2027-01-01"
  },
  "topics": {
   "nyc-film": "2026-12-29",
   "online-acting": "2026-12-29",
   "nyc-photo": "2026-12-30",
-  "comedy": "2026-01-01",
+  "comedy": "2027-01-01",
   "photo": "2026-01-01",
   "writers": "2026-12-30",
   "horror": "2026-12-31",
@@ -122,7 +127,8 @@
   "music": "2027-01-04",
   "world": "2026-01-01",
   "mix": "2026-12-31",
-  "series": "2026-12-30"
+  "series": "2026-12-30",
+  "nyc-mix": "2027-01-01"
  },
  "queue": [
   {
@@ -1304,6 +1310,40 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-31-mix-0.mp4",
    "caption": "5 creative projects open on Clubs right now:\n\n1. Dystopian Fantasy Animated Short: composer, animators (Online)\n2. ISO Band Mates: drummer, bassist, guitarist (Portland, in person)\n3. Online exhibit: musicians, photographers (Online)\n4. Fashion Shoot Collaborations: stylist, models, photographers (Online)\n5. Stories to Graphic Shorts: editors, animators, collaborators (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #musicians",
    "status": "new"
+  },
+  {
+   "id": "2027-01-01-nyc-mix-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "nyc-mix",
+   "ids": [
+    "6h4v92bh",
+    "bv7eso50",
+    "ek15bx59",
+    "lgnbk2l2",
+    "tm334yr8"
+   ],
+   "slot": "2027-01-01T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-nyc-mix-0.mp4",
+   "caption": "5 New York projects open on Clubs right now:\n\n1. Navy styles: digital zine, editing (New York, in person)\n2. TFP Shoots: collaborators (New York, in person)\n3. Retro Sci-Fi Radio Drama: recording, voice acting (New York, hybrid)\n4. Original Musical Script Lab: characters, songs (New York, in person)\n5. Screenwriting partner: writers (Brooklyn, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#nyc #nyccreatives #nycartists #collaboration",
+   "status": "new"
+  },
+  {
+   "id": "2027-01-01-comedy-1",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "comedy",
+   "ids": [
+    "kf23ntf6",
+    "kyn8ky50",
+    "nkb0qk5m",
+    "qdp1tpgf",
+    "zb3wlm3e"
+   ],
+   "slot": "2027-01-01T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-comedy-1.mp4",
+   "caption": "5 comedy projects open on Clubs right now:\n\n1. Improv Comedy Musical: actors, musicians (New York, in person)\n2. No Rules, Just Rules: comedians, DPs, editors (Los Angeles, hybrid)\n3. Weekly Comedy Sketch Group: actors, writers (Florida, in person)\n4. Sketch Comedy Web Series: actors, writers (New York, in person)\n5. Absurd Comedy Short Film: directors, collaborators (London, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#comedy #sketchcomedy #improv #comedians",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1425,6 +1465,7 @@
   "10395639": "2027-01-03",
   "30692471": "2027-01-04",
   "2779023": "2027-01-05",
-  "31642708": "2026-12-30"
+  "31642708": "2026-12-30",
+  "8088425": "2027-01-01"
  }
 }
