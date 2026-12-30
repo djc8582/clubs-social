@@ -84,6 +84,7 @@ ONCE_DAYS = 7
 
 def past(x, today):
     """True when the post talks about a shoot or deadline that has gone by."""
+    if worth.over(x, today): return True
     s = (x['title'] + ' ' + x['about']).lower(); post = dt.date.fromisoformat(x['posted']); got = []
     for m, d in re.findall(r'\b(' + '|'.join(MON) + r')[a-z]*\.? (\d{1,2})(?:st|nd|rd|th)?\b', s):
         try:

@@ -2,8 +2,6 @@ name: worth
 # Judges the open projects without making anything.
 on:
   workflow_dispatch:
-  push:
-    paths: [bot/worth.py, .github/workflows/worth.yml]
 permissions:
   contents: write
 jobs:
