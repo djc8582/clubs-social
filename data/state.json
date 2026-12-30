@@ -4,7 +4,7 @@
  "chat": -5189635571,
  "offset": 0,
  "used": {
-  "rmqko5pb": "2026-01-01",
+  "rmqko5pb": "2026-12-30",
   "sdukhbrn": "2026-12-29",
   "zdem6r3t": "2027-01-03",
   "zdw2xjcs": "2026-12-29",
@@ -34,10 +34,10 @@
   "kurz983h": "2026-01-01",
   "vgbzs7ov": "2026-01-01",
   "1nsc5yqk": "2026-01-01",
-  "dh97hgpx": "2026-01-01",
+  "dh97hgpx": "2026-12-30",
   "qdp1tpgf": "2027-01-01",
   "t0cezkul": "2026-12-30",
-  "ymzbknle": "2026-01-01",
+  "ymzbknle": "2026-12-30",
   "asbtzb8n": "2026-12-31",
   "ccm8dbyg": "2027-01-05",
   "ie8fehf6": "2026-12-31",
@@ -114,7 +114,9 @@
   "nb3b6kas": "2026-01-01",
   "unv5wimv": "2026-01-01",
   "90idupys": "2027-01-05",
-  "cwj7v5rx": "2027-01-05"
+  "cwj7v5rx": "2027-01-05",
+  "nnz2w5bv": "2026-12-30",
+  "xma3qcro": "2026-12-30"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -134,7 +136,7 @@
   "world": "2026-01-01",
   "mix": "2026-12-31",
   "series": "2026-12-30",
-  "nyc-mix": "2026-01-01",
+  "nyc-mix": "2026-12-30",
   "online-mix": "2026-01-01",
   "usa": "2027-01-05",
   "online-film": "2027-01-05"
@@ -1482,6 +1484,23 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-docs-0.mp4",
    "caption": "4 documentary projects open on Clubs right now:\n\n1. Travel Stories Visual Diary: media, photography (Online)\n2. Street Symphony Short Film: filmmakers, musicians (Bangalore, in person)\n3. Gia Skova: actors, writers, crew (Online)\n4. Portrait Documentary of NEW YORK: medium format, photography (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#documentary #filmmakers #documentaryfilm #storytelling",
    "status": "new"
+  },
+  {
+   "id": "2026-12-30-nyc-mix-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "nyc-mix",
+   "ids": [
+    "dh97hgpx",
+    "nnz2w5bv",
+    "rmqko5pb",
+    "xma3qcro",
+    "ymzbknle"
+   ],
+   "slot": "2026-12-30T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-30-nyc-mix-0.mp4",
+   "caption": "5 New York projects open on Clubs right now:\n\n1. Caretaker, NYC stone: filmmakers (New York, in person)\n2. Videographer: R&B Music Video: videographers, filmmakers (New York, in person)\n3. Monthly Filmmaker Challenge: filmmakers (New York, in person)\n4. Travel Tales Anthology: writers (New York, hybrid)\n5. Experimental Short Film Anthology: actors, writers, directors (New York, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#nyc #nyccreatives #nycartists #collaboration",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1613,6 +1632,7 @@
   "5fad7941": "2027-01-04",
   "30350318": "2027-01-04",
   "6896184": "2027-01-01",
-  "3379934": "2027-01-03"
+  "3379934": "2027-01-03",
+  "6896333": "2026-12-30"
  }
 }
