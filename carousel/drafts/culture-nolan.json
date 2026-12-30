@@ -1,8 +1,8 @@
 {
  "id": "culture-nolan",
- "title": "Christopher Nolan’s First Movie Cost £3,000. His Mom Made Sandwiches.",
+ "title": "They Met in Their College Dorm. Now The Odyssey Has Made $1 Billion.",
  "when": "2027-01-03T17:00",
- "caption": "Christopher Nolan’s first movie cost about £3,000. He shot it on weekends for a year, because everybody in it had a job. They wore their own clothes. His mom made sandwiches.\n\nHe met his producer, Emma Thomas, on his first day of college. She has produced every movie since, including The Odyssey, which made over a billion dollars and leads the Golden Globes with nine nominations.\n\nYour first crew is probably just your friends. Comment CREATE and we’ll send you the invite to Clubs.\n\n[christopher nolan, the odyssey, emma thomas, following, memento, golden globes, indie film, film students]",
+ "caption": "Christopher Nolan and Emma Thomas met on his first day of college. They joined the film society, showed movies to raise money, and used the cameras to make their own shorts.\n\nTheir first feature cost about £3,000. They shot it on weekends for a year, because everybody in it had a job. She has produced every movie since, including The Odyssey, which made over a billion dollars and leads the Golden Globes with nine nominations.\n\nJoin the club. Comment CREATE and we’ll send you the invite to Clubs.\n\n[christopher nolan, emma thomas, the odyssey, following, memento, golden globes, indie film, film students]",
  "sources": [
   "https://www.wikiwand.com/en/Christopher_Nolan",
   "https://www.looper.com/1311204/untold-truth-christopher-nolan",
@@ -12,29 +12,29 @@
   "https://www.mprnews.org/story/2026/12/07/christopher-nolans-the-odyssey-leads-golden-globes-nominations-with-9-nods",
   "https://www.criterion.com/current/posts/2596"
  ],
- "photo_of": "Christopher Nolan, or a still from The Odyssey",
+ "photo_of": "Christopher Nolan and Emma Thomas together",
  "slides": [
   {
    "type": "cover",
    "kicker": "Culture",
-   "text": "Christopher Nolan’s\nFirst Movie Cost\n£3,000. His Mom\nMade Sandwiches.",
-   "pexels": 19262884
+   "text": "They Met in Their\nCollege Dorm. Now\nThe Odyssey Has\nMade $1 Billion.",
+   "photo_given": true
   },
   {
    "type": "intro",
    "kicker": "Culture",
-   "text": "The Odyssey made over a billion dollars and leads the Golden Globes with nine nominations. _Christopher Nolan made his first movie on weekends, with his friends, in their own clothes._"
+   "text": "The Odyssey made over a billion dollars and leads the Golden Globes with nine nominations. _Christopher Nolan and his producer, Emma Thomas, met in their college dorm._"
   },
   {
    "type": "photo",
    "kicker": "The film society",
-   "text": "He met his producer _on his first day of college._",
+   "text": "They lived in the same building _and joined the same club._",
    "pexels": 39633884
   },
   {
    "type": "body",
    "paras": [
-    "Nolan studied English at University College London. *Emma Thomas lived in the same building, and they both joined the film society.*",
+    "Nolan studied English at University College London. *He met Emma Thomas on his first day, and they both joined the film society.*",
     "*They showed movies and charged people to get in.*",
     "The money went toward making their own shorts, with the society’s cameras.",
     "*They’re married now. She has produced every movie since.*"
@@ -65,7 +65,7 @@
    "type": "body",
    "paras": [
     "Jeremy Theobald had been in Nolan’s short films. *He played the lead in Following, and he helped produce it.*",
-    "*Nolan’s mom made the sandwiches.*",
+    "*Everybody wore their own clothes.*",
     "It played festivals in 1998 and won awards. Memento came next, with about $4 million and a crew of a hundred.",
     "*Nolan says that’s still the biggest jump he’s ever made.*"
    ]
@@ -99,5 +99,6 @@
    "type": "fixed",
    "file": "fixed-download.jpg"
   }
- ]
+ ],
+ "hold": true
 }

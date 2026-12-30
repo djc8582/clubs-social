@@ -24,7 +24,7 @@ def main():
     for f in sorted(glob.glob(os.path.join(ROOT, 'carousel', 'drafts', '*.json'))):
         d = json.load(open(f)); d['id'] = 'car-' + d['id']
         mark = hashlib.sha256((json.dumps(d, sort_keys=True) + open(os.path.join(ROOT, 'carousel', 'render.py')).read() + given(d['id'][4:]) + 'v3').encode()).hexdigest(); mf = os.path.join(OUT, d['id'], 'mark.txt')
-        if d['slides'][0].get('photo_given') and not given(d['id'][4:]): print('waiting for its cover photo', d['id']); continue
+        if (d['slides'][0].get('photo_given') or '-culture-' in d['id']) and not given(d['id'][4:]): print('waiting for its cover photo', d['id']); continue
         if d.get('hold') == 'photos': continue                                # its photos are still being chosen
         if d.get('hold') and os.path.exists(mf) and open(mf).read() == mark: continue
         if d['id'] in have and d['id'] not in redo and (d['id'] not in soon or os.path.exists(mf) and open(mf).read() == mark): continue      # a queued one is redrawn when its look changes, never within an hour of posting
