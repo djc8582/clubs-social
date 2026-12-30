@@ -70,8 +70,14 @@ def publish(acct, uid, cid):
 
 def comment(acct, mid, text):
     """Our own first comment, unless we (or a person on the account) already left one that asks for CREATE. Instagram has no way to pin it from here."""
-    for c in call(acct, mid + '/comments?fields=text,from&limit=50').get('data', []):
-        if (c.get('from') or {}).get('username', '').lower() == acct and 'comment create' in (c.get('text') or '').lower(): return ''
+    after = ''
+    for _ in range(20):                                                      # every page: a busy post pushes ours far down
+        r = call(acct, mid + '/comments?fields=text,from,username&limit=50' + after)
+        for c in r.get('data', []):
+            if acct in ((c.get('from') or {}).get('username', '').lower(), (c.get('username') or '').lower()) and 'comment create' in (c.get('text') or '').lower(): return ''
+        n = ((r.get('paging') or {}).get('cursors') or {}).get('after')
+        if not n or not (r.get('paging') or {}).get('next'): break
+        after = '&after=' + n
     return call(acct, mid + '/comments', dict(message=text)).get('id', '')
 
 

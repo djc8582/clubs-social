@@ -74,10 +74,11 @@ def post(s):
 
 
 def ask_create(s):
-    """The comment under every carousel, the same words as always. Tried 3 times, for posts of the last day."""
+    """The comment under every carousel, the same words as always. The Clubs app itself leaves it on every post within 5 minutes, so this is only the backup:
+    it looks after 15 minutes and writes it if it is missing. Tried 3 times, for posts of the last day."""
     now = dt.datetime.now(dt.timezone.utc)
     for q in list(s['queue']):
-        if q['style'] != 'carousel' or q['status'] != 'posted' or q.get('said') or not q.get('media') or q.get('said_tries', 0) >= 3 or now - dt.datetime.fromisoformat(q['slot']) > dt.timedelta(days=1): continue
+        if q['style'] != 'carousel' or q['status'] != 'posted' or q.get('said') or not q.get('media') or q.get('said_tries', 0) >= 3 or not dt.timedelta(minutes=15) < now - dt.datetime.fromisoformat(q['slot']) < dt.timedelta(days=1): continue
         q['said_tries'] = q.get('said_tries', 0) + 1; state.save(s, True, 'comment ' + q['id'])
         try: q['said'] = ig.comment(q['account'], q['media'], 'Comment create and we will send you the link to %s \U0001F44A' % ('Clubs' if '-culture-' in q['id'] else 'find this project')) or 'there'; print('comment', q['id'], q['said'])
         except ig.IG as e: print('comment', q['id'], e)
