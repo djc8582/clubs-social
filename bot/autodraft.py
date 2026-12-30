@@ -84,6 +84,22 @@ def start(x, day, s):
     kick = call(asks(x)); return dict(id='auto-' + x['id'], title=pick.title(x['title']), kick=kick, when=day.isoformat() + 'T' + WHEN[True], caption='', slides=[dict(type=t, kicker=kick, pexels=n) for t, n in zip(('cover', 'photo', 'photo'), ph)])
 
 
+READY = 'https://nqcwbvjwqrgfnjdtyixe.supabase.co/functions/v1/send-feature-heads-up'      # public, no key: the codes of recent projects whose owner has been in the app lately
+_ready = 0
+
+
+def ready():
+    """Codes of projects somebody is there to answer in, or None when the site doesn't say. Never kept in this repo."""
+    global _ready
+    if _ready == 0:
+        import urllib.request
+        try:
+            with urllib.request.urlopen(urllib.request.Request(READY, headers={'User-Agent': 'clubs-social'}), timeout=30) as r: _ready = set(json.loads(r.read())['ready']) or None
+        except Exception as e: print('active owners not known', type(e).__name__); _ready = None
+        print('projects with an active owner', len(_ready or ()))
+    return _ready
+
+
 def options(s, day, limit=14):
     done = {re.sub(r'^(car-)?(auto-)?', '', q['id']) for q in s['queue'] if q['style'] == 'carousel'} | {'0ftwc51x'}; last = next((q.get('kick') or 'Casting call' for q in reversed(s['queue']) if q['style'] == 'carousel' and q['status'] != 'dropped'), ''); heads = ' '.join(q['title'].lower() for q in s['queue'] if q['style'] == 'carousel'); rows = json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']; out = []
     f = os.path.join(ROOT, 'data', 'posted.json'); past = ' '.join(json.load(open(f))).lower().replace('’', "'") if os.path.exists(f) else ''
@@ -94,7 +110,7 @@ def options(s, day, limit=14):
         if not pick.worth.many(x) or x['id'] in done or len(x['title'].split()) < 2 or pick.blocked(x, day) not in ('', 'title is a name' if pick.has(r'\b(?:' + pick.CRAFT + r')', x['title']) else '') or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not pick.place(x) or pick.title(x['title']).lower() in heads: continue
         if (day - dt.date.fromisoformat(x['posted'])).days > limit: continue
         d = start(x, day, s)
-        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 4 + (day - dt.date.fromisoformat(x['posted'])).days * .8 - pick.worth.score(x) * 8 - min(len(x['about']), 500) / 40, d))
+        if d: out.append(((d['slides'][0]['kicker'] == last) * 8 + (pick.where(x) != 'nyc') * 4 + (day - dt.date.fromisoformat(x['posted'])).days * 1.2 - pick.worth.score(x) * 8 - min(len(x['about']), 500) / 40, d))
     return [d for _, d in sorted(out, key=lambda k: k[0])]
 
 
@@ -137,8 +153,10 @@ def main():
         name = 'casting call' if casting else 'project post'
         if WHEN[casting] in got: print(name, 'is already there'); continue
         o = []                                                               # recent projects only: two weeks, three at the very most; without a fresh casting call the slot gets a project post
-        for limit in (14, 21):
-            a = [d for d in options(s, day, limit) if d['id'][5:] not in {q['id'][9:] for q in s['queue']}]; o += [d for k in ([casting] if casting is False else [True, False]) for d in a if (d['kick'] == 'Casting call') == k and d['id'] not in [e['id'] for e in o]]
+        here = ready()
+        for limit, active in ((14, True), (30, True), (14, False), (21, False)):       # recent with an active owner first; a somewhat older one with an active owner beats a new one nobody answers in
+            if active and not here: continue
+            a = [d for d in options(s, day, limit) if d['id'][5:] not in {q['id'][9:] for q in s['queue']} and (not active or d['id'][5:] in here)]; o += [d for k in ([casting] if casting is False else [True, False]) for d in a if (d['kick'] == 'Casting call') == k and d['id'] not in [e['id'] for e in o]]
             if o: break
         if not o: print('no project is good enough for a %s, unseen photos left: %d' % (name, photos.left(s))); continue
         AI['real'] = True; d = next((k for k in (safe(k) for k in o[:6]) if k), None)          # real photos, so no AI label; an AI cover only when none of them has one
