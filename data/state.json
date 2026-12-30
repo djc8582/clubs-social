@@ -15,7 +15,7 @@
   "vs68itbs": "2026-12-29",
   "8vjf67ix": "2027-01-05",
   "iwj13rfg": "2027-01-05",
-  "kmkg11ra": "2026-12-30",
+  "kmkg11ra": "2027-01-05",
   "orzzyrth": "2026-12-30",
   "qpesazsh": "2026-12-30",
   "09s6yz3g": "2027-01-03",
@@ -53,7 +53,7 @@
   "djr3mrdp": "2027-01-02",
   "v8pqredo": "2027-01-02",
   "z1ax7wei": "2027-01-02",
-  "0ftwc51x": "2027-01-01",
+  "0ftwc51x": "2027-01-05",
   "74gya8wm": "2026-01-01",
   "d37zp8ko": "2026-01-01",
   "d8d6dcc4": "2027-01-01",
@@ -96,12 +96,12 @@
   "nkr9pvdw": "2026-12-30",
   "xmfx1eud": "2026-01-01",
   "jc2mzn5c": "2026-12-30",
-  "kprofax5": "2026-12-30",
+  "kprofax5": "2027-01-05",
   "mxkx62jx": "2026-12-30",
   "snlmjsst": "2026-12-30",
-  "fgtiblme": "2026-12-31",
+  "fgtiblme": "2027-01-05",
   "r5iykaa5": "2026-12-31",
-  "vsu8133g": "2026-12-31",
+  "vsu8133g": "2027-01-05",
   "w87fr95k": "2026-12-31",
   "zoeefx9w": "2026-12-31",
   "6h4v92bh": "2026-01-01",
@@ -140,7 +140,8 @@
   "nyc-mix": "2026-01-01",
   "online-mix": "2027-01-02",
   "usa": "2026-01-01",
-  "online-film": "2027-01-05"
+  "online-film": "2027-01-05",
+  "post": "2027-01-05"
  },
  "queue": [
   {
@@ -1553,6 +1554,23 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-02-online-mix-1.mp4",
    "caption": "5 online projects open on Clubs right now:\n\n1. Table reads: writing (Online)\n2. People around the world: documentary, filmmaking (Online)\n3. Travel Photography Adventure: photographers (Online)\n4. Indie-burlesque debut ep: writers, producers (Online)\n5. Music Artist in search of 3D CGI Artists: chiptune, electronic (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #remotecollab #collaboration #artists",
    "status": "new"
+  },
+  {
+   "id": "2027-01-05-post-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "post",
+   "ids": [
+    "0ftwc51x",
+    "fgtiblme",
+    "kmkg11ra",
+    "kprofax5",
+    "vsu8133g"
+   ],
+   "slot": "2027-01-05T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-05-post-0.mp4",
+   "caption": "5 editing and sound projects open on Clubs right now:\n\n1. Lucas Lee: actors, writers, sound (In person)\n2. Editor for Short Film: editors, composer (Online)\n3. Dystopian Fantasy Animated Short: composer, animators (Online)\n4. Stories to Graphic Shorts: editors, animators, collaborators (Online)\n5. NYC Music Video — Crew Wanted: directors, DPs, camera operator (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#videoeditor #sounddesign #filmcomposer #postproduction",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1688,7 +1706,8 @@
   "6896333": "2026-12-30",
   "8088386": "2026-12-30",
   "6621416": "2027-01-01",
-  "19224454": "2027-01-02"
+  "19224454": "2027-01-02",
+  "10942517": "2027-01-05"
  },
  "low": "2026-12-30"
 }
