@@ -98,7 +98,12 @@
   "jc2mzn5c": "2026-12-30",
   "kprofax5": "2026-12-30",
   "mxkx62jx": "2026-12-30",
-  "snlmjsst": "2026-12-30"
+  "snlmjsst": "2026-12-30",
+  "fgtiblme": "2026-12-31",
+  "r5iykaa5": "2026-12-31",
+  "vsu8133g": "2026-12-31",
+  "w87fr95k": "2026-12-31",
+  "zoeefx9w": "2026-12-31"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -116,7 +121,7 @@
   "nyc-films": "2027-01-03",
   "music": "2027-01-04",
   "world": "2026-01-01",
-  "mix": "2026-01-01",
+  "mix": "2026-12-31",
   "series": "2026-12-30"
  },
  "queue": [
@@ -1281,6 +1286,23 @@
    "slot": "2026-12-30T23:00:00+00:00",
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-30-series-1.mp4",
    "caption": "5 web series open on Clubs right now:\n\n1. Lucas Lee: actors, writers, sound (In person)\n2. Activism Documentary Series: filmmakers, photographers (New York, hybrid)\n3. Actors & crew for genre microseries: actors, crew (Los Angeles, hybrid)\n4. Actors for web series I M HERE: actors (Online)\n5. Urban Comedy Monthly Video Series: actors, writers (Brooklyn, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#webseries #indiefilm #filmmakers #actors",
+   "status": "new"
+  },
+  {
+   "id": "2026-12-31-mix-0",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "mix",
+   "ids": [
+    "fgtiblme",
+    "r5iykaa5",
+    "vsu8133g",
+    "w87fr95k",
+    "zoeefx9w"
+   ],
+   "slot": "2026-12-31T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-31-mix-0.mp4",
+   "caption": "5 creative projects open on Clubs right now:\n\n1. Dystopian Fantasy Animated Short: composer, animators (Online)\n2. ISO Band Mates: drummer, bassist, guitarist (Portland, in person)\n3. Online exhibit: musicians, photographers (Online)\n4. Fashion Shoot Collaborations: stylist, models, photographers (Online)\n5. Stories to Graphic Shorts: editors, animators, collaborators (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #musicians",
    "status": "new"
   }
  ],
