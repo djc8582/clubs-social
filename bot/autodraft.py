@@ -80,7 +80,8 @@ def start(x, day, s):
     ph = []
     for i in photos.free(s, ['set', 'camera', 'actor', 'stage'], day):
         if photos.shoot(i) not in {photos.shoot(k) for k in ph}: ph.append(i)
-    if len(ph) < 3: return None
+    for i in [i for v in photos.pool().values() for i in v]:                 # only stand-ins: written() always puts three new ones in their place, so a used one does no harm here
+        if len(ph) < 3 and i not in ph: ph.append(i)
     kick = call(asks(x)); return dict(id='auto-' + x['id'], title=pick.title(x['title']), kick=kick, when=day.isoformat() + 'T' + WHEN[True], caption='', slides=[dict(type=t, kicker=kick, pexels=n) for t, n in zip(('cover', 'photo', 'photo'), ph)])
 
 
