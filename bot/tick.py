@@ -96,6 +96,8 @@ def main():
     if repr(s) != before: state.save(s, True, 'state')
     f = '/tmp/stats-started'                                                 # the dashboard's numbers, every 20 minutes
     if os.environ.get('GH_TOKEN') and (not os.path.exists(f) or time.time() - os.path.getmtime(f) > 1200): open(f, 'w').close(); subprocess.run(['gh', 'workflow', 'run', 'stats.yml', '--ref', 'main'], capture_output=True)
+    w = f + '.watch'   # is the web app up
+    if os.environ.get('GH_TOKEN') and (not os.path.exists(w) or time.time() - os.path.getmtime(w) > 900): open(w, 'w').close(); subprocess.run(['gh', 'workflow', 'run', 'watch.yml', '--ref', 'main'], capture_output=True)
     if bad: sys.exit('\n'.join(bad))
 
 

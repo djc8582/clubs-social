@@ -1,8 +1,11 @@
 name: watch
+# bot/tick.py starts it about every 15 minutes. The schedule is only a spare: GitHub often skips it.
 on:
   schedule:
     - cron: '13,43 * * * *'
   workflow_dispatch:
+    inputs:
+      drill: {type: boolean, default: false, description: Send the alarm to Telegram as a test}
   push:
     paths: [tools/watch.py, .github/workflows/watch.yml]
 permissions:
@@ -18,4 +21,9 @@ jobs:
       GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q playwright && python3 tools/watch.py
+      - run: pip install -q playwright
+      - id: look
+        run: python3 tools/watch.py ${{ inputs.drill && 'drill' || '' }}
+      - name: site is down
+        if: steps.look.outputs.down
+        run: exit 1

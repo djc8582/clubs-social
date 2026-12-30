@@ -1,12 +1,15 @@
 """Is clubsapp.org working for a visitor? Opens it in a real browser and tells
-the Telegram group when it isn't, once, and again when it's back. Uses only the
-public site."""
+the Telegram group: five loud messages when it breaks, a reminder about every two
+hours while it's down, one when it's back. Uses only the public site.
+`python3 tools/watch.py drill` sends the five messages marked as a test."""
 import json, os, sys, time, urllib.request
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'bot'))
 from playwright.sync_api import sync_playwright
 
 SITE = 'https://clubsapp.org'
 READY = 'https://nqcwbvjwqrgfnjdtyixe.supabase.co/functions/v1/send-feature-heads-up'
+
+DOWN = 'site is down'   # the step in watch.yml that goes red
 
 
 def deck(b):
@@ -47,24 +50,45 @@ def run():
 
 
 def last():
-    """How the run before this one ended."""
-    q = urllib.request.Request('https://api.github.com/repos/%s/actions/workflows/watch.yml/runs?status=completed&per_page=1' % os.environ['GITHUB_REPOSITORY'],
-                               headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN']})
-    with urllib.request.urlopen(q, timeout=30) as r: runs = json.load(r)['workflow_runs']
-    return runs[0]['conclusion'] if runs else 'success'
+    """Was the site down in the check before this one? Only its "site is down" step says so: a check that
+    broke by itself is not an outage, and must not keep the next real one quiet."""
+    def get(path):
+        q = urllib.request.Request('https://api.github.com/repos/%s/actions/%s' % (os.environ['GITHUB_REPOSITORY'], path),
+                                   headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN']})
+        with urllib.request.urlopen(q, timeout=30) as r: return json.load(r)
+    try:
+        runs = get('workflows/watch.yml/runs?status=completed&per_page=1')['workflow_runs']
+        if not runs or runs[0]['conclusion'] != 'failure': return False
+        return any(s['name'] == DOWN and s['conclusion'] == 'failure' for j in get('runs/%s/jobs' % runs[0]['id'])['jobs'] for s in j['steps'])
+    except (OSError, KeyError, ValueError) as e: print('last check unknown', e); return False   # better loud twice than silent
 
 
-def say(text):
+def say(*texts):
     import state, tg
-    tg.call('sendMessage', chat_id=state.load()['chat'], text=text)
+    chat = state.load()['chat']; sent = 0
+    for i, t in enumerate(texts):
+        if i: time.sleep(1.5)
+        for n in range(3):
+            try: tg.call('sendMessage', chat_id=chat, text=t); sent += 1; break
+            except RuntimeError as e: print(e); time.sleep(5)
+    if not sent: raise RuntimeError('no message went out')
+
+
+def alarm(bad, test=False):
+    m = ['🚨🚨🚨 EMERGENCY 🚨🚨🚨', '⏰⏰⏰ ALARM ⏰⏰⏰',
+         '❌ WEB APP DOWN ❌\n\n' + '\n'.join('• ' + x for x in bad) + '\n\n' + SITE + '/app\n\nTell Claude: "the web app is down"',
+         '🚨🚨🚨 EMERGENCY 🚨🚨🚨', '⏰⏰⏰ ALARM ⏰⏰⏰']
+    say(*['(TEST, nothing is wrong)\n' + x for x in m] if test else m)
 
 
 if __name__ == '__main__':
+    if 'drill' in sys.argv: alarm(list(CHECKS), test=True); sys.exit()
     bad = run()
     if bad: time.sleep(90); bad = run()   # a blip is not an outage
-    before = last()
+    before = last(); now = time.gmtime()
     if bad:
-        if before != 'failure': say('🚨 clubsapp.org has a problem:\n\n' + '\n'.join('• ' + x for x in bad) + '\n\nI\'ll message again when it\'s fixed.')
-        sys.exit(1)
-    if before == 'failure': say('✅ clubsapp.org is working again.')
-    print('all good')
+        with open(os.environ.get('GITHUB_OUTPUT', os.devnull), 'a') as f: f.write('down=1\n')
+        if not before: alarm(bad)
+        elif now.tm_hour % 2 == 0 and now.tm_min < 20: say('🚨 STILL DOWN 🚨\n\n' + '\n'.join('• ' + x for x in bad))
+    elif before: say('✅ clubsapp.org is working again.')
+    print('down' if bad else 'all good')
