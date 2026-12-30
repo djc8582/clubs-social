@@ -1,0 +1,21 @@
+name: watch
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    paths: [tools/watch.py, .github/workflows/watch.yml]
+permissions:
+  actions: read
+  contents: read
+concurrency: { group: watch, cancel-in-progress: false }
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q playwright && python3 tools/watch.py
