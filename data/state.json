@@ -36,7 +36,7 @@
   "1nsc5yqk": "2026-01-01",
   "dh97hgpx": "2026-01-01",
   "qdp1tpgf": "2026-01-01",
-  "t0cezkul": "2026-01-01",
+  "t0cezkul": "2026-12-30",
   "ymzbknle": "2026-01-01",
   "asbtzb8n": "2026-12-31",
   "ccm8dbyg": "2026-12-31",
@@ -89,7 +89,16 @@
   "2fnghw8u": "2026-01-01",
   "b307ypl5": "2026-01-01",
   "wcn5h3mi": "2026-01-01",
-  "xzpsv0qo": "2026-01-01"
+  "xzpsv0qo": "2026-01-01",
+  "0vo0hdan": "2026-12-30",
+  "1ftxw0nd": "2026-12-30",
+  "fpxabocj": "2026-12-30",
+  "nkr9pvdw": "2026-12-30",
+  "xmfx1eud": "2026-12-30",
+  "jc2mzn5c": "2026-12-30",
+  "kprofax5": "2026-12-30",
+  "mxkx62jx": "2026-12-30",
+  "snlmjsst": "2026-12-30"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -97,7 +106,7 @@
   "nyc-photo": "2026-12-30",
   "comedy": "2026-01-01",
   "photo": "2026-01-01",
-  "writers": "2026-01-01",
+  "writers": "2026-12-30",
   "horror": "2026-12-31",
   "docs": "2026-01-01",
   "stage": "2026-01-01",
@@ -107,7 +116,8 @@
   "nyc-films": "2027-01-03",
   "music": "2027-01-04",
   "world": "2026-01-01",
-  "mix": "2026-01-01"
+  "mix": "2026-01-01",
+  "series": "2026-12-30"
  },
  "queue": [
   {
@@ -1238,6 +1248,40 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-05-mix-1.mp4",
    "caption": "5 creative projects open on Clubs right now:\n\n1. Short Film on Unseen Stories: writers (In person)\n2. Travel Photography Adventure: photographers (Online)\n3. Editorial Test Shoot: directors, models (Los Angeles, in person)\n4. Afterglow - Single: guitarist (New York, in person)\n5. Monthly Filmmaker Challenge: filmmakers (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #musicians",
    "status": "dropped"
+  },
+  {
+   "id": "2026-12-30-writers-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "writers",
+   "ids": [
+    "0vo0hdan",
+    "1ftxw0nd",
+    "fpxabocj",
+    "nkr9pvdw",
+    "xmfx1eud"
+   ],
+   "slot": "2026-12-30T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-30-writers-0.mp4",
+   "caption": "5 projects for writers open on Clubs right now:\n\n1. Creating a poetry pamphlet: community, writing (Online)\n2. Weekend Creative Writing Challenge: human behavior, psychology (Hybrid)\n3. One-Day Script Sprint: writers (Online)\n4. Allie Photo Collab: writers, photographers (Online)\n5. Indie-burlesque debut ep: writers, producers (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#writers #screenwriting #screenwriter #writingcommunity",
+   "status": "new"
+  },
+  {
+   "id": "2026-12-30-series-1",
+   "account": "nickbenakcasting",
+   "style": "dealer",
+   "topic": "series",
+   "ids": [
+    "jc2mzn5c",
+    "kprofax5",
+    "mxkx62jx",
+    "snlmjsst",
+    "t0cezkul"
+   ],
+   "slot": "2026-12-30T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-30-series-1.mp4",
+   "caption": "5 web series open on Clubs right now:\n\n1. Lucas Lee: actors, writers, sound (In person)\n2. Activism Documentary Series: filmmakers, photographers (New York, hybrid)\n3. Actors & crew for genre microseries: actors, crew (Los Angeles, hybrid)\n4. Actors for web series I M HERE: actors (Online)\n5. Urban Comedy Monthly Video Series: actors, writers (Brooklyn, hybrid)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#webseries #indiefilm #filmmakers #actors",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1358,6 +1402,7 @@
   "34002374": "2027-01-02",
   "10395639": "2027-01-03",
   "30692471": "2027-01-04",
-  "2779023": "2027-01-05"
+  "2779023": "2027-01-05",
+  "31642708": "2026-12-30"
  }
 }
