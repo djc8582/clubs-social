@@ -66,6 +66,7 @@ def main():
             t = re.search(r'<h1 class="pp-title">(.*?)</h1>', h, re.S)
             if t: x['title'] = clean(text(t[1]))
             time.sleep(.4)
+    old_ = {x['id']: x for x in before}; rows = [old_.get(x['id'], x) if x['title'] == GENERIC else x for x in rows]      # a page that came without its title keeps the last good reading
     rows = [x for x in rows if x['title'] != GENERIC]
     if len(rows) < 10: sys.exit('too few projects came back: keeping the last list')
     os.makedirs(os.path.dirname(OUT), exist_ok=True); json.dump(dict(read=dt.datetime.utcnow().isoformat()[:16], rows=rows), open(OUT, 'w'), indent=0, ensure_ascii=False)

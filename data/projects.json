@@ -49,6 +49,48 @@
 "cover": ""
 },
 {
+"id": "3amtwueb",
+"title": "Luca Castellano",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"portfolio",
+"writer",
+"writing"
+],
+"posted": "2026-12-30",
+"about": "Writer looking to expand his portfolio! Reach out if interested  insta",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/ed7f7837-3b18-4c66-b2cf-5112ff08ce31/7e9ced89-f30b-404d-929f-8c250e9c1bae.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "rqp5ns81",
+"title": "Table reads",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"table reads",
+"writing"
+],
+"posted": "2026-12-30",
+"about": "A non-judgmental place to test out new material and keep the creative juices flowing.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d5905e19-cbe7-49dc-abc7-477c3eaaea68/2aadd630-48a4-4b39-82cb-6601ee3af6de.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "nkr9pvdw",
+"title": "Creating a poetry pamphlet",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"community",
+"pamphlet",
+"poetry",
+"writing"
+],
+"posted": "2026-12-30",
+"about": "A group effort to produce a community poetry pamphlet. Each contributor submits a poem capturing a unique perspective or theme.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/731f3c0c-e2df-4a20-956f-a761b9634c46/d20054af-e747-42a7-a0a0-6f6cb2c160db.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "s71iyad3",
 "title": "Short Film: Neo-York",
 "place": "Anywhere",
@@ -82,6 +124,30 @@
 "posted": "2026-12-29",
 "about": "What's up, I'm Sergio, a drummer whose heart is in beautiful, melodic music — the kind that gives you goosebumps.\nI'm looking for singers/musicians or a band making soft pop, R&B, acoustic, gospel/Christian ministry, Hip Hop, or melodic Spanish/English music — raw, authentic covers and originals with a catchy melody that people feel. Think bedroom/car acoustic covers, emotional vocals, songs sung like you mean it.\nMy style is complimenting the song, not playing over it — light touch when the vocal needs space, lift when the chorus hits. I'm also building drum-cover content online, so I'm serious about creating and posting consistently.\nNot looking for hardcore/punk/metal. If you're a singer with a beautiful voice, a band that needs a drummer who plays with feeling, or a ministry that needs one — let's talk. Volunteer/free is fine for ministry.",
 "cover": ""
+},
+{
+"id": "eujn5c1i",
+"title": "Fulvo",
+"place": "Chicago",
+"format": "In person",
+"tags": [],
+"posted": "2026-12-29",
+"about": "Furvito o rave",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7706ddec-ffa6-48ec-8ebf-d1273c7a31ba/2b6cd9bf-9864-4e66-b256-10de5b6a1845.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "poouwop6",
+"title": "Olivia",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actor",
+"indie projects",
+"student projects"
+],
+"posted": "2026-12-28",
+"about": "Amateur actor (with a corporate job) looking to support student and indie projects.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a0e17825-d21c-4b2c-aefa-5f75f026a983/f661bddb-12c1-4aff-9bc6-497c56017ae6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "9czgoafo",
@@ -161,6 +227,37 @@
 "cover": ""
 },
 {
+"id": "wfk1plj8",
+"title": "Jamahl",
+"place": "FAU",
+"format": "Hybrid",
+"tags": [
+"experimenting",
+"fau",
+"filmmakers",
+"short films",
+"voice actors",
+"voice-over"
+],
+"posted": "2026-12-26",
+"about": "Join me for a series of short voice-over film projects exploring different genres. Ideal for filmmakers and voice actors looking to experiment.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1399a474-cb3e-45e8-b70f-fe6bf79c5fa8/b07b55cc-4b5c-4806-b1c4-b8af5a75994f.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "2w0qwo3q",
+"title": "Weekend Travel Blog Post",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"blog",
+"travel",
+"writing"
+],
+"posted": "2026-12-26",
+"about": "Join a group effort to write a travel blog post. Past travel stories and writing beginners are both welcome.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2b460af7-7fd4-4b36-b8b7-76ba64aafd28/b722f32f-3bb1-4c61-b223-6168f8ee1c7d.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "kmkg11ra",
 "title": "ISO: Editor for Short Film",
 "place": "Anywhere",
@@ -226,6 +323,38 @@
 "cover": ""
 },
 {
+"id": "8vjf67ix",
+"title": "Screenplay Table Read Series",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actors",
+"feedback",
+"remote",
+"screenplay",
+"table read",
+"writers"
+],
+"posted": "2026-12-22",
+"about": "A monthly remote table read of new scripts. Writers submit, actors perform, and everyone gives feedback. Join us to hone your craft.",
+"cover": ""
+},
+{
+"id": "nsuevjgf",
+"title": "Eco-Friendly Tech Solutions",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"developer",
+"environmental",
+"innovation",
+"tech"
+],
+"posted": "2026-12-22",
+"about": "Developing innovative tech solutions for environmental challenges. Ideal for tech enthusiasts passionate about green innovation.",
+"cover": ""
+},
+{
 "id": "bv7eso50",
 "title": "Navy styles",
 "place": "Ney York",
@@ -239,6 +368,16 @@
 ],
 "posted": "2026-12-21",
 "about": "We're compiling a digital photo zine featuring street fashion inspired by personal travel stories. Join us for photography, writing, and editing.",
+"cover": ""
+},
+{
+"id": "v79nes7p",
+"title": "Test",
+"place": "Anywhere",
+"format": "Online",
+"tags": [],
+"posted": "2026-12-21",
+"about": "test post",
 "cover": ""
 },
 {
@@ -289,6 +428,22 @@
 ],
 "posted": "2026-12-17",
 "about": "Hii! I recently took an acting course at the Barrow Group, and am interested in acting in indie/student films to help build up my experience! I am also into music and sing/play instruments - which is another avenue of interest to explore for me. Please DM If interested !",
+"cover": ""
+},
+{
+"id": "aemsq7cy",
+"title": "Two-Week UX Design Sprint",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"coder",
+"designer",
+"prototype",
+"sprint",
+"ux design"
+],
+"posted": "2026-12-17",
+"about": "Tackle a UX challenge for two weeks, aiming to create an innovative product prototype. Ideal for designers and coders passionate about UX.",
 "cover": ""
 },
 {
@@ -405,6 +560,23 @@
 "cover": ""
 },
 {
+"id": "i1jg6vh1",
+"title": "I Shoot your BTS for free :)",
+"place": "Based in Egypt",
+"format": "In person",
+"tags": [
+"behind-the-scenes",
+"candid shots",
+"event",
+"photographer",
+"portfolio",
+"video coverage"
+],
+"posted": "2026-12-15",
+"about": "Hey everyone! You put hours of work into your shoots, events, and projects, and by the end of the day, you realize you didn’t get a single photo or clip of the actual process.\nThat’s where I come in. I’m currently building out my behind-the-scenes portfolio here on Clubs and am offering free BTS photo & video coverage for a few upcoming projects.\nWhat you get: Raw, authentic clips for your Reels/TikToks, candid shots of you in your element, and zero extra stress on set.\nWhat I get: Great material for my reel and the chance to connect with cool creators in this club.\nGot a shoot, gig, or session coming up? DM me your dates!",
+"cover": ""
+},
+{
 "id": "dh97hgpx",
 "title": "Travel Tales Anthology",
 "place": "New York City",
@@ -417,6 +589,20 @@
 ],
 "posted": "2026-12-14",
 "about": "Write a collection of short stories inspired by unique travel experiences. Seeking writers who love exploring new cultures.",
+"cover": ""
+},
+{
+"id": "hcffn307",
+"title": "One-Day Content Sprint",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"content creation",
+"designing",
+"sprint"
+],
+"posted": "2026-12-14",
+"about": "Spend a day with us creating shareable content pieces. Perfect for content creators and designers wanting a quick project.",
 "cover": ""
 },
 {
@@ -541,6 +727,35 @@
 "cover": ""
 },
 {
+"id": "cswab2dt",
+"title": "Looking to make a script for a director",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"director",
+"scriptwriting",
+"writing"
+],
+"posted": "2026-12-07",
+"about": "Share your vision!",
+"cover": ""
+},
+{
+"id": "hd507psf",
+"title": "Pop-Country Songwriting Workshop",
+"place": "Santa Barbara, CA",
+"format": "Hybrid",
+"tags": [
+"country",
+"pop",
+"songwriting",
+"workshop"
+],
+"posted": "2026-12-07",
+"about": "Learn how to write a pop/country song, or if you’re already a writer, come collaborate with me!",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/09333a81-5022-4771-81db-2b8644549660/5828fa89-066c-4814-acff-2eef411820aa.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "su69d0x9",
 "title": "NYC Band Auditions",
 "place": "New York City (venue TBA)",
@@ -588,6 +803,19 @@
 "posted": "2026-12-06",
 "about": "Just a space to share any rugby-related photos from the current UAE season",
 "cover": ""
+},
+{
+"id": "6ncn5eub",
+"title": "Scarlett Thynne",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actor",
+"performing"
+],
+"posted": "2026-12-06",
+"about": "I am an actor with big dreams",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1d02207b-8e0e-4a35-80f9-3a4e2a9544e8/06f604da-7d36-4705-8a17-271caf3bdf19.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "s77zhpku",
@@ -639,6 +867,22 @@
 "cover": ""
 },
 {
+"id": "d8d6dcc4",
+"title": "Street Art Documentary",
+"place": "Wherever in Rome",
+"format": "Hybrid",
+"tags": [
+"documentary",
+"interviewing",
+"photographer",
+"street art",
+"videographer"
+],
+"posted": "2026-12-05",
+"about": "Join a group to capture the vibrant world of street art. Photographers and videographers welcome to document and interview local artists.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f029eaa5-308b-4d4f-8ed3-6642a9905c40/d945967c-7d32-4a20-8f31-c1a3e5d42f4b.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "iwj13rfg",
 "title": "Abstract Sound & Color Film",
 "place": "Anywhere",
@@ -669,6 +913,24 @@
 "posted": "2026-12-04",
 "about": "Create a series of photo prompts based on song lyrics. Each duo picks a song and captures the essence in photos.",
 "cover": ""
+},
+{
+"id": "fpxabocj",
+"title": "Allie Photo Collab",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"collaboration",
+"food",
+"photo book",
+"photographer",
+"street",
+"travel",
+"writer"
+],
+"posted": "2026-12-04",
+"about": "Creating a photo book capturing food and street scenes from travel stories. Photographers and writers collaborate to bring each page to life.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f3939e34-2d28-4029-9dce-59de545cbe76/fe8bdbcf-52bb-4854-b37b-221a9574787a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "fg4xkt8r",
@@ -894,6 +1156,75 @@
 "cover": ""
 },
 {
+"id": "rm34t8h3",
+"title": "Tfdyll",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"art",
+"fashion",
+"model",
+"photo series",
+"photographer",
+"stylist"
+],
+"posted": "2026-12-03",
+"about": "Creating an art and fashion photo series under the theme 'Tfdyll'. Photographers, stylists, and models welcome.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/0e0c1418-0c78-48bd-8a89-e898b696a1bf/8269d88e-c827-4177-97f4-c7377929f235.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "cx2d2ad1",
+"title": "Melbourne–Sydney Street & Fashion Photography Workshop 2027",
+"place": "Melbourne and Sydney, Australia",
+"format": "Hybrid",
+"tags": [
+"fashion photography",
+"fashion stylist",
+"filmmaker",
+"makeup artist",
+"model",
+"photographer",
+"street photography",
+"workshop"
+],
+"posted": "2026-12-03",
+"about": "📸 MELBOURNE–SYDNEY STREET & FASHION PHOTOGRAPHY WORKSHOP 2027\nJoin an international creative photography project across Melbourne and Sydney, Australia, from 18–21 March 2027.\nWe’re bringing together photographers, models, fashion stylists, makeup artists and filmmakers to create compelling street and fashion photography.\n📍 Melbourne: 18–19 March 2027\n📍 Sydney: 20–21 March 2027\nWe’re also looking for local creative collaborators and volunteer coordinators to help make this project a success.\nWhether you’re an emerging talent or an experienced professional, come connect, collaborate and create with us!\nOrganised by Fantasia Travels.\nWorkshop details: fantasiatravels.in/photography-workshops.html",
+"cover": ""
+},
+{
+"id": "zoeefx9w",
+"title": "Online exhibit",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"gallery",
+"musician",
+"online exhibit",
+"photographer",
+"showcase"
+],
+"posted": "2026-12-03",
+"about": "Compiling a collaborative online gallery featuring our best music tracks and photography. Perfect for musicians and photographers wanting to showcase their work.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/05a5e638-e0bf-4442-9550-edb6e6ca044c/55bb2cbd-7396-41e0-83b5-6b3e75fb520d.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "w87fr95k",
+"title": "Fashion Shoot Collaborations",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"fashion",
+"models",
+"photographers",
+"portfolio",
+"styled shoot",
+"stylists"
+],
+"posted": "2026-12-03",
+"about": "Monthly styled shoots for models, photographers, and stylists to build diverse portfolios. Open to all fashion enthusiasts.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/032b7416-f22c-4e5f-af30-3f940671e317/7e88ffad-be33-4440-b79d-86a284990729.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "w2se61a6",
 "title": "Alyzeh",
 "place": "Anywhere",
@@ -988,6 +1319,20 @@
 "cover": ""
 },
 {
+"id": "n4txf3ee",
+"title": "ISO photographers for paid opportunity",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"feature",
+"paid opportunity",
+"photographer"
+],
+"posted": "2026-12-02",
+"about": "Looking for photographers who want their work featured on clubs",
+"cover": ""
+},
+{
 "id": "qpesazsh",
 "title": "Horror Animation Short",
 "place": "Anywhere",
@@ -1001,6 +1346,37 @@
 ],
 "posted": "2026-12-01",
 "about": "Looking for someone good at screenwriting and marketing. I am an animator and specialize in horror.",
+"cover": ""
+},
+{
+"id": "sazm4t7f",
+"title": "Startup for live shows",
+"place": "Oxford",
+"format": "Hybrid",
+"tags": [
+"brainstorming",
+"creatives",
+"live shows",
+"startup",
+"writers"
+],
+"posted": "2026-12-01",
+"about": "A weekend brainstorm session on new concepts for live shows. Ideal for writers and creatives eager to explore fresh ideas.",
+"cover": ""
+},
+{
+"id": "xfj319a0",
+"title": "looking for bandmates",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"bandmate",
+"electric guitar",
+"musician",
+"nyu"
+],
+"posted": "2026-12-01",
+"about": "Hi guys i played electric guitar and would love to form a band with people my age. I’m an NYU student so even better is you live around that area!",
 "cover": ""
 },
 {
@@ -1036,6 +1412,39 @@
 ],
 "posted": "2026-11-30",
 "about": "Create a live fusion event combining DJ sets, dance performances, and fashion showcases. Looking for dancers, stylists, and visual artists to collaborate.",
+"cover": ""
+},
+{
+"id": "wpko59s0",
+"title": "Christmas is in town",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"christmas",
+"music production",
+"pop",
+"songwriting",
+"youtube"
+],
+"posted": "2026-11-30",
+"about": "I'm looking for someone to make a nice Christmas pop song for my Christmas youtube project with lyrics in sync to the song to go along to it.",
+"cover": ""
+},
+{
+"id": "ejd5nth7",
+"title": "INNOCENT PRISONERS",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"animals",
+"fiction",
+"illegal zoo",
+"jungle",
+"revenge",
+"story"
+],
+"posted": "2026-11-29",
+"about": "\"A fictional story inspired by true events: A young monkey is brutally taken from its home in the jungle and brought to an illegal zoo. Mistreated and beaten, it watches the other animals suffer the same fate, until the overwhelming stress finally pushes it to take revenge.\"",
 "cover": ""
 },
 {
@@ -1241,6 +1650,24 @@
 "cover": ""
 },
 {
+"id": "k50116eg",
+"title": "Charcoal Sky: The Zero-Lament Paradox (Cyberpunk Live-Action POC)",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"biomechanics",
+"cyberpunk",
+"live-action",
+"proof-of-concept",
+"screenplay",
+"soundtrack",
+"visual"
+],
+"posted": "2026-11-23",
+"about": "A grounded neo-noir cyberpunk live-action featurette exploring human grief vs AI emotional suppression through Michael Jackson-inspired kinetic biomechanics. Screenplay treatment and original soundtracks ('Concrete Lament', 'Empty Seat') are complete. We are currently building a 60-second visual Proof-of-Concept.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/db5f0cd5-5216-448e-ae0a-1eed0bcc5f07/1cf04df7-d470-4e35-a096-be00ae24af32.png?width=1200&resize=contain&quality=75"
+},
+{
 "id": "fclmgyop",
 "title": "ISO Directors & Producers in pre production",
 "place": "NYC",
@@ -1289,6 +1716,24 @@
 "posted": "2026-11-22",
 "about": "Photoshoot inspired by Leonard Cohens ‘Stranger’. Themes of wistful, distance, and burdensome beauty. Old Hollywood glamour meets ruddy living room floor",
 "cover": ""
+},
+{
+"id": "0vo0hdan",
+"title": "Indie-burlesque debut ep",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"burlesque",
+"ep",
+"indie",
+"mastering",
+"mixing",
+"producers",
+"writers"
+],
+"posted": "2026-11-22",
+"about": "looking for writers producers and mix and masters",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/78793b02-0cad-46d9-9617-8ed4b884bc40/01853edf-cfb9-432c-83fa-44fd5111a5f7.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "108uctsd",
@@ -1370,6 +1815,21 @@
 "cover": ""
 },
 {
+"id": "bwn9r4fl",
+"title": "People around the world",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"documentary",
+"filmmaking",
+"storytelling",
+"video editing"
+],
+"posted": "2026-11-20",
+"about": "Anything about you that you would like to share on cam. A short documentary-style compilation of people and their lives from around the world.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b3d68280-745f-4f85-86dc-f710ef4b3d63/a8268035-215d-4f36-8700-eba461a0f0ea.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "tctue3je",
 "title": "ISO! Crew for Eve",
 "place": "Chelsea, New York City",
@@ -1404,6 +1864,54 @@
 "cover": ""
 },
 {
+"id": "vctwba55",
+"title": "SonapticLab",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"collective",
+"design",
+"djing",
+"sound design",
+"technology"
+],
+"posted": "2026-11-19",
+"about": "Join a collective to explore sound design and auditory experiences. Perfect for anyone keen to blend DJing with tech and design.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/164ec9d1-6ffa-4ec5-b02d-7e46e7a15be1/c1d35056-9dc4-446e-ab71-ad5999761922.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "mt6xuez0",
+"title": "Creators Club in Amsterdam",
+"place": "De Kwekerij Amsterdam",
+"format": "Hybrid",
+"tags": [
+"artists",
+"community building",
+"content creation",
+"meetup",
+"mental health",
+"writers"
+],
+"posted": "2026-11-19",
+"about": "Launch a creative club focuses on mental health and community building in Amsterdam. Join a monthly meetup to collaborate work together in an inspiring environment right in the city center. Ideal for artist, writers, content creators… and maybe you too! Connect and leave with fresh ideas.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f55c2c05-9f57-4cd3-92fd-a037dcc87c8f/e639a29a-b898-46ab-8c90-414baf6925e7.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "0m2uyjee",
+"title": "Spaghetti Restaurant 4 Flies",
+"place": "Upper Michigan",
+"format": "Hybrid",
+"tags": [
+"diy",
+"guitarist",
+"midwest emo",
+"samples"
+],
+"posted": "2026-11-19",
+"about": "Looking for a guitarist to contribute samples regularly in making diy Midwest emo",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a7be0118-d430-4ce5-b1fa-f73457185abd/e7db326b-e8e6-4e49-8232-d295c00cd21a.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "2b0bvqpf",
 "title": "I Love You, More",
 "place": "Maryland",
@@ -1433,6 +1941,46 @@
 ],
 "posted": "2026-11-18",
 "about": "Need dedicated filmmakers who want to be apart of the process in creating a music video. Shooting will begin mid December! LOW STAKES, 2 Days of shooting! \nEquipment: please bring own \nLocation: Downtown Brooklyn, NY \nShooting date: Mid-end of December",
+"cover": ""
+},
+{
+"id": "dx7h4nmb",
+"title": "The Misfits Squad",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"animator",
+"cartoon",
+"storyboarding",
+"unpaid",
+"volunteer"
+],
+"posted": "2026-11-18",
+"about": "We are working on a cartoon. We already have the script finished, and we are working on storyboards. All we need is an animator!\nUnfortunately, we don't have a budget, so we are looking for unpaid/volunteer work. Any restrictions or anything you have, we can work around!",
+"cover": ""
+},
+{
+"id": "stxqhvz0",
+"title": "Scripting stories",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"storytelling",
+"writer",
+"writing"
+],
+"posted": "2026-11-18",
+"about": "Someone who can write stories with me or give their opinion",
+"cover": ""
+},
+{
+"id": "qq988ze2",
+"title": "Blah",
+"place": "Anywhere",
+"format": "Online",
+"tags": [],
+"posted": "2026-11-18",
+"about": "Sitting around miserable,\nwatching ads",
 "cover": ""
 },
 {
@@ -1485,6 +2033,21 @@
 "cover": ""
 },
 {
+"id": "2yux4pxp",
+"title": "Online Reality Show",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"contestants",
+"hosting",
+"online",
+"reality show"
+],
+"posted": "2026-11-17",
+"about": "I would like to host a 8-week reality show online. We are looking for contestants so that we can begin.",
+"cover": ""
+},
+{
 "id": "zmpwxvvx",
 "title": "R&B music video",
 "place": "NYC",
@@ -1497,6 +2060,22 @@
 ],
 "posted": "2026-11-16",
 "about": "Looking for Videographers/film makers\n to help shoot a movie video",
+"cover": ""
+},
+{
+"id": "zzreo75u",
+"title": "BLUE SKY-ART PERSPECTIVE CONTEMPORERY ART",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"community service",
+"contemporary art",
+"curating",
+"perspective",
+"workshops"
+],
+"posted": "2026-11-16",
+"about": "Creativity doesn’t come from acces it comes from perspective. Contemporary Art is valued by its perspective than its aesthetics. This founding principle opens the door to Curating Contemporary Art in a way that values its context and ideas foremost and insights \nThe workshops of the group involve Blue sky thinking, archiving the creativity is more powerful with perspective contemporary art than traditional aesthetics \nPerspective is anEssential community service -This is Arts contemporary responsibility Culture as infrastructure",
 "cover": ""
 },
 {
@@ -1532,6 +2111,23 @@
 "cover": ""
 },
 {
+"id": "vsu8133g",
+"title": "Stories to Graphic Shorts",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"ai",
+"graphic shorts",
+"motion graphics",
+"storytelling",
+"video editing",
+"youtube"
+],
+"posted": "2026-11-14",
+"about": "I am looking to turn my stories into graphic motion shorts for YouTube and need AI, graphic animators and editors.\nLooking for people to collaborate and create value. \n🎬 I HAVE STORies LET'S BRING THEMTO LIFE!\nI am looking to transform my original stories into exciting, visually engaging graphic motion shorts for YouTube.\nI'm looking for creative minds who are passionate about storytelling and interested in collaborating.\nI need:\n- AI enthusiasts and creative AI specialists\n- Motion graphic designers\n- Video editors\nThis is an opportunity to combine creativity, technology and storytelling to build something exciting together.\nI'm interested in creating value, sharing ideas and building a collaborative creative venture.\nLet's collaborate. Let's create. Let's grow.\nIf storytelling and visual creativity excite you, let's connect!",
+"cover": ""
+},
+{
 "id": "b307ypl5",
 "title": "Short Film on Unseen Stories",
 "place": "City",
@@ -1545,6 +2141,37 @@
 ],
 "posted": "2026-11-13",
 "about": "Contribute to a short film script focusing on an untold story you care about. One weekend writing session, open to all interested.",
+"cover": ""
+},
+{
+"id": "lm6lba4t",
+"title": "Collaboration and networking",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"networking",
+"poet",
+"songwriter",
+"voice actor"
+],
+"posted": "2026-11-13",
+"about": "Hi I am DreaM17, a multi-disciplinary creative looking to work with others. I am a songwriter, poet and voice actor (Husna D.S) \nIf you would like to connect and know more about my work or have an opportunity that you believe I would fit please reach out.",
+"cover": ""
+},
+{
+"id": "w75v3x22",
+"title": "ISO producers/collaborators",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"blues",
+"producer",
+"r&b",
+"recording",
+"soul"
+],
+"posted": "2026-11-13",
+"about": "Looking for people who are familiar with R&B/Blues/Soul music to record for a project",
 "cover": ""
 },
 {
@@ -1708,6 +2335,16 @@
 "cover": ""
 },
 {
+"id": "uw01ncdb",
+"title": "Hhh",
+"place": "Anywhere",
+"format": "Online",
+"tags": [],
+"posted": "2026-11-10",
+"about": "Hhh",
+"cover": ""
+},
+{
 "id": "j1elabr9",
 "title": "ISO Directors/Writers/Projects to produce!",
 "place": "NYC",
@@ -1754,6 +2391,38 @@
 "posted": "2026-11-09",
 "about": "Title says it all",
 "cover": ""
+},
+{
+"id": "fgtiblme",
+"title": "Dystopian Fantasy Animated Short",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"animated short",
+"animator",
+"composer",
+"dystopian",
+"fantasy",
+"storyboarding"
+],
+"posted": "2026-11-09",
+"about": "Hi everyone!\nI'm Pia, a young writer and director, I'm looking to produce my passion project animated short - Teddy!\nLogline: In a flooded post-apocalyptic mall, Teddy, a lonely six-year-old girl plays with a giant sea leviathan she calls \"Mr. Fishy\" while waiting for her parents to return. But when, Aimee, a human scavenger arrives offering rescue, Teddy's naive bond with the monster leads to a devastating, and possibly fatal miscalculation.\nI'm looking for animators, composers, and more to collaborate with. I have a script ready and I can storyboard by myself or we can collaborate too!\nHopefully my project catches your eye",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9746bab7-5f6d-489f-b5b9-982d80fc5197/efa61fe0-e13d-4175-a31f-74ef3fe7a18c.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "xmfx1eud",
+"title": "Weekend Creative Writing Challenge",
+"place": "Frankfurt",
+"format": "Hybrid",
+"tags": [
+"human behavior",
+"psychology",
+"short stories",
+"writing"
+],
+"posted": "2026-11-09",
+"about": "Craft thought-provoking short stories inspired by psychology and human behavior in a weekend. For writers who love blending creativity with science.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/93ef561a-ea2a-41d4-b04c-e1e8429fb53f/8fc0965c-470d-4f27-9cc3-b5a374d86a4f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "3jdad6lh",
@@ -1820,6 +2489,25 @@
 "posted": "2026-11-08",
 "about": "A short film project that needs active and passionate participants. Let's make something beautiful together!",
 "cover": ""
+},
+{
+"id": "hwaprj9y",
+"title": "Music Artist in search of 3D CGI Artists",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"3d cgi",
+"chiptune",
+"electronic",
+"glitch",
+"industrial",
+"multimedia",
+"post-punk",
+"visuals"
+],
+"posted": "2026-11-08",
+"about": "Starting a multimedia joint collaboration\nI put the music, you put the visuals \nMusic genres and moods: electronic, post-punk, glitch, VST, chiptune, industrial, Nu-gaze, shoegaze, alt-dance, psychedelic, acid, cyberpunk, neon, minimal, bold, 3D, cell-shading, angelpunk",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d70d23d2-f0ba-414b-8661-3d83c17c0325/4c03158e-b36a-45d6-9bcd-fceb9acc75c8.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "c7mgo2wm",
@@ -2006,6 +2694,22 @@
 "cover": ""
 },
 {
+"id": "rebfu1ao",
+"title": "Kruisbestuiving",
+"place": "Hasselt",
+"format": "Hybrid",
+"tags": [
+"art",
+"collaboration",
+"design",
+"illustration",
+"sprint"
+],
+"posted": "2026-11-06",
+"about": "Join a one-day design sprint to create a collaborative art piece. Perfect for illustrators and designers eager to experiment.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/90e7a9bc-caf8-42cf-9090-40f2c368e59e/c2abb674-68ba-4871-b7b8-41adc3ce71ae.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "ew342937",
 "title": "Narrative Cinematographer",
 "place": "NYC",
@@ -2066,6 +2770,81 @@
 ],
 "posted": "2026-11-05",
 "about": "Forming a club where we improvise and create new tunes every week. Perfect for musicians ready to experiment and collaborate.",
+"cover": ""
+},
+{
+"id": "xrw5rz9r",
+"title": "Storytelling in 4D",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"4d",
+"art",
+"development",
+"scripting",
+"storytelling",
+"world models"
+],
+"posted": "2026-11-05",
+"about": "4d Gaussian splatting and world models will change how we interact with stories. It is almost exactly like traveling into another space and time. But, the way we prepare to tell stories, scriptwriting, hasn’t been developed enough for the new possibilities. This project/group is to come up with some ways that will grow the art of scripting to include another dimension.",
+"cover": ""
+},
+{
+"id": "d4kh971v",
+"title": "Owen hate club",
+"place": "Anywhere",
+"format": "Online",
+"tags": [],
+"posted": "2026-11-05",
+"about": "Collecting people who hate owen",
+"cover": ""
+},
+{
+"id": "dl03vr56",
+"title": "Fellow Actors",
+"place": "Various",
+"format": "Hybrid",
+"tags": [
+"actors",
+"original works",
+"stage plays"
+],
+"posted": "2026-11-05",
+"about": "Looking to collaborate with Actors to create projects. Stage Plays and Original works",
+"cover": ""
+},
+{
+"id": "kprofax5",
+"title": "Lucas Lee",
+"place": "New Rochelle",
+"format": "In person",
+"tags": [
+"actors",
+"audio storytelling",
+"episodes",
+"mystery",
+"sound designers",
+"writers"
+],
+"posted": "2026-11-05",
+"about": "Forming an audio storytelling group to create episodes featuring 'Lucas Lee' as the mystery lead. Writers, sound designers, and actors join us!",
+"cover": ""
+},
+{
+"id": "jwg9k7w7",
+"title": "Focus. Celebrate. Repeat.",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"collaboration",
+"creative",
+"focus",
+"high-energy",
+"praise",
+"support"
+],
+"posted": "2026-11-05",
+"about": "Deep work, then a 15-minute hype session. We show up, we get stuff done, we cheer each other on like champions. Solutions only, drama-free, and fueled by good vibes.\nHow it goes\nFocus mode: We mute our mics, put on our favorite sounds, and settle into our own worlds. \nPainters, reseachers, actors, athletes, authors, news anchors, sous chef de cuisine or singers - everyone who works in the creative industries or other high-expectation environments. \nIt’s just amazing to have good company while we all happily mind our own craft.\nPause mode: Praise! Ideas! Gratitude! High fives through the screen! We send each other off with rocket fuel for the next round.\nThis is a room for people who can truly commit to those 15 minutes: lifting yourself and others up with your whole heart. \nWe’re a solutions-first crowd, so we give our energy to ideas, perspective, and next steps, not to making problems ",
 "cover": ""
 },
 {
@@ -2230,6 +3009,23 @@
 ],
 "posted": "2026-11-04",
 "about": "Join us in creating a series of short travel films. Filmmakers, editors, and narrators welcome.",
+"cover": ""
+},
+{
+"id": "djr3mrdp",
+"title": "Urban Legends Short Film Series",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"collaboration",
+"filmmakers",
+"short films",
+"storytelling",
+"urban legends",
+"writers"
+],
+"posted": "2026-11-04",
+"about": "Craft a series of short films based on local urban legends. Writers and filmmakers collaborate to adapt and shoot unique tales.",
 "cover": ""
 },
 {
@@ -2472,6 +3268,23 @@
 "cover": ""
 },
 {
+"id": "96zugnu3",
+"title": "What is this app. Thanks",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actor",
+"comedian",
+"improviser",
+"performance",
+"standup",
+"writer"
+],
+"posted": "2026-11-03",
+"about": "I’m a writer for The Onion, standup comedian, actor and improviser. I perform most nights around NYC. And the other thing is what is this app tysm",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/6ac07015-0794-4487-b034-4250888ebccf/447144eb-0329-4461-98ff-a20aabf1d9ef.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "s4haxshp",
 "title": "Voice acting",
 "place": "Anywhere",
@@ -2534,6 +3347,50 @@
 "cover": ""
 },
 {
+"id": "zq1gzn6t",
+"title": "Chicago Sketch Comedy Meetup",
+"place": "Chicago",
+"format": "In person",
+"tags": [
+"improvisation",
+"meetup",
+"sketch comedy"
+],
+"posted": "2026-11-02",
+"about": "Let’s connect and see how we can reimagine sketch comedy.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/29a7bbda-3f5a-4aa0-af56-2828dfa262ea/1117da7f-f70d-46e1-83f4-6a2dbe4459b5.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "z0yup15i",
+"title": "RODERICK GOES TO WORK",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"animated",
+"animator",
+"aviation",
+"comedy writer",
+"storytelling",
+"workplace"
+],
+"posted": "2026-11-02",
+"about": "Roderick Goes to Work is an animated workplace comedy where the skies are friendly, but the crew? That’s another story!\nFollow Roderick and the legendary Miss Debra, a sharp-tongued senior flight attendant with absolutely no filter, as they navigate unhinged passengers, chaotic coworkers, and crew scheduling nightmares.\nInspired by real airline experiences, the series reveals what really happens behind those professional smiles.\nWe’re looking for creative animators and comedy writers to help bring hilarious aviation stories, unforgettable characters, and outrageous scenarios to life! Whether you’re experienced or an emerging talent, join us to collaborate, exchange ideas, and help expand the world of Roderick Goes to Work! ✈️😂",
+"cover": ""
+},
+{
+"id": "ya961b6k",
+"title": "Nathan For You watch party",
+"place": "Milk and Hops",
+"format": "In person",
+"tags": [
+"monday nights",
+"watch party"
+],
+"posted": "2026-11-02",
+"about": "Monday Nights",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/dacee444-81ee-47ea-a08a-c6a7635b80d8/e550c2ac-ad89-48a7-b26a-9969bac458a1.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "tjey68l2",
 "title": "Sketch Comedy Short Series",
 "place": "Brooklyn, NY",
@@ -2581,6 +3438,21 @@
 "cover": ""
 },
 {
+"id": "unv5wimv",
+"title": "Weekly Writing Prompts Team",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"critique",
+"prompts",
+"supportive",
+"writing"
+],
+"posted": "2026-11-01",
+"about": "Join a group where each week we rotate writing prompts and critique in a supportive circle. Great for sparking ideas and refining skills.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f7a0dea9-fb0e-488d-b8ee-e708118a76e5/d228d484-92cb-44fc-b5a1-be9754b892f3.jpg?width=1200&resize=contain&quality=75"
+},
+{
 "id": "6h4v92bh",
 "title": "TFP Shoots",
 "place": "East Village",
@@ -2595,6 +3467,16 @@
 "posted": "2026-10-31",
 "about": "Join a TFP collective for monthly shoots where everyone trades skills and ideas. Perfect for creatives looking to expand portfolios and networks.",
 "cover": ""
+},
+{
+"id": "wsm3c87t",
+"title": "The Wildcard presents…",
+"place": "Anywhere",
+"format": "Online",
+"tags": [],
+"posted": "2026-10-31",
+"about": "WARNING! Material may not be suitable for all ages in the audience members, must be +21 and over to participate. Rated M for motherfucker…",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7abf4096-110d-42ef-880b-dcdbffc9353d/503e64e9-1573-4267-a630-f2b5df98137b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "3ilssput",
@@ -2647,6 +3529,38 @@
 "cover": ""
 },
 {
+"id": "iucabro6",
+"title": "Music Production",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"music production",
+"recording",
+"songwriting"
+],
+"posted": "2026-10-30",
+"about": "Looking to songwrite and record produce songs with you guys",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/99a3c20e-efde-4015-a275-8d6c38fd8ed3/d527a5a3-80bd-4d8b-9a03-683c5fc1ac9a.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "u83xk3up",
+"title": "FAMOUX NG",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"ai storytelling",
+"entertainment",
+"graphic design",
+"media",
+"motion design",
+"reality competition",
+"social media"
+],
+"posted": "2026-10-30",
+"about": "FAMOUX NG is an early-stage MediaTech and entertainment company developing original reality competitions for creative talent.\nWe’re looking for creative collaborators in AI storytelling, digital culture and editorial content, social media growth, and graphic and motion design to help build our brand, digital presence and audience.\nThis is an unpaid, flexible collaboration at our current stage, with opportunities for creative contribution, public credit and portfolio development. Future paid projects are not guaranteed.\nCan you make Nigeria care about you?",
+"cover": ""
+},
+{
 "id": "9kl2z8np",
 "title": "ISO Productions",
 "place": "NYC",
@@ -2692,6 +3606,37 @@
 ],
 "posted": "2026-10-29",
 "about": "Creatives needed! Story ideas brewing. Seeking actors/writers/camera crew/producers.",
+"cover": ""
+},
+{
+"id": "9mh6oljf",
+"title": "One-Day Art Sketch Challenge",
+"place": "Washington Square Park",
+"format": "Hybrid",
+"tags": [
+"art",
+"artist",
+"challenge",
+"sketching"
+],
+"posted": "2026-10-29",
+"about": "Join a one-day challenge where each participant creates a piece based on a shared theme. Open to artists of all levels.",
+"cover": ""
+},
+{
+"id": "yp5qexhx",
+"title": "Monthly Script Exchange",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"critique",
+"feedback",
+"screenwriter",
+"script",
+"writing"
+],
+"posted": "2026-10-29",
+"about": "Swap and critique scripts once a month. Open to screenwriters of all levels, offering feedback and insights.",
 "cover": ""
 },
 {
@@ -2793,6 +3738,52 @@
 "cover": ""
 },
 {
+"id": "h5h5ssq6",
+"title": "Electronic Ambient Rock New Wave/Film Lover",
+"place": "London",
+"format": "In person",
+"tags": [
+"ambient",
+"electronic",
+"live performance",
+"mentoring",
+"new wave",
+"visual artist",
+"vocalist"
+],
+"posted": "2026-10-28",
+"about": "Leading a solo project, electronic ambient and new wave, vocal-led, inspired by films and ups and downs of menstruation, collaborating with visual artist and also playing live. Looking for mentoring and development opportunities.",
+"cover": ""
+},
+{
+"id": "7trc6wia",
+"title": "Local Creative Volunteers",
+"place": "Elizabeth, New Jersey",
+"format": "Hybrid",
+"tags": [
+"artist",
+"benefit event",
+"dj",
+"halloween",
+"local",
+"musician",
+"volunteers"
+],
+"posted": "2026-10-28",
+"about": "💥 THIS IS YOUR NIGHT 💥\nDO YOU WANT TO TURN THE DEAD ON THEIR HEAD? \nARE YOU A MUSICIAN/ARTIST/DJ FROM NEW JERSEY? \nWE ARE LOOKING FOF ARTISTS TO WAKE UP THE NIGHT FOR OUR 1ST EVER BENEFIT EVENT ON HALLOWEEN! WE AIM TO GIVE OPPORTUNITIES TO LOCAL, GROWING CREATIVES, AND WE WANT TO GIVE YOU THE SPOTLIGHT☄️ \nIF INTERESTED, SIGN UP WITH OUR REGISTRATION FORMS BELOW \n***attach portfolio in form or here***\n💫 FREE ENTRY & DRINKS WILL BE PROVIDED TO ALL VOLUNTEERS 💫 \nSEE YOU SOON 🛸\n- C4C🖖",
+"cover": ""
+},
+{
+"id": "lr43hqmr",
+"title": "Ummm",
+"place": "Anywhere",
+"format": "Online",
+"tags": [],
+"posted": "2026-10-28",
+"about": "Mmkay. Let’s try something new.",
+"cover": ""
+},
+{
 "id": "75tz4c6g",
 "title": "Monthly Film Discussion Group",
 "place": "Anywhere",
@@ -2855,6 +3846,37 @@
 "cover": ""
 },
 {
+"id": "lxk9oeoa",
+"title": "Weekly Code and Coffee",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"coding",
+"learning",
+"meet-up",
+"social"
+],
+"posted": "2026-10-27",
+"about": "A relaxed, social coding meet-up. Share projects, learn from each other, and enjoy a good cup of coffee. Open to all levels.",
+"cover": ""
+},
+{
+"id": "mxkx62jx",
+"title": "Activism Documentary Series",
+"place": "NYC",
+"format": "Hybrid",
+"tags": [
+"activism",
+"documentary",
+"filmmaker",
+"photographer",
+"social change"
+],
+"posted": "2026-10-27",
+"about": "Creating a short documentary series focusing on local activism movements. Looking for filmmakers and photographers passionate about social change.",
+"cover": ""
+},
+{
 "id": "ccm8dbyg",
 "title": "FEATURE FILM OPPORTUNITY | SEEKING ACTORS/CREW | SOUTH ALABAMA | $1000 BUDGET",
 "place": "Mobile County, Alabama | Baldwin County, Alabama",
@@ -2871,6 +3893,23 @@
 ],
 "posted": "2026-10-26",
 "about": "I'm Micah Burkholder, director/writer/producer/DP/editor behind MicahDarkFantasy Films and a University of South Alabama alumnus. I've finished the screenplay for my first feature, In Reverence Of, an arthouse dark fantasy, and I'm casting now.\nLogline: In the dark realm of Apocrypha, a dying knight dubs his squire in the name of a goddess who has not yet spoken, and will, when she does, ask only for a knee.\nACTORS: two males (ages 15-36), Ser Flavius and Squire Patmos, plus one female V.O. actress (Lilith).\nCREW: production assistants, production/costume/sound designers (beginners welcome).\nBudget is only $1,000, but all cast and crew are paid. Volunteers welcome. Shoot is 3-4 days.\nActors receive credit, IMDb credit, iPhone 16 Pro reel footage, meals, travel within Mobile and Baldwin Counties in Southern Alabama, and a copy of the film, which will premiere on YouTube.\nContact:  | ( | I",
+"cover": ""
+},
+{
+"id": "dalnook9",
+"title": "Poet seeking video editors (& anyone else who wants to join)",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"imagery",
+"nostalgia",
+"poet",
+"realism",
+"video editor",
+"video poetry"
+],
+"posted": "2026-10-24",
+"about": "Poet seeking a video editor (or other creatives) to create video poetry together (think raw imagery, nostalgia, realism, human nature)",
 "cover": ""
 },
 {
@@ -2922,6 +3961,23 @@
 ],
 "posted": "2026-10-23",
 "about": "Building a concert series of my original music in my bedroom for YouTube. Essentially, acoustic music videos. I have all the gear, I just need help learning how to film and set up the audio. Looking for crew team!",
+"cover": ""
+},
+{
+"id": "s9c3u8lh",
+"title": "Digital creative designers and gamers",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"2d",
+"3d",
+"designer",
+"game development",
+"gamer",
+"world building"
+],
+"posted": "2026-10-23",
+"about": "Stoneleap, the next generation AI world builder, is launching November 2nd, 2026. We are looking for creative designers and gamers that want to be the first to build the next generation of 2D/3D worlds and games with us. No coding experience needed, just come with an idea and build it!\nFind out more by contacting me here,  or by DM:ing  on Instagram saying you saw this post!",
 "cover": ""
 },
 {
@@ -3069,6 +4125,37 @@
 "posted": "2026-10-18",
 "about": "I am a singer songwriter (play guitar but still quite novice) and I’m looking for people who play Guitar, Bass, Drums heck anything! Who want to start a band with me! I love Americana and Indiefolk but also down to kick it up a notch. \nI was playing in a little duo we called “Good Pirates” but he decided to go on his own solo journey and is crushing it! Proud of the things he is creating and sharing.\nMe myself, I’m interested in community collaboration! I want this not to be “mine” but to be “ours” 🙏\nThe songs I’ve been writing are moody, melancholy, and politically driven. I want to talk about real shit and real issues and hopefully pull on our audiences heartstrings. \nSo what do ya say? Want to have formal band practice and become best friends? Collaborate and make epic music together?? Let’s goooo!",
 "cover": ""
+},
+{
+"id": "2yc3uzoo",
+"title": "NEW REALITY SHOW",
+"place": "Century Park East Building",
+"format": "In person",
+"tags": [
+"camera operator",
+"editor",
+"online content",
+"reality show"
+],
+"posted": "2026-10-18",
+"about": "Hey all, I am already somewhat of a celebrity with a beautiful fan base and so is my business partner. I currently work with a company that is working in direct partnership with Kevin Hart’s Hartbeat. I am also working on my own projects to prepare for distribution. My team and I are looking for a group of people who want to grow with us and are hungry for the next level of content. We would like to add striving \ncamera operators and editors to work on our project which has is a collaboration between a reality show and online content. ",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5ef402a2-c049-4254-a111-d275e4e25e6a/288fea5c-8516-48d6-b728-8fcb05bf45d0.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "5zccyd4a",
+"title": "Divanomics",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"economic news",
+"magazine",
+"pop culture",
+"social media",
+"writing"
+],
+"posted": "2026-10-18",
+"about": "Write articles and make social media content about pop culture news amd economic news for a magazine that combines both. For women in university only!",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9fd001d2-e8bd-4056-9c22-559d8cf8c6b6/a28f42f7-5c60-4c41-aaf4-65a72bc997b6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "u1pdvjsy",
