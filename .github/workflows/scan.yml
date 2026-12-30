@@ -1,8 +1,6 @@
 name: scan
 on:
   workflow_dispatch:
-  push:
-    paths: [bot/scan.py, .github/workflows/scan.yml]
 permissions:
   contents: write
 concurrency: repo
