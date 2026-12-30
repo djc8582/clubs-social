@@ -31,6 +31,14 @@
 "want": 7,
 "why": "Specific setting and queer ensemble premise, but no open roles listed."
 },
+"0m2uyjee": {
+"h": "51b0cc34ef93",
+"kind": "project",
+"ok": true,
+"room": 2,
+"want": 7,
+"why": "One guitarist can contribute recurring samples to a DIY Midwest emo project."
+},
 "0nl5qa0y": {
 "h": "68acc3bcf515",
 "kind": "person",
@@ -46,6 +54,14 @@
 "room": 9,
 "want": 10,
 "why": "Cinematographers pitch and shoot their own portraits of subway light."
+},
+"0vo0hdan": {
+"h": "ced23b660189",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 8,
+"why": "Distinctive debut EP needs writers, producers, and mixing and mastering engineers."
 },
 "0zylrnm7": {
 "h": "b981a3ac9335",
@@ -71,6 +87,14 @@
 "want": 8,
 "why": "Photographers can contribute fall landscapes from New York's parks and hidden spots."
 },
+"1ftxw0nd": {
+"h": "b976b90c362b",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 8,
+"why": "Writers and improvisers can co-write a short script in one day."
+},
 "1nsc5yqk": {
 "h": "cb081266c798",
 "kind": "project",
@@ -94,6 +118,14 @@
 "room": 10,
 "want": 8,
 "why": "A shared prompt gives filmmakers a concrete weekend challenge."
+},
+"21n6wmk6": {
+"h": "355e0d0d9fbf",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 3,
+"why": "Analog cinematographer invites contacts but names no production."
 },
 "26cu9043": {
 "h": "8ef8f1ac6b2a",
@@ -150,6 +182,38 @@
 "room": 8,
 "want": 6,
 "why": "Weekend workshop invites filmmakers and storytellers to storyboard a short."
+},
+"2w0qwo3q": {
+"h": "c57a7c5230d5",
+"kind": "project",
+"ok": false,
+"room": 6,
+"want": 6,
+"why": "Beginner writers can turn travel memories into one shared post."
+},
+"2yc3uzoo": {
+"h": "d21b0f97da3f",
+"kind": "project",
+"ok": false,
+"room": 7,
+"want": 5,
+"why": "Camera and editing roles are clear, but the show's premise isn't."
+},
+"2yux4pxp": {
+"h": "bc1be0f93d14",
+"kind": "project",
+"ok": false,
+"room": 8,
+"want": 6,
+"why": "Eight-week online show seeks contestants but gives no premise."
+},
+"3amtwueb": {
+"h": "790355b1e2f1",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 2,
+"why": "Writer wants portfolio work but proposes no specific collaboration."
 },
 "3gxlkjik": {
 "h": "19495173b333",
@@ -255,6 +319,14 @@
 "want": 5,
 "why": "One unpaid DP opening with shoot dates but no story details."
 },
+"5zccyd4a": {
+"h": "0bb33416709f",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 8,
+"why": "A pop culture and economics magazine seeks women in university."
+},
 "62xkhspf": {
 "h": "afbc437bd64a",
 "kind": "person",
@@ -319,6 +391,14 @@
 "want": 7,
 "why": "Recurring photo shoots let creatives trade skills and build portfolios."
 },
+"6ncn5eub": {
+"h": "ad85f98f9681",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 2,
+"why": "Actor introduction with no project or invitation to collaborate."
+},
 "6xt643cw": {
 "h": "a103af0de12a",
 "kind": "project",
@@ -351,6 +431,14 @@
 "want": 5,
 "why": "Videographer offers free behind-the-scenes coverage for someone else’s film."
 },
+"7trc6wia": {
+"h": "a94e5d2d4a86",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 7,
+"why": "A Halloween benefit offers local musicians, artists, and DJs performance slots."
+},
 "84ndt0dm": {
 "h": "aaaca8f801d7",
 "kind": "project",
@@ -375,6 +463,14 @@
 "want": 8,
 "why": "Two actors can make a five-minute existential comedy in one weekend."
 },
+"8vjf67ix": {
+"h": "fbce5cadb3f7",
+"kind": "project",
+"ok": true,
+"room": 10,
+"want": 8,
+"why": "Monthly remote readings give actors roles and writers feedback."
+},
 "8yrt6c7e": {
 "h": "352d89d24b1f",
 "kind": "social",
@@ -383,6 +479,14 @@
 "want": 6,
 "why": "Casual photo walk and tip swap without a shared creative output."
 },
+"90idupys": {
+"h": "bbf5cb18a489",
+"kind": "project",
+"ok": true,
+"room": 6,
+"want": 9,
+"why": "Writers and storyboard artists can explore imagined confessions through stylized film."
+},
 "9197ncvt": {
 "h": "7dc8213788e7",
 "kind": "social",
@@ -390,6 +494,14 @@
 "room": 9,
 "want": 5,
 "why": "DJs exchange and discuss mixes without a shared production."
+},
+"96zugnu3": {
+"h": "ebed031479d9",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 2,
+"why": "Comedian introduces their work and asks about the app."
 },
 "9czgoafo": {
 "h": "9eb00d72f548",
@@ -415,6 +527,14 @@
 "want": 2,
 "why": "Actor seeks credits, not collaborators for a specific production."
 },
+"9mh6oljf": {
+"h": "335250a6a67d",
+"kind": "project",
+"ok": true,
+"room": 10,
+"want": 8,
+"why": "A shared theme gives every artist a piece to make."
+},
 "a1xu2fav": {
 "h": "3fcbff5ebdb1",
 "kind": "project",
@@ -438,6 +558,14 @@
 "room": 9,
 "want": 8,
 "why": "Cross-cultural travel comedy offers recurring roles across a series."
+},
+"aemsq7cy": {
+"h": "3a9b6ccebcc0",
+"kind": "project",
+"ok": false,
+"room": 6,
+"want": 5,
+"why": "Designers and coders can build a prototype in two weeks."
 },
 "apgh0v8o": {
 "h": "609b5dfd0285",
@@ -495,6 +623,14 @@
 "want": 8,
 "why": "Travel stories give the street-fashion zine a distinct editorial angle."
 },
+"bwn9r4fl": {
+"h": "8ba0cbdc4eeb",
+"kind": "project",
+"ok": true,
+"room": 10,
+"want": 8,
+"why": "Anyone can share their life on camera for a global documentary."
+},
 "c7mgo2wm": {
 "h": "cd8197460067",
 "kind": "project",
@@ -551,6 +687,14 @@
 "want": 5,
 "why": "Two crew roles are clear, but there's no story hook."
 },
+"cswab2dt": {
+"h": "2ae9d988b9c4",
+"kind": "person",
+"ok": false,
+"room": 2,
+"want": 4,
+"why": "Writer seeks a director to bring an idea, without a premise."
+},
 "cwj7v5rx": {
 "h": "d0d952ab4da1",
 "kind": "project",
@@ -558,6 +702,14 @@
 "room": 7,
 "want": 8,
 "why": "Designers and illustrators shape sets and looks for a Ralph Lauren-inspired shoot."
+},
+"cx2d2ad1": {
+"h": "096c12b69234",
+"kind": "service",
+"ok": false,
+"room": 9,
+"want": 7,
+"why": "Two-city photography workshop lists dates and welcomes several creative disciplines."
 },
 "d2p097no": {
 "h": "e2bf86ce8847",
@@ -575,6 +727,30 @@
 "want": 8,
 "why": "Deliberately overcinematic comedy with a half-day shoot and named roles."
 },
+"d4kh971v": {
+"h": "2e7c294452ad",
+"kind": "social",
+"ok": false,
+"room": 10,
+"want": 0,
+"why": "Recruits people around hostility toward a person, not creative work."
+},
+"d8d6dcc4": {
+"h": "a305edb2869d",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 8,
+"why": "Rome street art documentary gives photographers and videographers clear roles."
+},
+"dalnook9": {
+"h": "459feeaa6e5f",
+"kind": "project",
+"ok": true,
+"room": 4,
+"want": 8,
+"why": "Nostalgic video poetry has a clear aesthetic and needs an editor."
+},
 "dh97hgpx": {
 "h": "69b7b4b4e959",
 "kind": "project",
@@ -591,6 +767,14 @@
 "want": 5,
 "why": "Several film roles are open, but there’s no premise yet."
 },
+"djr3mrdp": {
+"h": "389968535d11",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 8,
+"why": "Writers and filmmakers can turn local legends into an anthology series."
+},
 "dkufvvyd": {
 "h": "d7c76fafd73b",
 "kind": "project",
@@ -598,6 +782,22 @@
 "room": 4,
 "want": 6,
 "why": "Clear acting and camera opportunities, but no story hook."
+},
+"dl03vr56": {
+"h": "ec532bb8e137",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 5,
+"why": "Seeks actors for original stage work but names no specific production."
+},
+"dx7h4nmb": {
+"h": "e6f5cb2865e7",
+"kind": "project",
+"ok": false,
+"room": 2,
+"want": 6,
+"why": "Scripted cartoon needs one volunteer animator but offers no premise."
 },
 "e27kv6qo": {
 "h": "c59b0fd74919",
@@ -614,6 +814,14 @@
 "room": 7,
 "want": 8,
 "why": "Eclectic indie band with clear openings across instruments and vocals."
+},
+"ejd5nth7": {
+"h": "2038d708a66b",
+"kind": "project",
+"ok": false,
+"room": 0,
+"want": 4,
+"why": "A clear revenge story premise, but no collaborator is requested."
 },
 "ek15bx59": {
 "h": "68123c9e767e",
@@ -654,6 +862,22 @@
 "room": 10,
 "want": 9,
 "why": "One-night documentary challenge welcomes anyone with a camera and story."
+},
+"fgtiblme": {
+"h": "ce6781b5d49f",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 10,
+"why": "Striking flooded-mall fantasy with a finished script and clear roles."
+},
+"fpxabocj": {
+"h": "e0efbaaf6b22",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 8,
+"why": "Travel photo book pairs photographers and writers around food and streets."
 },
 "ft06xary": {
 "h": "299f85cc2846",
@@ -719,6 +943,38 @@
 "want": 2,
 "why": "Offers intimacy coordination support rather than inviting collaborators to a production."
 },
+"hcffn307": {
+"h": "d951a5f4c261",
+"kind": "project",
+"ok": false,
+"room": 9,
+"want": 5,
+"why": "Creators and designers can join, but the content brief is vague."
+},
+"hd507psf": {
+"h": "691b3b68bd08",
+"kind": "service",
+"ok": false,
+"room": 7,
+"want": 6,
+"why": "Songwriting workshop welcomes learners and collaborators without a defined release."
+},
+"hwaprj9y": {
+"h": "b4abc09ea8ba",
+"kind": "project",
+"ok": true,
+"room": 4,
+"want": 8,
+"why": "Distinctive electronic sound and visual direction for a CGI collaboration."
+},
+"i1jg6vh1": {
+"h": "5365ecf8cf73",
+"kind": "service",
+"ok": false,
+"room": 5,
+"want": 5,
+"why": "Offers free behind-the-scenes coverage to a few existing productions."
+},
 "ie8fehf6": {
 "h": "a4b7a805517e",
 "kind": "project",
@@ -726,6 +982,14 @@
 "room": 8,
 "want": 8,
 "why": "A vampire prequel offers openings for actors and crew."
+},
+"iucabro6": {
+"h": "59b5a8b964dd",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 5,
+"why": "Seeks songwriting and recording collaborators without describing a specific release."
 },
 "iwj13rfg": {
 "h": "ec485d4c0980",
@@ -774,6 +1038,22 @@
 "room": 9,
 "want": 5,
 "why": "Film fans watch and discuss comedies rather than make them."
+},
+"jwg9k7w7": {
+"h": "d4529e1ffa6e",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 5,
+"why": "Open coworking group offers encouragement, not a shared creative project."
+},
+"k50116eg": {
+"h": "82374614433e",
+"kind": "project",
+"ok": false,
+"room": 0,
+"want": 6,
+"why": "Distinctive cyberpunk proof of concept, but no open roles are named."
 },
 "k715z568": {
 "h": "e4177439e64b",
@@ -831,6 +1111,14 @@
 "want": 7,
 "why": "Singers and musicians can shape stripped-back covers and melodic originals."
 },
+"kprofax5": {
+"h": "ce8bd1cdf75b",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 8,
+"why": "Episodic audio mystery has clear roles for writers, actors, and sound designers."
+},
 "kqxwmkjm": {
 "h": "69950951ae72",
 "kind": "project",
@@ -887,6 +1175,14 @@
 "want": 7,
 "why": "Musical theatre collaborators can shape the story, characters, and songs."
 },
+"lm6lba4t": {
+"h": "4e4729243c58",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 4,
+"why": "Multidisciplinary creator seeks contacts and opportunities, not collaborators for a project."
+},
 "lphgceuc": {
 "h": "6e23c8d26621",
 "kind": "person",
@@ -902,6 +1198,22 @@
 "room": 0,
 "want": 4,
 "why": "Composer offers to score others’ games without naming a collaboration."
+},
+"lr43hqmr": {
+"h": "56b38618b3bb",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 1,
+"why": "No activity or role is described."
+},
+"lxk9oeoa": {
+"h": "f10a5ac77367",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 5,
+"why": "Open coding meetup for learning and sharing, without a shared project."
 },
 "lz73n94h": {
 "h": "b32888f18178",
@@ -919,6 +1231,14 @@
 "want": 4,
 "why": "Names a solo show but gives no premise or collaborator roles."
 },
+"mt6xuez0": {
+"h": "196762cbdadc",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 5,
+"why": "Monthly meetup for creatives, with no shared work specified."
+},
 "mw1ov9ye": {
 "h": "c8d9b82ff8f7",
 "kind": "project",
@@ -926,6 +1246,14 @@
 "room": 6,
 "want": 6,
 "why": "Peel-apart film gives the archive character, but contributor roles are unspecified."
+},
+"mxkx62jx": {
+"h": "69551659a6c0",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 8,
+"why": "NYC filmmakers and photographers can document local activism in a series."
 },
 "mxzd87ce": {
 "h": "4a598059da33",
@@ -942,6 +1270,14 @@
 "room": 8,
 "want": 7,
 "why": "The film names its subject and invites actors, crew, and writers."
+},
+"n4txf3ee": {
+"h": "758067d06ed4",
+"kind": "unclear",
+"ok": false,
+"room": 7,
+"want": 5,
+"why": "Seeks photographers for a paid feature without describing the format."
 },
 "n6gueo33": {
 "h": "664491c971f4",
@@ -967,6 +1303,14 @@
 "want": 9,
 "why": "A funny, candid relationship documentary has well-defined crew and comedy roles."
 },
+"nkr9pvdw": {
+"h": "45581401fb6a",
+"kind": "project",
+"ok": true,
+"room": 10,
+"want": 8,
+"why": "Each poet contributes one piece to a shared community pamphlet."
+},
 "nluea3bp": {
 "h": "82f1dda45c12",
 "kind": "project",
@@ -990,6 +1334,14 @@
 "room": 0,
 "want": 3,
 "why": "A stage actor wants film experience but isn't making anything yet."
+},
+"nsuevjgf": {
+"h": "df336fe91bcf",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 3,
+"why": "Welcomes green-tech enthusiasts but names no specific solution or deliverable."
 },
 "nsxuatd1": {
 "h": "b654f0691984",
@@ -1087,6 +1439,14 @@
 "want": 6,
 "why": "Animated horror short needs writing and marketing, but lacks a premise."
 },
+"qq988ze2": {
+"h": "b6f9a9e129aa",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 0,
+"why": "No creative activity or invitation."
+},
 "r5iykaa5": {
 "h": "ab5cead245d6",
 "kind": "project",
@@ -1111,6 +1471,22 @@
 "want": 4,
 "why": "Several unpaid crew roles, but no premise beyond the suggestive title."
 },
+"rebfu1ao": {
+"h": "126adfd40513",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 8,
+"why": "Designers and illustrators make a shared artwork in one day."
+},
+"rm34t8h3": {
+"h": "ca161a5587b4",
+"kind": "project",
+"ok": false,
+"room": 8,
+"want": 6,
+"why": "Fashion photo series has clear roles but an unexplained theme."
+},
 "rmqko5pb": {
 "h": "37a854dca073",
 "kind": "project",
@@ -1118,6 +1494,14 @@
 "room": 10,
 "want": 8,
 "why": "A recurring 48-hour sprint gives filmmakers a clear production goal."
+},
+"rqp5ns81": {
+"h": "b762cb27af4c",
+"kind": "project",
+"ok": false,
+"room": 8,
+"want": 6,
+"why": "Writers can try new material aloud in a low-pressure setting."
 },
 "s401uvp6": {
 "h": "f28b116e2f78",
@@ -1167,6 +1551,22 @@
 "want": 8,
 "why": "NYC rock-techno band seeks several musicians to develop original songs."
 },
+"s9c3u8lh": {
+"h": "37f8a6db3bb4",
+"kind": "service",
+"ok": false,
+"room": 9,
+"want": 4,
+"why": "Invites early users to try a tool, not join a production."
+},
+"sazm4t7f": {
+"h": "cb8a3bbb540a",
+"kind": "social",
+"ok": false,
+"room": 8,
+"want": 5,
+"why": "Writers and creatives are invited to brainstorm, not produce a show."
+},
 "sdukhbrn": {
 "h": "b0308ba7559f",
 "kind": "project",
@@ -1206,6 +1606,14 @@
 "room": 0,
 "want": 5,
 "why": "Practical effects artist seeks collaborators without naming a specific production."
+},
+"stxqhvz0": {
+"h": "9c33de8f55fc",
+"kind": "unclear",
+"ok": false,
+"room": 2,
+"want": 4,
+"why": "Seeks a co-writer or reader without specifying a story."
 },
 "su69d0x9": {
 "h": "722b5d44dced",
@@ -1287,6 +1695,14 @@
 "want": 5,
 "why": "Bushwick screenplay reading seeks actors but gives no character details."
 },
+"u83xk3up": {
+"h": "ed4348bd01ab",
+"kind": "unclear",
+"ok": false,
+"room": 8,
+"want": 4,
+"why": "Several unpaid creative roles, but no specific production to join."
+},
 "u9kpt9qw": {
 "h": "15c92a8c61f8",
 "kind": "service",
@@ -1302,6 +1718,22 @@
 "room": 7,
 "want": 6,
 "why": "The deadline is a fun hook, but roles aren't specified."
+},
+"unv5wimv": {
+"h": "4dd3698999e8",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 7,
+"why": "Writers create new pieces from weekly prompts and exchange feedback."
+},
+"uw01ncdb": {
+"h": "5751d6ca0c3e",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 0,
+"why": "No interpretable idea or invitation."
 },
 "uzr2rdub": {
 "h": "81796b5b40a3",
@@ -1319,6 +1751,14 @@
 "want": 6,
 "why": "Named stage adaptation seeks production help, but roles are loosely defined."
 },
+"v79nes7p": {
+"h": "dec18495efff",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 0,
+"why": "Test post names no activity or collaborators."
+},
 "v7tz7wzv": {
 "h": "24a16f042e1f",
 "kind": "project",
@@ -1334,6 +1774,14 @@
 "room": 9,
 "want": 9,
 "why": "Original soundtracks give familiar movie scenes a fresh spin."
+},
+"vctwba55": {
+"h": "b7b7414d135b",
+"kind": "social",
+"ok": false,
+"room": 8,
+"want": 5,
+"why": "Sound design collective invites exploration without naming a creative output."
 },
 "vf4z7gn5": {
 "h": "a4ab4190d288",
@@ -1358,6 +1806,14 @@
 "room": 9,
 "want": 8,
 "why": "An open online showcase where collaborators create and perform drag acts."
+},
+"vsu8133g": {
+"h": "f846fc60f5c9",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 7,
+"why": "Original stories become animated YouTube shorts with clearly defined roles."
 },
 "vullv0vd": {
 "h": "efbc07a2ed89",
@@ -1391,6 +1847,22 @@
 "want": 4,
 "why": "Broadway fans can chat over matcha, but nothing is being made."
 },
+"w75v3x22": {
+"h": "25dcd747bed9",
+"kind": "project",
+"ok": false,
+"room": 5,
+"want": 5,
+"why": "Genre and recording goal are clear; scope is unspecified."
+},
+"w87fr95k": {
+"h": "a78024e4c6d7",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 7,
+"why": "Recurring styled shoots give models, photographers, and stylists portfolio material."
+},
 "wcn5h3mi": {
 "h": "f45edab7dae1",
 "kind": "project",
@@ -1406,6 +1878,30 @@
 "room": 8,
 "want": 8,
 "why": "Beginners can shoot and edit improvised scenes into a collage."
+},
+"wfk1plj8": {
+"h": "f221fe1c0094",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 8,
+"why": "Filmmakers and voice actors can experiment across genres in short films."
+},
+"wpko59s0": {
+"h": "097a269540a2",
+"kind": "project",
+"ok": true,
+"room": 2,
+"want": 7,
+"why": "One collaborator can make a Christmas pop song for YouTube."
+},
+"wsm3c87t": {
+"h": "1c2f77c83d0d",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 1,
+"why": "Age warning gives no premise, format, or role."
 },
 "wwk2kxkn": {
 "h": "24b6976da581",
@@ -1439,6 +1935,14 @@
 "want": 2,
 "why": "An actor looking for coffee and connections, not collaborators."
 },
+"xfj319a0": {
+"h": "c44d7ad216bb",
+"kind": "person",
+"ok": false,
+"room": 6,
+"want": 5,
+"why": "NYU guitarist seeks bandmates without a musical direction."
+},
 "xgbqr2k5": {
 "h": "b3697772cd09",
 "kind": "person",
@@ -1463,6 +1967,22 @@
 "want": 7,
 "why": "Two-day Brooklyn R&B shoot seeks a videographer with their own gear."
 },
+"xmfx1eud": {
+"h": "4c62fd5b980d",
+"kind": "project",
+"ok": true,
+"room": 10,
+"want": 8,
+"why": "Psychology-inspired weekend challenge welcomes many short-story writers."
+},
+"xrw5rz9r": {
+"h": "df6f7485933b",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 5,
+"why": "Intriguing scriptwriting experiment, but no concrete output or roles are named."
+},
 "xzpsv0qo": {
 "h": "855b2dbb8091",
 "kind": "project",
@@ -1479,6 +1999,14 @@
 "want": 7,
 "why": "Fashion and photography contributors build one shared moodboard in a day."
 },
+"ya961b6k": {
+"h": "0e791222a7c6",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 4,
+"why": "Monday watch party invites fans to watch, not make, comedy."
+},
 "ymzbknle": {
 "h": "e2ad6e040b69",
 "kind": "project",
@@ -1487,6 +2015,14 @@
 "want": 8,
 "why": "Directors, writers, and actors can experiment across genres in an anthology."
 },
+"yp5qexhx": {
+"h": "072b67866334",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 6,
+"why": "Screenwriters trade feedback on existing scripts rather than make something together."
+},
 "yu7gkklz": {
 "h": "ee355f2520d5",
 "kind": "project",
@@ -1494,6 +2030,14 @@
 "room": 5,
 "want": 6,
 "why": "Musicians and producers can make one song together; style is unspecified."
+},
+"z0yup15i": {
+"h": "6e14ce1ce7bb",
+"kind": "project",
+"ok": true,
+"room": 8,
+"want": 9,
+"why": "Distinctive airline comedy gives animators and writers a world to build."
 },
 "z1ax7wei": {
 "h": "4b61442fc041",
@@ -1542,5 +2086,29 @@
 "room": 3,
 "want": 5,
 "why": "An R&B video needs camera help but gives few shoot details."
+},
+"zoeefx9w": {
+"h": "f39cdc0ed47a",
+"kind": "project",
+"ok": true,
+"room": 9,
+"want": 7,
+"why": "Online gallery welcomes music and photography from many contributors."
+},
+"zq1gzn6t": {
+"h": "fbffa8e3527c",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 4,
+"why": "Invites sketch comedy fans to connect without proposing anything to make."
+},
+"zzreo75u": {
+"h": "4e41f1e31567",
+"kind": "service",
+"ok": false,
+"room": 0,
+"want": 3,
+"why": "Art workshops describe a philosophy, not a shared creative output."
 }
 }
