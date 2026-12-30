@@ -77,6 +77,11 @@ def where(x):
 def city(x, names): return next((n for n, rx in names.items() if has(r'\b(?:' + rx + ')', x['place'])), '')
 
 
+ONCE = r"""\b(?:one|single|1)[- ](?:day|night|evening|hour|afternoon|weekend)\b(?! shoot)|\b(?:24|48|72)[- ]?h(?:ou)?rs?\b|\bweekend (?:photo\w*|short|screenplay|film|group|exchange|challenge|swap|writing|jam|sprint|workshop|session)|\bspend (?:a|the) (?:day|night|evening|weekend)\b|\b(?:a|one) (?:night|evening|day) of\b|\bchallenge night\b|\bcasual day\b"""
+AGAIN = r'\b(?:weekly|monthly|biweekly|recurring|ongoing|regularly)\b|\b(?:every|each) (?:day|night|week|weekend|month|other|mon|tues|wednes|thurs|fri|satur|sun)'
+ONCE_DAYS = 7
+
+
 def past(x, today):
     """True when the post talks about a shoot or deadline that has gone by."""
     s = (x['title'] + ' ' + x['about']).lower(); post = dt.date.fromisoformat(x['posted']); got = []
@@ -88,6 +93,7 @@ def past(x, today):
         try: c = dt.date(post.year, int(m), int(d)); got.append(c if c >= post - dt.timedelta(20) else c.replace(year=post.year + 1))
         except ValueError: pass
     if got: return max(got) < today
+    if has(ONCE, s) and not has(AGAIN, s) and (today - post).days > ONCE_DAYS: return True            # happens once and gives no date: after a week it has probably happened
     if today.month not in (9, 10, 11) and has(r'\bautumn\b|\bfall (?:colou?rs|foliage|landscapes?|leaves|season)\b|\bnew york fall\b', s): return True
     for m in re.findall(r'(?:in|early|mid|late|this|end of|shoot\w*|film\w*)[- ](' + '|'.join(MON) + r')[a-z]*\b', s):
         n = MON.index(m) + 1; y = post.year + (n < post.month - 1)

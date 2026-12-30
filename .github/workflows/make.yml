@@ -31,11 +31,14 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 -u bot/worth.py
+      - name: Take out queued posts whose projects closed or have passed
+        run: python3 -u bot/sweep.py
       - name: Make the reels
         run: |
           export CHROME=$(which google-chrome); days=""
-          if [ "$GITHUB_EVENT_NAME" = push ]; then days=$(grep -E '^20[0-9]{2}-[0-9]{2}-[0-9]{2}$' data/make.request || true); fi      # dates in the file: those days, else tomorrow
-          if [ -n "$days" ]; then for d in $days; do python3 -u bot/make.py --day $d || echo "no reels for $d"; done; else python3 -u bot/make.py; fi
+          if [ "$GITHUB_EVENT_NAME" = push ]; then days=$(grep -E '^20[0-9]{2}-[0-9]{2}-[0-9]{2}$' data/make.request || true); fi; days="$days $(cat /tmp/days 2>/dev/null)"      # dates in the file: those days, else tomorrow
+          if [ "$GITHUB_EVENT_NAME" != push ]; then python3 -u bot/make.py; fi
+          if [ -n "${days// /}" ]; then for d in $days; do python3 -u bot/make.py --day $d || echo "no reels for $d"; done; fi
       - name: Put the videos where Instagram can fetch them
         run: |
           mkdir -p /tmp/m && git fetch -q origin media && git --work-tree=/tmp/m checkout -q origin/media -- . 2>/dev/null || true; git reset -q
@@ -55,6 +58,6 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 bot/history.py || true
-          r=0; python3 -u bot/autodraft.py && python3 -u bot/drafts.py || r=$?
+          r=0; for d in $(cat /tmp/days 2>/dev/null); do python3 -u bot/autodraft.py $d || true; done; rm -f /tmp/missing; python3 -u bot/autodraft.py && python3 -u bot/drafts.py || r=$?
           if [ -f /tmp/missing ]; then echo "no post for $(cat /tmp/missing)"; exit 1; fi
           exit $r

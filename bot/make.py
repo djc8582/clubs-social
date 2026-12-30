@@ -103,7 +103,7 @@ def main():
         c = pick.choose(s['used'], s['topics'], day, taken, style == 'dealer', done)
         if not c: notes.append('There weren’t enough good open projects for another casting reel on %s.' % ds); continue
         topic, items = c; ids = sorted(x['id'] for x in items); done.append(topic)
-        qid = '%s-%s-%d%s' % (ds, topic, i, 'b' if any(q['id'] == '%s-%s-%d' % (ds, topic, i) for q in s['queue']) else ''); out = os.path.join(MEDIA, qid + '.mp4')
+        qid = next(k for k in ('%s-%s-%d%s' % (ds, topic, i, z) for z in [''] + list('bcdefghijk')) if k not in {q['id'] for q in s['queue']}); out = os.path.join(MEDIA, qid + '.mp4')
         try: render(style, topic, items, out, day, s)
         except Exception as e:
             if style != 'dealer': raise
