@@ -39,7 +39,7 @@
   "t0cezkul": "2026-12-30",
   "ymzbknle": "2026-12-30",
   "asbtzb8n": "2026-12-31",
-  "ccm8dbyg": "2026-01-01",
+  "ccm8dbyg": "2027-01-01",
   "ie8fehf6": "2026-12-31",
   "qol9nkbj": "2026-12-31",
   "sg0y4u6q": "2026-01-01",
@@ -53,11 +53,11 @@
   "djr3mrdp": "2027-01-02",
   "v8pqredo": "2027-01-02",
   "z1ax7wei": "2027-01-02",
-  "0ftwc51x": "2026-01-01",
+  "0ftwc51x": "2027-01-01",
   "74gya8wm": "2026-01-01",
   "d37zp8ko": "2026-01-01",
-  "d8d6dcc4": "2026-01-01",
-  "tjey68l2": "2026-01-01",
+  "d8d6dcc4": "2027-01-01",
+  "tjey68l2": "2027-01-01",
   "1zdr0iih": "2026-01-01",
   "84z9to3q": "2026-01-01",
   "apgh0v8o": "2026-01-01",
@@ -79,7 +79,7 @@
   "uzr2rdub": "2026-01-01",
   "3ledtxd9": "2026-01-01",
   "bucd68ws": "2026-01-01",
-  "cjfoenm3": "2026-01-01",
+  "cjfoenm3": "2027-01-01",
   "wzplwejl": "2026-01-01",
   "zb3wlm3e": "2027-01-01",
   "0qgluz3d": "2027-01-03",
@@ -129,7 +129,7 @@
   "docs": "2027-01-03",
   "stage": "2026-01-01",
   "films": "2027-01-02",
-  "crew": "2026-01-01",
+  "crew": "2027-01-01",
   "weekend": "2026-01-01",
   "nyc-films": "2027-01-03",
   "music": "2027-01-04",
@@ -1518,6 +1518,23 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2026-12-30-writers-0b.mp4",
    "caption": "5 projects for writers open on Clubs right now:\n\n1. Creating a poetry pamphlet: community, writing (Online)\n2. Travel Tales Anthology: writers (New York, hybrid)\n3. Experimental Short Film Anthology: actors, writers, directors (New York, hybrid)\n4. One-Day Script Sprint: writers (Online)\n5. Allie Photo Collab: writers, photographers (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#writers #screenwriting #screenwriter #writingcommunity",
    "status": "new"
+  },
+  {
+   "id": "2027-01-01-crew-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "crew",
+   "ids": [
+    "0ftwc51x",
+    "ccm8dbyg",
+    "cjfoenm3",
+    "d8d6dcc4",
+    "tjey68l2"
+   ],
+   "slot": "2027-01-01T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-crew-0.mp4",
+   "caption": "5 film crew calls open on Clubs right now:\n\n1. NYC Music Video — Crew Wanted: directors, DPs, camera operator (New York, in person)\n2. Feature Film Opportunity: voice actors, actors, sound (Alabama, in person)\n3. PXbJ Join Our Dance Crew: crew, dancers (Berlin, hybrid)\n4. Street Art Documentary: videographers, photographers (Hybrid)\n5. Sketch Comedy Short Series: actors, writers, directors (Brooklyn, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#filmcrew #cinematographer #setlife #indiefilm",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1651,6 +1668,7 @@
   "6896184": "2027-01-01",
   "3379934": "2027-01-03",
   "6896333": "2026-12-30",
-  "8088386": "2026-12-30"
+  "8088386": "2026-12-30",
+  "6621416": "2027-01-01"
  }
 }
