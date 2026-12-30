@@ -12,8 +12,8 @@ Taken from the ones @clubs.create posted by hand. A new one has to sit next to t
 - Netflix Kept Passing on Druski. So He Made the Show Himself.
 - GTA VI Just Broke Every Record. It Started in a Computer Club.
 
-**Headline.** Two short sentences. First how small or how stuck they were, then what it turned into. Someone who knows nothing about the story understands it at once. Never a side detail (the sandwiches, the PlayStation), never a puzzle.
+**Headline.** Two short sentences. First how small or how stuck they were, then what it turned into. Someone who knows nothing about the story understands it at once. A surprising detail is fine (the shared PlayStation, Nosferatu in high school) when it is really where the thing started and the slides explain it. Never one that has nothing to do with it (the sandwiches).
 
-**Cover.** A real photo of the people the headline is about, faces in the top half. Two people when it is about two. Never a mood picture, scenery or an object. Without that photo the post does not go out (`bot/drafts.py` checks).
+**Cover.** A real photo of the people the headline is about, faces in the top half. Two people when it is about two. Without one, a strong photo of what the headline is about works too (the desert for Dune, a wolf for Werwulf).
 
 **Story.** Friends or strangers who made something together before anybody cared, tied to something in the news now. Not the same movie or person as a post from the last month.

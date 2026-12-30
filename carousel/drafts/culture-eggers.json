@@ -1,6 +1,6 @@
 {
  "id": "culture-eggers",
- "title": "He Put On Nosferatu in High School. Now Werwulf Opened to $20M.",
+ "title": "Robert Eggers’ High School Play Was Nosferatu. Werwulf Just Opened to $20M.",
  "when": "2027-01-02T17:00",
  "caption": "At 17, Robert Eggers and his friend Ashley Kelly-Tata put on Nosferatu at their New Hampshire high school. A local theater owner saw it and asked them to do it again at his theater.\n\nLater, a short film introduced him to cinematographer Jarin Blaschke and editor Louise Ford. The Witch took four years to finance, and they waited together. They’ve now made five features with him, and Werwulf just opened to about $20 million.\n\nYour first crew could be your forever crew. Comment CREATE and we’ll send you the invite to Clubs.\n\n[robert eggers, werwulf, nosferatu, the witch, jarin blaschke, louise ford, horror film, indie film]",
  "sources": [
@@ -15,8 +15,8 @@
   {
    "type": "cover",
    "kicker": "Culture",
-   "text": "He Put On Nosferatu\nin High School. Now\nWerwulf Opened\nto $20M.",
-   "photo_given": true
+   "text": "Robert Eggers’\nHigh School Play Was\nNosferatu. Werwulf\nJust Opened to $20M.",
+   "pexels": 27067812
   },
   {
    "type": "intro",
@@ -98,6 +98,5 @@
    "file": "fixed-download.jpg"
   }
  ],
- "photo_of": "Robert Eggers",
- "hold": true
+ "photo_of": "Robert Eggers, or a still from Nosferatu or Werwulf"
 }

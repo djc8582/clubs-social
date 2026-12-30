@@ -1,6 +1,6 @@
 {
  "id": "culture-evil-dead",
- "title": "They Met in High School and Shot a $1,600 Short. Now It’s Six Movies.",
+ "title": "They Made a $1,600 Horror Short to Beg for Money. It Became Evil Dead.",
  "when": "2027-01-04T17:00",
  "caption": "Sam Raimi and Bruce Campbell met in high school in Michigan and made Super 8 movies with their friends. To get money for a real one, they shot a 32-minute horror short for $1,600 and showed it to anyone who might invest.\n\nThey made The Evil Dead in a freezing Tennessee cabin with no plumbing, with a crew of friends and family. The assistant editor was Joel Coen. Stephen King loved it, and there have now been six movies. Raimi went on to make Spider-Man, and put Campbell in all three.\n\nMake the small one first. Comment CREATE and we’ll send you the invite to Clubs.\n\n[evil dead, sam raimi, bruce campbell, rob tapert, joel coen, stephen king, horror, indie film]",
  "sources": [
@@ -16,8 +16,8 @@
   {
    "type": "cover",
    "kicker": "Culture",
-   "text": "They Met in High\nSchool and Shot a\n$1,600 Short. Now\nIt’s Six Movies.",
-   "photo_given": true
+   "text": "They Made a $1,600\nHorror Short to Beg\nfor Money. It Became\nEvil Dead.",
+   "pexels": 34084908
   },
   {
    "type": "intro",
@@ -94,6 +94,5 @@
    "file": "fixed-download.jpg"
   }
  ],
- "photo_of": "Sam Raimi and Bruce Campbell together",
- "hold": true
+ "photo_of": "Bruce Campbell or Sam Raimi, or a still from The Evil Dead"
 }
