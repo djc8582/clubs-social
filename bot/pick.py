@@ -77,7 +77,7 @@ def where(x):
 def city(x, names): return next((n for n, rx in names.items() if has(r'\b(?:' + rx + ')', x['place'])), '')
 
 
-ONCE = r"""\b(?:one|single|1)[- ](?:day|night|evening|hour|afternoon|weekend)\b(?! shoot)|\b(?:24|48|72)[- ]?h(?:ou)?rs?\b|\bweekend (?:photo\w*|short|screenplay|film|group|exchange|challenge|swap|writing|jam|sprint|workshop|session)|\bspend (?:a|the) (?:day|night|evening|weekend)\b|\b(?:a|one) (?:night|evening|day) of\b|\bchallenge night\b|\bcasual day\b"""
+ONCE = r"""\b(?:one|single|1)[- ](?:day|night|evening|hour|afternoon|weekend)\b(?! shoot)|\b(?:24|48|72)[- ]?h(?:ou)?rs?\b|\b(?:in|over|for) (?:a|the|one) (?:day|weekend|night)\b|\b(?:quick,? fun|one|single) (?:\w+ )?session\b|\bweekend (?:\w+ ){0,2}(?:photo\w*|short|screenplay|film|group|exchange|challenge|swap|writing|jam|sprint|workshop|session)|\bspend (?:a|the) (?:day|night|evening|weekend)\b|\b(?:a|one) (?:night|evening|day) of\b|\bchallenge night\b|\bcasual day\b"""
 AGAIN = r'\b(?:weekly|monthly|biweekly|recurring|ongoing|regularly)\b|\b(?:every|each) (?:day|night|week|weekend|month|other|mon|tues|wednes|thurs|fri|satur|sun)'
 ONCE_DAYS = 7
 
