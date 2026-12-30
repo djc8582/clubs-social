@@ -1,4 +1,4 @@
-# They Did Improv in Amsterdam. Now Ted Lasso Has 13 Emmys.
+# Ted Lasso Started With a Shared PlayStation in Amsterdam.
 
 ![1](slide_01.jpg)
 
