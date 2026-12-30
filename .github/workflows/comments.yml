@@ -1,0 +1,15 @@
+name: comments
+on:
+  workflow_dispatch:
+  push:
+    paths: [tools/comments.py]
+permissions: {}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      IG_TOKEN_CLUBS_CREATE: ${{ secrets.IG_TOKEN_CLUBS_CREATE }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/comments.py
