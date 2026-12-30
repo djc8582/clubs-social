@@ -3,7 +3,9 @@
 "h": "7d81b16080c8",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Everyday sounds give filmmakers and musicians a distinctive documentary hook."
 },
@@ -11,7 +13,9 @@
 "h": "860ba54792a6",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Medium-format portrait series invites New Yorkers to represent the city."
 },
@@ -19,7 +23,9 @@
 "h": "c92e5d26d5a2",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Glamorous NYC nightlife concept with clear roles across film and fashion."
 },
@@ -35,7 +41,9 @@
 "h": "51b0cc34ef93",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 2,
+"until": null,
 "want": 7,
 "why": "One guitarist can contribute regular samples to a DIY Midwest emo project."
 },
@@ -51,7 +59,9 @@
 "h": "888a8147f00c",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 10,
 "why": "Cinematographers pitch and shoot their own portraits of subway light."
 },
@@ -59,7 +69,9 @@
 "h": "ced23b660189",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Distinctive debut EP seeks writers, producers, and mixing and mastering collaborators."
 },
@@ -67,7 +79,9 @@
 "h": "b981a3ac9335",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Horror-themed improv night gives performers of all levels a clear invitation."
 },
@@ -83,7 +97,9 @@
 "h": "50d64b280a92",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": "2027-12-14",
 "want": 8,
 "why": "Photographers can contribute fall landscapes from New York's parks and hidden spots."
 },
@@ -91,7 +107,9 @@
 "h": "b976b90c362b",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Writers and improvisers can co-write a short script in one day."
 },
@@ -99,7 +117,9 @@
 "h": "cb081266c798",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Writers turn random prompts into short screenplays over one weekend."
 },
@@ -115,7 +135,9 @@
 "h": "ae4f8abf77db",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "A shared prompt gives filmmakers a concrete weekend challenge."
 },
@@ -131,7 +153,9 @@
 "h": "8ef8f1ac6b2a",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Cosmic themes unite an experimental film and photo series."
 },
@@ -139,7 +163,9 @@
 "h": "178f1ed15ef7",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "An open online writers' room will script a comedy pilot."
 },
@@ -155,7 +181,9 @@
 "h": "29720d1e40f9",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Directors and models can create a classic editorial-inspired fashion shoot."
 },
@@ -171,7 +199,9 @@
 "h": "ed19cc0065cf",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Weekly sketches offer recurring spots for writers, actors, and filmmakers."
 },
@@ -227,7 +257,9 @@
 "h": "6c0499ab4fa2",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 5,
+"until": null,
 "want": 8,
 "why": "Weekly alt-rock jams have clear influences and could lead to shows."
 },
@@ -243,7 +275,9 @@
 "h": "72f392218788",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Live DJ, dance, and fashion showcase offers several clear creative roles."
 },
@@ -251,7 +285,9 @@
 "h": "4239250698e0",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "A travel film series welcomes filmmakers, editors, and narrators."
 },
@@ -267,7 +303,9 @@
 "h": "aa8bfdf25cb5",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Filmmakers and musicians can turn Bangalore’s daily rhythms into a short."
 },
@@ -275,7 +313,9 @@
 "h": "0d3f7a5efd79",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Urban chance encounters give writers, actors, and a camera operator direction."
 },
@@ -291,7 +331,9 @@
 "h": "68ed3483ef02",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Experimental urban art film gives filmmakers and musicians a shared direction."
 },
@@ -299,7 +341,9 @@
 "h": "b4668fe0c56a",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Actors and writers can shape a short using devised theatre methods."
 },
@@ -323,7 +367,9 @@
 "h": "0bb33416709f",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Pop culture meets economics, with multiple ways for students to contribute."
 },
@@ -347,7 +393,9 @@
 "h": "c04e55125124",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "An interactive horror mystery gives actors and gamers live improv roles."
 },
@@ -363,7 +411,9 @@
 "h": "8da3b7aa4977",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 6,
+"until": null,
 "want": 8,
 "why": "Black-and-white stop-motion short needs storytelling and animation collaborators."
 },
@@ -379,7 +429,9 @@
 "h": "f18a666195e1",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 9,
 "why": "Actors and filmmakers can turn improvised scenes into an anthology."
 },
@@ -387,7 +439,9 @@
 "h": "f49354b92c6e",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Recurring photo shoots let creatives trade skills and build portfolios."
 },
@@ -403,7 +457,9 @@
 "h": "a103af0de12a",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Multiple photography duos can turn song lyrics into photo stories."
 },
@@ -411,7 +467,9 @@
 "h": "e52833a72a24",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 5,
+"until": null,
 "want": 7,
 "why": "Original acoustic concert videos offer hands-on filming and audio roles."
 },
@@ -435,7 +493,9 @@
 "h": "a94e5d2d4a86",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": "2026-10-30",
 "want": 7,
 "why": "Halloween benefit offers local musicians, DJs, and artists a performance opportunity."
 },
@@ -443,7 +503,9 @@
 "h": "aaaca8f801d7",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Contributors can tell their own travel stories through photos or video."
 },
@@ -451,7 +513,9 @@
 "h": "8a754b8fc4ad",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Dancers get one hour to choreograph and film a piece together."
 },
@@ -459,7 +523,9 @@
 "h": "25c96c9f17d9",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 5,
+"until": null,
 "want": 8,
 "why": "Two actors can make a five-minute existential comedy in one weekend."
 },
@@ -467,7 +533,9 @@
 "h": "fbce5cadb3f7",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Writers submit scripts and actors perform in recurring remote reads."
 },
@@ -483,7 +551,9 @@
 "h": "bbf5cb18a489",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 6,
+"until": null,
 "want": 9,
 "why": "Writers and storyboard artists can explore imagined confessions through stylized film."
 },
@@ -515,7 +585,9 @@
 "h": "ef1ba6a1ebc6",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 6,
+"until": null,
 "want": 7,
 "why": "A distinctive silent short needs runners and joggers as extras."
 },
@@ -531,7 +603,9 @@
 "h": "335250a6a67d",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "A shared theme gives artists a clear, low-commitment prompt."
 },
@@ -539,7 +613,9 @@
 "h": "3fcbff5ebdb1",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 7,
 "why": "Three visual disciplines share a photobook, though its themes stay vague."
 },
@@ -555,7 +631,9 @@
 "h": "f2bc916bde0c",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Cross-cultural travel comedy offers recurring roles across a series."
 },
@@ -571,7 +649,9 @@
 "h": "609b5dfd0285",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Writers can draft five-minute comedy pieces in a single day."
 },
@@ -579,7 +659,9 @@
 "h": "06215b19e1c3",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "NYU revenge horror short needs grip, electric, and sound crew."
 },
@@ -587,7 +669,9 @@
 "h": "70b94a82e3d5",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Anyone with a camera can contribute a funny morning-routine scene."
 },
@@ -595,7 +679,9 @@
 "h": "3fca4d0114c0",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Open weekend writing session lets contributors pitch stories they care about."
 },
@@ -603,7 +689,9 @@
 "h": "ba48f560cfe3",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Comedians and filmmakers can turn improvised ideas into short sketches."
 },
@@ -611,7 +699,9 @@
 "h": "c45ae06d70b0",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Actors and choreographers can shape a site-specific dance theatre piece."
 },
@@ -619,7 +709,9 @@
 "h": "60fa382720e1",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Travel stories give the street-fashion zine a distinct editorial angle."
 },
@@ -627,7 +719,9 @@
 "h": "8ba0cbdc4eeb",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 7,
 "why": "Anyone can share a personal story on camera for this documentary."
 },
@@ -635,7 +729,9 @@
 "h": "cd8197460067",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Monthly vintage shoots give photographers, models, and stylists clear roles."
 },
@@ -643,7 +739,9 @@
 "h": "25a820d19068",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Striking dark fantasy premise with specific cast and crew openings."
 },
@@ -651,7 +749,9 @@
 "h": "c485414fcd26",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Themed pop-up performances welcome dancers and choreographers of any style."
 },
@@ -699,7 +799,9 @@
 "h": "d0d952ab4da1",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Designers and illustrators shape sets and looks for a Ralph Lauren-inspired shoot."
 },
@@ -723,7 +825,9 @@
 "h": "8b0d8c7c0b6e",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Deliberately overcinematic comedy with a half-day shoot and named roles."
 },
@@ -739,7 +843,9 @@
 "h": "a305edb2869d",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Document Rome’s street art and interview local artists."
 },
@@ -747,7 +853,9 @@
 "h": "459feeaa6e5f",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 6,
+"until": null,
 "want": 8,
 "why": "Raw, nostalgic video poetry gives editors a clear visual direction."
 },
@@ -755,7 +863,9 @@
 "h": "69b7b4b4e959",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Writers can turn distinctive travel experiences into anthology stories."
 },
@@ -771,7 +881,9 @@
 "h": "389968535d11",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Writers and filmmakers can turn different local legends into shorts."
 },
@@ -803,7 +915,9 @@
 "h": "c59b0fd74919",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Musicians improvise and create new tunes together each week."
 },
@@ -811,7 +925,9 @@
 "h": "5261b5b549b7",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Eclectic indie band with clear openings across instruments and vocals."
 },
@@ -827,7 +943,9 @@
 "h": "68123c9e767e",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 2,
+"until": null,
 "want": 9,
 "why": "Family drama meets body horror; seeks one ensemble-savvy screenwriting partner."
 },
@@ -859,7 +977,9 @@
 "h": "9f02587b68ca",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 9,
 "why": "One-night documentary challenge welcomes anyone with a camera and story."
 },
@@ -867,7 +987,9 @@
 "h": "ce6781b5d49f",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Scripted flooded-mall fantasy seeks animators, composers, and storyboard collaborators."
 },
@@ -875,7 +997,9 @@
 "h": "e0efbaaf6b22",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Photographers and writers can contribute food and street stories to a photobook."
 },
@@ -891,7 +1015,9 @@
 "h": "848e69d37b81",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 4,
+"until": "2026-10-20",
 "want": 7,
 "why": "Two well-defined acting roles; confirm the rehearsal and performance dates."
 },
@@ -915,7 +1041,9 @@
 "h": "6c839ed6648b",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "A weekend prompt gives photographers a reason to tell local stories."
 },
@@ -963,7 +1091,9 @@
 "h": "b4abc09ea8ba",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 5,
+"until": null,
 "want": 8,
 "why": "CGI artists can pair glitchy electronic music with stylized 3D visuals."
 },
@@ -979,7 +1109,9 @@
 "h": "a4b7a805517e",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "A vampire prequel offers openings for actors and crew."
 },
@@ -995,7 +1127,9 @@
 "h": "ec485d4c0980",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Filmmakers and musicians can pair abstract visuals with original soundscapes."
 },
@@ -1019,7 +1153,9 @@
 "h": "016c89395926",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Four distinct web series roles, though the plot is unspecified."
 },
@@ -1059,7 +1195,9 @@
 "h": "e4177439e64b",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Advanced classical players perform original compositions and get reel recordings."
 },
@@ -1075,7 +1213,9 @@
 "h": "6eea5794dc87",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Writers and performers make and film original comedy every week."
 },
@@ -1083,7 +1223,9 @@
 "h": "6543ae2718b2",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Late-night mystery short offers openings for remote cast and crew."
 },
@@ -1099,7 +1241,9 @@
 "h": "4acda1129713",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 2,
+"until": null,
 "want": 7,
 "why": "One editor can polish an existing short for festival submissions."
 },
@@ -1107,7 +1251,9 @@
 "h": "d3ffbac49814",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 6,
+"until": null,
 "want": 7,
 "why": "Singers and musicians can shape stripped-back covers and melodic originals."
 },
@@ -1115,7 +1261,9 @@
 "h": "ce8bd1cdf75b",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "An episodic audio mystery with clear roles for writers, actors, and designers."
 },
@@ -1123,7 +1271,9 @@
 "h": "69950951ae72",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 7,
 "why": "An unusual subject gives photographers a playful, low-commitment prompt."
 },
@@ -1139,7 +1289,9 @@
 "h": "439e23cd18e5",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "A surprise theme and same-day exhibition give photographers a clear goal."
 },
@@ -1147,7 +1299,9 @@
 "h": "4dd4e70160e1",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "An intriguing comedy-thriller blend with an open call for collaborators."
 },
@@ -1155,7 +1309,9 @@
 "h": "31b9748d0f65",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Daydreaming film opens with an orchestral montage and needs cast and crew."
 },
@@ -1171,7 +1327,9 @@
 "h": "1486a2800733",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Musical theatre collaborators can shape the story, characters, and songs."
 },
@@ -1251,7 +1409,9 @@
 "h": "69551659a6c0",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Local activism gives filmmakers and photographers a clear documentary subject."
 },
@@ -1267,7 +1427,9 @@
 "h": "d76e500c3594",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 7,
 "why": "The film names its subject and invites actors, crew, and writers."
 },
@@ -1291,7 +1453,9 @@
 "h": "e60af41e1832",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 6,
+"until": null,
 "want": 8,
 "why": "A small team makes an experimental short in one weekend."
 },
@@ -1299,7 +1463,9 @@
 "h": "01f572bc5aac",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "A funny, candid relationship documentary has well-defined crew and comedy roles."
 },
@@ -1307,7 +1473,9 @@
 "h": "45581401fb6a",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Poets each contribute one piece to a shared community pamphlet."
 },
@@ -1315,7 +1483,9 @@
 "h": "82f1dda45c12",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "A named short play seeks actors and a director."
 },
@@ -1323,7 +1493,9 @@
 "h": "efb048d78383",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 1,
+"until": "2026-12-20",
 "want": 8,
 "why": "One filmmaker can capture an unusual Central Park performance about care."
 },
@@ -1355,7 +1527,9 @@
 "h": "f74bb838b4db",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": null,
 "want": 7,
 "why": "Weekend film sprint centers an overlooked story and welcomes collaborators."
 },
@@ -1411,7 +1585,9 @@
 "h": "15830a11b46f",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Actors and writers can shape recurring sketches from script to screen."
 },
@@ -1419,7 +1595,9 @@
 "h": "14a4a4a9905e",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Comedy pilot has clear openings for writers and a director."
 },
@@ -1427,7 +1605,9 @@
 "h": "60d7b7f9ef79",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Gallery video invites performers to act out personal fantasies or fears."
 },
@@ -1451,7 +1631,9 @@
 "h": "ab5cead245d6",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Moody Americana and indie folk band welcomes several instrumentalists."
 },
@@ -1475,7 +1657,9 @@
 "h": "126adfd40513",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": null,
 "want": 7,
 "why": "Designers and illustrators make one collaborative artwork in a day."
 },
@@ -1491,7 +1675,9 @@
 "h": "37a854dca073",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "A recurring 48-hour sprint gives filmmakers a clear production goal."
 },
@@ -1499,7 +1685,9 @@
 "h": "b762cb27af4c",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Writers can test new material in a supportive table read."
 },
@@ -1531,7 +1719,9 @@
 "h": "0748142be59e",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Playful photo shoot casts dancers doing everything but dancing."
 },
@@ -1539,7 +1729,9 @@
 "h": "59598d42070f",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Futuristic New York gives screenwriters and filmmakers a clear setting to explore."
 },
@@ -1547,7 +1739,9 @@
 "h": "15e5150fe6ce",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "NYC rock-techno band seeks several musicians to develop original songs."
 },
@@ -1579,7 +1773,9 @@
 "h": "b604b2a795ab",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Spooky modern urban myths give a writer and cast clear direction."
 },
@@ -1595,7 +1791,9 @@
 "h": "92a9ca9f0955",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 7,
 "why": "Two upcoming microseries need cast and crew, though premises aren't shared."
 },
@@ -1619,7 +1817,9 @@
 "h": "722b5d44dced",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Genre-switching NYC band auditions four instrumental roles and plans regular rehearsals."
 },
@@ -1627,7 +1827,9 @@
 "h": "c8e650ed42c3",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Photo sequences and musical interludes give directors and musicians clear roles."
 },
@@ -1635,7 +1837,9 @@
 "h": "47d53a4d9a4a",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Writers and actors can contribute to a recurring comedy series."
 },
@@ -1643,7 +1847,9 @@
 "h": "2b50dbf65cf7",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 8,
+"until": "2026-11-22",
 "want": 9,
 "why": "A distinctive friendship drama with four clearly named crew roles."
 },
@@ -1651,7 +1857,9 @@
 "h": "9c552a4aed31",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 7,
 "why": "Open weekend photo challenge with a clear hidden-gems prompt."
 },
@@ -1659,7 +1867,9 @@
 "h": "041ca3c4b502",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Five sketch episodes give actors and crew a clear production."
 },
@@ -1667,7 +1877,9 @@
 "h": "cdd7196bad56",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 6,
+"until": null,
 "want": 8,
 "why": "A quick recording session gives voice actors a clear role."
 },
@@ -1675,7 +1887,9 @@
 "h": "259194c366c9",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Designers can shape an event identity rooted in mountain and street culture."
 },
@@ -1683,7 +1897,9 @@
 "h": "06eae34487f3",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 4,
+"until": null,
 "want": 7,
 "why": "Earnest, catchy indie pop gives producers a clear musical direction."
 },
@@ -1739,7 +1955,9 @@
 "h": "81796b5b40a3",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Open sunset photo challenge gives photographers a prompt and peer feedback."
 },
@@ -1763,7 +1981,9 @@
 "h": "24a16f042e1f",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 9,
 "why": "Athletic mishaps give comedians and writers a strong sketch premise."
 },
@@ -1771,7 +1991,9 @@
 "h": "31bfa1958ba3",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 9,
 "why": "Original soundtracks give familiar movie scenes a fresh spin."
 },
@@ -1795,7 +2017,9 @@
 "h": "8aac2f5dab23",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Anyone with a camera can share a street photo."
 },
@@ -1803,7 +2027,9 @@
 "h": "f72eab7e907f",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "An open online showcase where collaborators create and perform drag acts."
 },
@@ -1811,7 +2037,9 @@
 "h": "f846fc60f5c9",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 7,
 "why": "Original stories become YouTube motion shorts, with clear production roles."
 },
@@ -1827,7 +2055,9 @@
 "h": "a6c0255d0574",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 7,
 "why": "Shared photo album welcomes many contributors, though its theme is unspecified."
 },
@@ -1835,7 +2065,9 @@
 "h": "dc20dd98dfc5",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 7,
+"until": null,
 "want": 8,
 "why": "Photo sequences and musical interludes give directors and musicians clear roles."
 },
@@ -1859,7 +2091,9 @@
 "h": "a78024e4c6d7",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Monthly styled shoots offer portfolio material across several fashion roles."
 },
@@ -1867,7 +2101,9 @@
 "h": "f45edab7dae1",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 2,
+"until": null,
 "want": 8,
 "why": "Original single has a demo and one clearly defined lead vocal opening."
 },
@@ -1875,7 +2111,9 @@
 "h": "cfc7753c225c",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Beginners can shoot and edit improvised scenes into a collage."
 },
@@ -1883,7 +2121,9 @@
 "h": "f221fe1c0094",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Filmmakers and voice actors can experiment across genres in short films."
 },
@@ -1923,7 +2163,9 @@
 "h": "40a49aab29f2",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 10,
+"until": null,
 "want": 9,
 "why": "A 24-hour deadline gives writers and performers a clear challenge."
 },
@@ -1963,7 +2205,9 @@
 "h": "1b2a66419af9",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 2,
+"until": "2026-12-15",
 "want": 7,
 "why": "Two-day Brooklyn R&B shoot seeks a videographer with their own gear."
 },
@@ -1971,7 +2215,9 @@
 "h": "4c62fd5b980d",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Writers can contribute psychology-inspired short stories in a weekend."
 },
@@ -1987,7 +2233,9 @@
 "h": "855b2dbb8091",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 7,
 "why": "Photographers can shoot a shared series exploring different cultures."
 },
@@ -1995,7 +2243,9 @@
 "h": "b8ac25ada6a6",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Fashion and photography contributors build one shared moodboard in a day."
 },
@@ -2011,7 +2261,9 @@
 "h": "e2ad6e040b69",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 8,
 "why": "Directors, writers, and actors can experiment across genres in an anthology."
 },
@@ -2035,7 +2287,9 @@
 "h": "6e14ce1ce7bb",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 9,
 "why": "Animators and comedy writers get a vivid airline workplace to play with."
 },
@@ -2043,7 +2297,9 @@
 "h": "4b61442fc041",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 8,
+"until": null,
 "want": 8,
 "why": "Fresh takes on classic scenes give actors and voice performers clear roles."
 },
@@ -2051,7 +2307,9 @@
 "h": "0a0850095af3",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 9,
 "why": "Actors and musicians get to invent musical comedy sketches together."
 },
@@ -2059,7 +2317,9 @@
 "h": "ec64b33d7ae9",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 9,
+"until": null,
 "want": 8,
 "why": "Anyone with a camera can contribute footage to the shared short."
 },
@@ -2067,7 +2327,9 @@
 "h": "a3bff1932284",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 10,
+"until": null,
 "want": 9,
 "why": "A comedy anthology gives writers, actors, and filmmakers room to contribute."
 },
@@ -2075,7 +2337,9 @@
 "h": "833bcc5824cf",
 "kind": "project",
 "ok": true,
+"once": true,
 "room": 2,
+"until": null,
 "want": 7,
 "why": "An NYC comedy team needs a DP for a short sketch."
 },
@@ -2091,7 +2355,9 @@
 "h": "f39cdc0ed47a",
 "kind": "project",
 "ok": true,
+"once": false,
 "room": 9,
+"until": null,
 "want": 7,
 "why": "Online gallery invites musicians and photographers to showcase their work."
 },
