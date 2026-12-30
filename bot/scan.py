@@ -48,6 +48,11 @@ def main():
         for a, b in re.findall(r'href="/p/([A-Za-z0-9]+)"><span class="t">(.*?)</span>', h, re.S): names[a] = clean(text(b))
     codes = list(dict.fromkeys(codes)); print('projects listed', len(codes)); old = (dt.date.today() - dt.timedelta(days=KEEP_DAYS)).isoformat()
     with cf.ThreadPoolExecutor(3) as ex: got = [x for x in ex.map(page, codes[:700]) if x]
+    try: before = json.load(open(OUT))['rows']
+    except (OSError, ValueError, KeyError): before = []
+    miss = [x for x in before if x['id'] not in {y['id'] for y in got}]              # the site did not answer for these: they stay as they were, unless it says they closed
+    with cf.ThreadPoolExecutor(3) as ex: shut = list(ex.map(lambda x: gone(x['id']), miss))
+    print('did not answer', len(miss), 'closed', sum(shut)); got += [x for x, c in zip(miss, shut) if not c]
     rows = sorted([x for x in got if x['posted'] >= old], key=lambda x: x['posted'], reverse=True); print('read', len(got), 'recent', len(rows))
     for x in rows:
         if x['title'] == GENERIC and names.get(x['id'], GENERIC) != GENERIC: x['title'] = names[x['id']]
