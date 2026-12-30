@@ -18,7 +18,7 @@
   "kmkg11ra": "2026-12-30",
   "orzzyrth": "2026-12-30",
   "qpesazsh": "2026-12-30",
-  "09s6yz3g": "2026-12-30",
+  "09s6yz3g": "2027-01-03",
   "a1xu2fav": "2026-12-30",
   "c7mgo2wm": "2026-12-30",
   "o7p9i3by": "2026-12-30",
@@ -43,11 +43,11 @@
   "ie8fehf6": "2026-12-31",
   "qol9nkbj": "2026-12-31",
   "sg0y4u6q": "2027-01-05",
-  "40c6ivkr": "2026-01-01",
-  "84ndt0dm": "2026-01-01",
+  "40c6ivkr": "2027-01-03",
+  "84ndt0dm": "2027-01-03",
   "fg4xkt8r": "2026-01-01",
   "l3ym5hr8": "2027-01-05",
-  "n2qkobfh": "2026-01-01",
+  "n2qkobfh": "2027-01-03",
   "6fsjo9zq": "2027-01-02",
   "bkcouce6": "2027-01-02",
   "djr3mrdp": "2027-01-02",
@@ -124,7 +124,7 @@
   "photo": "2026-01-01",
   "writers": "2026-12-30",
   "horror": "2026-12-31",
-  "docs": "2026-01-01",
+  "docs": "2027-01-03",
   "stage": "2027-01-01",
   "films": "2027-01-02",
   "crew": "2027-01-02",
@@ -1466,6 +1466,22 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-stage-0.mp4",
    "caption": "4 theater and dance projects open on Clubs right now:\n\n1. CHiLL RADiO LiVE: stylist, dancers, collaborators (Los Angeles, in person)\n2. Immersive Dance Theater Experience: actors (Helsinki, hybrid)\n3. PXbJ Join Our Dance Crew: crew, dancers (Berlin, hybrid)\n4. Original Musical Script Lab: characters, songs (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#theater #dancers #theatre #performers",
    "status": "new"
+  },
+  {
+   "id": "2027-01-03-docs-0",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "docs",
+   "ids": [
+    "09s6yz3g",
+    "40c6ivkr",
+    "84ndt0dm",
+    "n2qkobfh"
+   ],
+   "slot": "2027-01-03T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-docs-0.mp4",
+   "caption": "4 documentary projects open on Clubs right now:\n\n1. Travel Stories Visual Diary: media, photography (Online)\n2. Street Symphony Short Film: filmmakers, musicians (Bangalore, in person)\n3. Gia Skova: actors, writers, crew (Online)\n4. Portrait Documentary of NEW YORK: medium format, photography (New York, in person)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#documentary #filmmakers #documentaryfilm #storytelling",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1596,6 +1612,7 @@
   "8089650": "2027-01-04",
   "5fad7941": "2027-01-04",
   "30350318": "2027-01-04",
-  "6896184": "2027-01-01"
+  "6896184": "2027-01-01",
+  "3379934": "2027-01-03"
  }
 }
