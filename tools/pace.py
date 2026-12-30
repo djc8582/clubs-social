@@ -13,3 +13,4 @@ for m in med:
     try: i = {x['name']: x['values'][0]['value'] for x in ig.call(A, m['id'] + '/insights?metric=views,reach,likes,saved,shares,follows')['data']}
     except ig.IG: i = {}
     print('PACE', m['timestamp'][:16], 'then', sum(x <= age for x in d), '3h', sum(x <= 180 for x in d), 'total', len(d), i, (m.get('caption') or '')[:55].replace('\n', ' '))
+
