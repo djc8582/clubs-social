@@ -69,7 +69,7 @@
   "su69d0x9": "2026-01-01",
   "u14jnhkr": "2026-01-01",
   "29jt9osc": "2026-01-01",
-  "au2a7f24": "2026-01-01",
+  "au2a7f24": "2027-01-02",
   "qilrg2se": "2026-01-01",
   "wdigiy8l": "2026-01-01",
   "z0yup15i": "2026-01-01",
@@ -1700,6 +1700,20 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-01-fake-1.mp4",
    "caption": "Two of these are real and need people. One we made up.\n\nThe real ones:\nDystopian Fantasy Animated Short: animators and composers (Online)\nThe Sprint Short Film: runners and joggers (Brooklyn)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
    "status": "new"
+  },
+  {
+   "id": "2027-01-02-chat-0",
+   "account": "nickbenakcasting",
+   "style": "chat",
+   "topic": "chat",
+   "title": "Chat: your morning routine in a mockumentary",
+   "ids": [
+    "au2a7f24"
+   ],
+   "slot": "2027-01-02T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-02-chat-0.mp4",
+   "caption": "The chat is made up. The project is real.\n\nMockumentary About Morning Routines: people with cameras (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1862,11 +1876,12 @@
   "32793006": "2027-01-05",
   "8189611": "2027-01-05",
   "30080895": "2027-01-05",
-  "2874998": "2027-01-05"
+  "2874998": "2027-01-05",
+  "6976605": "2027-01-02"
  },
  "low": "2026-12-30",
  "fived": {
-  "au2a7f24": "2026-01-01",
+  "au2a7f24": "2027-01-02",
   "0qgluz3d": "2027-01-01",
   "ccm8dbyg": "2027-01-01",
   "l3ym5hr8": "2027-01-01",
@@ -1899,5 +1914,8 @@
   "A girl and a sea monster in a flooded mall",
   "A puppet show about a village losing its echo",
   "A silent film about replacing a local runner"
+ ],
+ "chatted": [
+  "Mockumentary About Morning Routines"
  ]
 }
