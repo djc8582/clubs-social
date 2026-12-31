@@ -8,17 +8,17 @@
   "sdukhbrn": "2026-12-29",
   "zdem6r3t": "2027-01-03",
   "zdw2xjcs": "2026-12-29",
-  "2llsc2p7": "2026-01-01",
-  "44izm58g": "2026-01-01",
+  "2llsc2p7": "2027-01-05",
+  "44izm58g": "2027-01-05",
   "6a14dn63": "2026-12-29",
   "kg7f1ktu": "2026-01-01",
   "vs68itbs": "2026-12-29",
-  "8vjf67ix": "2026-01-01",
+  "8vjf67ix": "2027-01-05",
   "iwj13rfg": "2027-01-02",
   "kmkg11ra": "2026-01-01",
   "orzzyrth": "2026-12-30",
   "qpesazsh": "2026-12-30",
-  "09s6yz3g": "2026-01-01",
+  "09s6yz3g": "2027-01-05",
   "a1xu2fav": "2026-12-30",
   "c7mgo2wm": "2027-01-04",
   "o7p9i3by": "2026-12-30",
@@ -54,7 +54,7 @@
   "v8pqredo": "2026-01-01",
   "z1ax7wei": "2026-01-01",
   "0ftwc51x": "2026-01-01",
-  "74gya8wm": "2026-01-01",
+  "74gya8wm": "2027-01-05",
   "d37zp8ko": "2026-01-01",
   "d8d6dcc4": "2026-01-01",
   "tjey68l2": "2026-01-01",
@@ -119,7 +119,9 @@
   "xma3qcro": "2026-01-01",
   "rqp5ns81": "2026-01-01",
   "ew8at0w2": "2027-01-02",
-  "lsx67bfs": "2026-01-01"
+  "lsx67bfs": "2026-01-01",
+  "go5f9hxl": "2027-01-05",
+  "m59ctmih": "2027-01-05"
  },
  "topics": {
   "nyc-film": "2026-12-29",
@@ -142,7 +144,7 @@
   "nyc-mix": "2026-01-01",
   "online-mix": "2026-01-01",
   "usa": "2026-01-01",
-  "online-film": "2026-01-01",
+  "online-film": "2027-01-05",
   "post": "2026-01-01"
  },
  "queue": [
@@ -1801,6 +1803,38 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-pair-0b.mp4",
    "caption": "You can only join one of each. Which three?\n\n1. Urban Legends Short Film Series: writers and filmmakers (Online)\n2. Allie Photo Collab: photographers and writers (Online)\n3. Roderick Goes To Work: animators and writers (Online)\n4. All The Ways She Might Love You: script collaborators (Philadelphia)\n5. Creating a poetry pamphlet: poetry contributors (Online)\n6. Weekly Comedy Sketch Group: writers and performers (Florida)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
    "status": "new"
+  },
+  {
+   "id": "2027-01-05-fake-0b",
+   "account": "nickbenakcasting",
+   "style": "fake",
+   "topic": "fake",
+   "title": "One of these is fake: An acoustic concert series in a bedroom / Film portraits of people who embody New York / A board game about mapping caves",
+   "ids": [
+    "09s6yz3g",
+    "74gya8wm"
+   ],
+   "slot": "2027-01-05T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-05-fake-0b.mp4",
+   "caption": "Two of these are real and need people. One we made up.\n\nThe real ones:\nBedroom Concert Series: film crew (Online)\nPortrait Documentary of NEW YORK: portrait subjects (New York)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
+   "status": "new"
+  },
+  {
+   "id": "2027-01-05-online-film-1b",
+   "account": "nickbenakcasting",
+   "style": "list",
+   "topic": "online-film",
+   "ids": [
+    "2llsc2p7",
+    "44izm58g",
+    "8vjf67ix",
+    "go5f9hxl",
+    "m59ctmih"
+   ],
+   "slot": "2027-01-05T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-05-online-film-1b.mp4",
+   "caption": "5 online film projects open on Clubs right now:\n\n1. Monthly Screenwriting Challenge: writers (Online)\n2. Theater Monologue Series: writers, actors (Online)\n3. Screenplay Table Read Series: writers, actors (Online)\n4. Weekly Comedy Sketch Series: writers, filmmakers, actors (Online)\n5. Short Film About Chance Meetings: writers, camera operator, actors (Online)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#filmmakers #screenwriter #indiefilm #shortfilm",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1983,7 +2017,8 @@
   "5778259": "2027-01-03",
   "4746670": "2027-01-03",
   "16703294": "2027-01-03",
-  "4823370": "2027-01-03"
+  "4823370": "2027-01-03",
+  "8089248": "2027-01-05"
  },
  "low": "2026-12-30",
  "fived": {
@@ -2001,10 +2036,10 @@
   "c7mgo2wm": "2027-01-04",
   "sg0y4u6q": "2027-01-04",
   "qol9nkbj": "2027-01-04",
-  "09s6yz3g": "2026-01-01",
+  "09s6yz3g": "2027-01-05",
   "40c6ivkr": "2026-01-01",
   "z0yup15i": "2027-01-03",
-  "74gya8wm": "2026-01-01",
+  "74gya8wm": "2027-01-05",
   "fpxabocj": "2027-01-03",
   "84ndt0dm": "2026-01-01",
   "fgtiblme": "2027-01-01",
@@ -2036,7 +2071,10 @@
   "A silent film about replacing a local runner",
   "A mixtape of movie scenes remixed with new music",
   "A film about imagining ways to say I love you",
-  "A radio play told through lost item announcements"
+  "A radio play told through lost item announcements",
+  "An acoustic concert series in a bedroom",
+  "Film portraits of people who embody New York",
+  "A board game about mapping caves"
  ],
  "chatted": [
   "Mockumentary About Morning Routines",
