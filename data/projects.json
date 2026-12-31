@@ -1,5 +1,5 @@
 {
-"read": "2026-12-31T06:20",
+"read": "2026-12-31T13:08",
 "rows": [
 {
 "id": "2f9mclxc",
@@ -86,14 +86,13 @@
 "place": "Anywhere",
 "format": "Online",
 "tags": [
-"challenge",
 "genres",
 "screenwriting",
 "storytelling",
 "writing"
 ],
 "posted": "2026-12-30",
-"about": "Join me to create a screenplay each month, exploring different genres and themes. Perfect for writers who love a good storytelling challenge.",
+"about": "Join me to create a screenplay or simply building a writing routine each month, exploring different genres, themes and ideas. Perfect for writers who love a good storytelling challenge or absolute beginners who are interested in writing more.",
 "cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7ccda574-647c-4795-9b56-a9c917db161f/5a4be9c3-c43d-4fbc-a90d-76b85efb3985.jpg?width=1200&resize=contain&quality=75"
 },
 {
