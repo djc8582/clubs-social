@@ -1,0 +1,27 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:N;src:url(nsd.woff2);font-weight:100 900;font-stretch:62.5% 100%}
+@font-face{font-family:A;src:url(archivo-latin-standard-normal.woff2);font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0b;color:#fff;position:relative}
+.a{position:absolute}.c{inset:0;overflow:hidden}.ph{inset:0;background-size:cover;will-change:transform}
+.sh{inset:0;background:linear-gradient(180deg,rgba(6,7,8,.72) 0%,rgba(6,7,8,.28) 17%,rgba(6,7,8,0) 30%,rgba(6,7,8,0) 40%,rgba(6,7,8,.66) 60%,rgba(6,7,8,.9) 78%,rgba(6,7,8,.94) 100%)}
+.h{left:66px;font-family:N;font-weight:600;font-stretch:87%;letter-spacing:-.035em;white-space:nowrap}.h div{width:max-content}
+.m{left:70px;top:1330px;display:flex;align-items:center;gap:26px;font:650 42px/1 A;white-space:nowrap}.m b{background:#fff;color:#0b0b0b;font-weight:700;padding:20px 28px 21px;border-radius:99px}
+#bar{left:70px;top:232px;width:850px;display:flex;gap:12px}#bar i{flex:1;height:7px;border-radius:9px;background:rgba(255,255,255,.34);overflow:hidden;display:block}#bar u{display:block;height:100%;background:#fff;transform-origin:0 0}
+#lb{left:70px;top:264px;font:700 41px/1 A;letter-spacing:-.01em;white-space:nowrap}
+#e{inset:0;background:#0e0f10}#e .t{left:66px;top:352px;font-family:N;font-weight:600;font-stretch:87%;letter-spacing:-.035em;font-size:118px;line-height:112px}
+#e .r{left:70px;width:884px;height:124px}.r img,.r .p{position:absolute;left:0;top:0;width:104px;height:104px;border-radius:16px;background-size:cover;background-position:50% 35%}
+.r .x{position:absolute;left:132px;top:10px;font:600 50px/52px N;font-stretch:87%;letter-spacing:-.02em;white-space:nowrap}.r .y{position:absolute;left:133px;top:66px;font:500 33px/1 A;color:rgba(255,255,255,.72);white-space:nowrap}
+#f{left:70px;top:1318px;width:884px;display:flex;align-items:center;justify-content:space-between}#f img{height:62px}#f span{font:650 37px/1 A}
+</style><body><div id=cs></div><div class=a id=e><div class="a t"></div><div id=rs></div><div class=a id=f><img src=wordmark.png><span>Search the title. It’s free.</span></div></div><div class=a id=bar></div><div class=a id=lb></div><script>
+const $=i=>document.getElementById(i),E=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),4),B=60/143.5547;let C=[],R=[],n,S=[],end;
+function init(d){n=d.items.length;$('lb').textContent=d.label;let t=0;d.items.forEach((x,i)=>{S.push(t);t+=(i?7:8)*B;const e=document.createElement('div');e.className='a c';e.innerHTML='<div class="a ph"></div><div class="a sh"></div><div class="a h"></div><div class="a m"><b></b><span></span></div>';
+ e.querySelector('.ph').style.cssText=`background-image:url(${x.photo});background-position:${x.pos||'50% 50%'};background-size:${x.size||'cover'};transform-origin:${x.org||'50% 40%'}`;const h=e.querySelector('.h');h.innerHTML=x.hook.map(k=>'<div></div>').join('');[...h.children].forEach((k,j)=>k.textContent=x.hook[j]);$('cs').append(e);
+ let s=150;const set=()=>{h.style.fontSize=s+'px';h.style.lineHeight=s*.95+'px'};set();while(Math.max(...[...h.children].map(k=>k.offsetWidth))>880){s--;set()}h.style.top=(1282-h.offsetHeight)+'px';
+ e.querySelector('b').textContent=x.need;e.querySelector('span').textContent=x.where;const m=e.querySelector('.m');let f=42;while(m.scrollWidth>880&&f>28){f--;m.style.fontSize=f+'px'}C.push(e);$('bar').insertAdjacentHTML('beforeend','<i><u></u></i>');
+ const r=document.createElement('div');r.className='a r';r.style.top=(620+i*132)+'px';r.innerHTML='<div class=p></div><div class=x></div><div class=y></div>';r.querySelector('.p').style.backgroundImage=`url(${x.photo})`;r.querySelector('.x').textContent=x.title;r.querySelector('.y').textContent=x.need+', '+x.where;$('rs').append(r);R.push(r);const q=r.querySelector('.x');let g=50;while(q.scrollWidth>740&&g>30){g--;q.style.fontSize=g+'px'}});
+ end=t;document.querySelector('#e .t').innerHTML=d.end.map(k=>`<div>${k}</div>`).join('');return end+10*B}
+function draw(t){let k=0;while(k<n-1&&t>=S[k+1]-1e-6)k++;const on=t>=end-1e-6;C.forEach((e,i)=>{const v=!on&&i==k;e.style.display=v?'':'none';if(!v)return;const u=t-S[i],hit=i?.13*(1-E(u/.42)):0,z=1.04+hit+u*.021;e.querySelector('.ph').style.transform=`scale(${z}) translate(${(i%2?1:-1)*u*3}px,0)`;
+ [...e.querySelector('.h').children].forEach((x,j)=>{const p=i?E((u-.03-j*.07)/.34):1;x.style.opacity=p;x.style.transform=`translateY(${40*(1-p)}px)`});const p=i?E((u-.3)/.35):1,m=e.querySelector('.m');m.style.opacity=p;m.style.transform=`translateY(${26*(1-p)}px)`});
+ [...$('bar').querySelectorAll('u')].forEach((u,i)=>{const a=S[i],b=i<n-1?S[i+1]:end;u.style.transform=`scaleX(${on?1:Math.min(1,Math.max(i?0:.06,(t-a)/(b-a)))})`});
+ $('e').style.display=on?'':'none';$('lb').style.display=on?'none':'';if(on){const u=t-end;R.forEach((r,i)=>{const p=E((u-.08-i*.09)/.35);r.style.opacity=p;r.style.transform=`translateY(${30*(1-p)}px)`});const p=E((u-.6)/.4);$('f').style.opacity=p}}
+</script>
