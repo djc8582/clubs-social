@@ -1,4 +1,4 @@
-# Short Film ‘Neo-York’ Seeks Screenwriters and Filmmakers
+# Short Film ‘Neo-York’ Seeks Actors and Filmmakers in Nashville
 
 ![1](slide_01.jpg)
 
@@ -18,11 +18,11 @@
 
 ## Caption
 
-Short film ‘Neo-York’ seeks screenwriters and filmmakers. Here’s how to apply.
+Short film ‘Neo-York’ seeks actors and filmmakers in the Nashville area. Here’s how to apply.
 
 
 
-The project is writing and producing a short film set in a futuristic New York City. The creator is seeking screenwriters and filmmakers excited about urban dystopias. Collaboration takes place online. Full details are on the project page.
+The project is writing and producing a short film set in a futuristic New York City. The creator is seeking actors and filmmakers in the Nashville area who are interested in government dystopias. It’s in person, in Belmont, Nashville. Full details are on the project page.
 
 
 
@@ -50,4 +50,4 @@ Photo: Anthony Quintano, CC BY 2.0, via Wikimedia Commons
 
 
 
-[short film, indie film, screenwriters, filmmakers, screenwriting, filmmaking, urban dystopia, dystopian fiction, futuristic new york, new york city, dystopia, film collaboration, remote collaboration, indie filmmakers, speculative fiction, film production, writers wanted, gen z creatives, find collaborators, clubs app]
+[short film, indie film, actors, filmmakers, nashville actors, nashville film, casting call, filmmaking, government dystopia, dystopian fiction, futuristic new york, new york city, dystopia, film collaboration, indie filmmakers, speculative fiction, film production, actors wanted, gen z creatives, find collaborators, clubs app]
