@@ -3,8 +3,8 @@
 import datetime as dt, json, os, random, re, subprocess, sys, urllib.request, zoneinfo
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import five, photos, pick, post, state, tg
-STYLES = ['five', 'dealer', 'list']                             # a new style joins the turn by being added here and in main()
+import five, formats, photos, pick, post, state, tg
+STYLES = ['five', 'fake', 'dealer', 'chat', 'list', 'pair']                             # a new style joins the turn by being added here and in main()
 NY = zoneinfo.ZoneInfo('America/New_York'); MEDIA = os.path.join(ROOT, 'media'); RAW = 'https://raw.githubusercontent.com/djc8582/clubs-social/'
 SLOTS = {'nickbenakcasting': [(12, 0), (18, 0)], 'clubs.create': [(13, 0), (20, 0)]}
 WORD = ['no', 'one', 'two', 'three', 'four', 'five']
@@ -95,12 +95,23 @@ def render(style, topic, items, out, day, s):
 def slot(acct, i, day): h, m = SLOTS[acct][i]; return dt.datetime(day.year, day.month, day.day, h, m, tzinfo=NY).astimezone(dt.timezone.utc).isoformat()
 
 
+def turn(day):
+    """The two styles of a day, noon first. Each comes round every few days and swaps between noon and 6 PM. data/styles.json can name them for one day."""
+    f = os.path.join(ROOT, 'data', 'styles.json'); own = json.load(open(f)) if os.path.exists(f) else {}; n = len(STYLES); o = 2 * day.toordinal(); two = [STYLES[(o + i) % n] for i in (0, 1)]
+    return own.get(day.isoformat()) or (two[::-1] if o // n % 2 else two)
+
+
 def main():
     os.makedirs(MEDIA, exist_ok=True); s = state.load(); now = dt.datetime.now(NY); a = sys.argv; day = dt.date.fromisoformat(a[a.index('--day') + 1]) if '--day' in a else (now + dt.timedelta(days=1)).date(); ds = day.isoformat()
     have = {(q['account'], q['slot']) for q in s['queue'] if q['status'] != 'dropped'}; notes = []
-    styles = [STYLES[(2 * day.toordinal() + i + 2) % len(STYLES)] for i in (0, 1)]; taken = {i for q in s['queue'] if q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day for i in q.get('ids', [])}; done = []
+    styles = turn(day); taken = {i for q in s['queue'] if q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day for i in q.get('ids', [])}; done = []
     for i, style in enumerate(styles):
         if ('nickbenakcasting', slot('nickbenakcasting', i, day)) in have: continue
+        if style in formats.STYLES:
+            try:
+                qid = next(k for k in ('%s-%s-%d%s' % (ds, style, i, z) for z in [''] + list('bcdefghijk')) if k not in {q['id'] for q in s['queue']}); r = formats.make(style, s, day, taken, os.path.join(MEDIA, qid + '.mp4')); taken |= set(r['ids']); s['used'].update({k: ds for k in r['ids']}); log('made', qid, style, r['title'])
+                s['queue'].append(dict(id=qid, account='nickbenakcasting', style=style, topic=style, title=r['title'], ids=r['ids'], slot=slot('nickbenakcasting', i, day), url=RAW + 'media/%s.mp4' % qid, caption=r['caption'], status='new')); continue
+            except (five.NoFive, post.NoWriter, subprocess.CalledProcessError, KeyError, TypeError, ValueError, AttributeError) as e: log('no', style, type(e).__name__, str(e)[:200]); style = 'list'
         if style == 'five':
             try:
                 qid = next(k for k in ('%s-five-%d%s' % (ds, i, z) for z in [''] + list('bcdefghijk')) if k not in {q['id'] for q in s['queue']}); its, la = five.make(s, day, taken, os.path.join(MEDIA, qid + '.mp4')); ids = sorted(x['id'] for x in its); five.note(s, its, la, day); taken |= set(ids); s['used'].update({k: ds for k in ids}); log('made', qid, style, la)

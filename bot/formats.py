@@ -14,12 +14,13 @@ Everything they say about the project is in its text: no added plot, place, date
 friend: a first name, lower case. need: who is wanted, 1 to 3 words. hook: the idea of the project in two parts of at most 24 characters. search: 3 searches of 2 to 4 words for one striking stock photo that shows the idea (no cameras, laptops, celebrities, children).
 Projects used lately, take another one: %s''' + DATA
 CHATCHECK = '''A made-up text chat about a real project will be shown in public. Compare it with what the owner wrote.
+That it is on an app called Clubs is a fact, so never count that as wrong.
 CHAT: %s
 PROJECT: %s
 JSON: {"true": true, "kind": true, "funny": 0, "why": ""}
 true: false when the chat claims something about the project that its text does not say. Exaggeration that is obviously a joke about the friends themselves is fine. kind: false when it could embarrass or annoy the owner. funny: 0-10, would a 22-year-old smile and keep reading (7: yes; 4: sounds like an ad or a parent).'''
 FAKE = '''A guessing game in a video: three creative projects, two are real, one is invented. Viewers have to find the invented one. It only works when all three sound equally unlikely.
-Choose the 4 projects from the list whose true idea sounds most made up, and write a line for each. Then invent 3 projects that sound exactly as likely: same length, same tone, just as specific, something people could really be making. Not sillier than the real ones, no puns, no famous people or brands, nothing sexual, cruel, religious or political, and nothing close to any project in the list.
+Choose the 4 projects from the list whose true idea sounds most made up, and write a line for each. Then invent 3 projects that sound exactly as likely: same length, same tone, just as specific, something people could really be making. Not sillier than the real ones, no puns, no words with a second meaning, no famous people or brands, nothing sexual, cruel, religious or political, and nothing close to any project in the list.
 JSON: {"real": [{"id": "", "hook": ["", ""], "need": ""}], "invented": [{"hook": ["", ""]}]}
 hook: one line in 2 parts of at most 25 characters each, plain words, says the idea and not who is wanted. For real ones only what the text really says: no added plot, place, number or date. need: who is wanted, 1 to 3 words. Curly apostrophes. No dashes, emojis, exclamation marks.
 Lines used lately, do something else: %s''' + DATA
@@ -36,7 +37,7 @@ def rows(s, day, skip): xs = {x['id']: x for x in five.pool(s, day, skip)}; retu
 def curly(v): return json.loads(json.dumps(v, ensure_ascii=False).replace("'", '’'))
 
 
-def item(x, p, **k): return dict(id=x['id'], hook=p['hook'], need=p['need'], where=pick.place(x), title=pick.title(x['title']), **k)
+def item(x, p, **k): return dict(id=x['id'], hook=p['hook'], need=p['need'][:1].upper() + p['need'][1:], where=pick.place(x), title=pick.title(x['title']), **k)
 
 
 def two(h, n=27): return isinstance(h, list) and len(h) == 2 and all(isinstance(k, str) and 2 <= len(k) <= n for k in h) and not re.search(r'[—–!#]', ' '.join(h))

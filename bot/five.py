@@ -35,7 +35,7 @@ def pool(s, day, skip):
     for x in json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']:
         if x['id'] in skip or not worth.score(x) or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not pick.place(x): continue
         u = s['used'].get(x['id']); f = s.get('fived', {}).get(x['id'])
-        if u and abs((day - dt.date.fromisoformat(u)).days) < 1 or f and abs((day - dt.date.fromisoformat(f)).days) < 10: continue
+        if u and abs((day - dt.date.fromisoformat(u)).days) < 1 or f and abs((day - dt.date.fromisoformat(f)).days) < 8: continue
         out.append(x)
     return sorted(out, key=lambda x: -worth.score(x))[:60]
 
