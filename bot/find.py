@@ -30,7 +30,8 @@ def gemini(prompt, models=None, wait=240):
     for m in (models or MODELS) if key and 'gemini' not in _dry else []:
         q = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/interactions', json.dumps(dict(model=m, input=prompt, tools=[{'type': 'google_search'}])).encode(), {'x-goog-api-key': key, 'Content-Type': 'application/json'})
         try: r = json.loads(urllib.request.urlopen(q, timeout=wait).read())
-        except urllib.error.HTTPError as e: e_ = 'Gemini %s %d %s' % (m, e.code, e.read()[:500].decode('utf8', 'replace').replace(key, '***').replace('\n', ' ')); print(e_); err += e_
+        except urllib.error.HTTPError as e:
+            e_ = 'Gemini %s %d %s' % (m, e.code, e.read()[:500].decode('utf8', 'replace').replace(key, '***').replace('\n', ' ')); print(e_); err += e_
             if e.code in (402, 429) and 'credit' in e_: _dry.add('gemini'); open('/tmp/dry', 'a').write('GEMINI_API_KEY\n'); break
             continue
         except OSError as e: err = type(e).__name__; continue
