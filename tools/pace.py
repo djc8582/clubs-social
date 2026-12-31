@@ -3,7 +3,7 @@ import sys, datetime as dt; sys.path.insert(0, 'bot'); import ig
 A = 'clubs.create'; P = lambda t: dt.datetime.strptime(t, '%Y-%m-%dT%H:%M:%S%z'); now = dt.datetime.now(dt.timezone.utc)
 med = [m for m in ig.call(A, ig.me(A)['user_id'] + '/media?fields=id,caption,media_type,timestamp,like_count,comments_count&limit=40')['data'] if m['media_type'] == 'CAROUSEL_ALBUM']
 age = (now - P(med[0]['timestamp'])).total_seconds() / 60; print('PACE age', round(age), 'min')
-for m in med:
+for m in med[:16]:
     c, after = [], ''
     for _ in range(30):
         g = ig.call(A, m['id'] + '/comments?fields=timestamp,username&limit=50' + after); c += g.get('data', []); after = ((g.get('paging') or {}).get('cursors') or {}).get('after')
