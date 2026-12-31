@@ -18,9 +18,9 @@
   "kmkg11ra": "2027-01-05",
   "orzzyrth": "2026-12-30",
   "qpesazsh": "2026-12-30",
-  "09s6yz3g": "2027-01-03",
+  "09s6yz3g": "2027-01-04",
   "a1xu2fav": "2026-12-30",
-  "c7mgo2wm": "2026-12-30",
+  "c7mgo2wm": "2027-01-04",
   "o7p9i3by": "2026-12-30",
   "u9kpt9qw": "2026-12-30",
   "0zylrnm7": "2026-01-01",
@@ -40,9 +40,9 @@
   "ymzbknle": "2026-12-30",
   "asbtzb8n": "2027-01-01",
   "ccm8dbyg": "2027-01-01",
-  "ie8fehf6": "2026-12-31",
-  "qol9nkbj": "2026-12-31",
-  "sg0y4u6q": "2026-01-01",
+  "ie8fehf6": "2027-01-04",
+  "qol9nkbj": "2027-01-04",
+  "sg0y4u6q": "2027-01-04",
   "40c6ivkr": "2027-01-03",
   "84ndt0dm": "2027-01-03",
   "fg4xkt8r": "2026-01-01",
@@ -1649,6 +1649,24 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-02-five-1.mp4",
    "caption": "5 creative mashups you can join\n\n1. A Somatic-Poetry Jam Session: anyone curious (Berlin)\n2. Music Artist in search of 3D CGI Artists: 3D artists (Online)\n3. Abstract Sound & Color Film: filmmakers and musicians (Online)\n4. Rock/Techno Band: musicians and singers (New York)\n5. Absurd Comedy Short Film: creative collaborators (London)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
    "status": "new"
+  },
+  {
+   "id": "2027-01-04-five-0",
+   "account": "nickbenakcasting",
+   "style": "five",
+   "topic": "five",
+   "title": "5 shoots you could be in",
+   "ids": [
+    "09s6yz3g",
+    "c7mgo2wm",
+    "ie8fehf6",
+    "qol9nkbj",
+    "sg0y4u6q"
+   ],
+   "slot": "2027-01-04T17:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-04-five-0.mp4",
+   "caption": "5 shoots you could be in\n\n1. Let’s make a movie: actors and crew (Los Angeles)\n2. Vintage Inspired Photoshoots: models and crew (Brooklyn)\n3. Urban Myth Short Film: writer and cast (San Francisco)\n4. Dreamfear Video Project: onscreen volunteers (New York)\n5. Portrait Documentary of NEW YORK: portrait subjects (New York)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1801,7 +1819,12 @@
   "6940467": "2027-01-02",
   "38785786": "2027-01-02",
   "33418890": "2027-01-02",
-  "15756413": "2027-01-02"
+  "15756413": "2027-01-02",
+  "30699701": "2027-01-04",
+  "30078120": "2027-01-04",
+  "32930795": "2027-01-04",
+  "7005046": "2027-01-04",
+  "1182826": "2027-01-04"
  },
  "low": "2026-12-30",
  "fived": {
@@ -1814,10 +1837,16 @@
   "hwaprj9y": "2027-01-02",
   "iwj13rfg": "2027-01-02",
   "s77zhpku": "2027-01-02",
-  "kyn8ky50": "2027-01-02"
+  "kyn8ky50": "2027-01-02",
+  "ie8fehf6": "2027-01-04",
+  "c7mgo2wm": "2027-01-04",
+  "sg0y4u6q": "2027-01-04",
+  "qol9nkbj": "2027-01-04",
+  "09s6yz3g": "2027-01-04"
  },
  "labels": [
   "5 offbeat films you can join",
-  "5 creative mashups you can join"
+  "5 creative mashups you can join",
+  "5 shoots you could be in"
  ]
 }
