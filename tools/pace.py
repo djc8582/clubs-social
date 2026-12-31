@@ -14,3 +14,4 @@ for m in med[:16]:
     except ig.IG: i = {}
     print('PACE', m['timestamp'][:16], 'then', sum(x <= age for x in d), '3h', sum(x <= 180 for x in d), 'total', len(d), i, (m.get('caption') or '')[:55].replace('\n', ' '))
 
+# checked again Dec 31, 4:41 PM
