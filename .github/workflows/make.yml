@@ -34,6 +34,9 @@ jobs:
       - name: Take out queued posts whose projects closed or have passed
         run: python3 -u bot/sweep.py
       - name: Make the reels
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           export CHROME=$(which google-chrome); days=""
           if [ "$GITHUB_EVENT_NAME" = push ]; then days=$(grep -E '^20[0-9]{2}-[0-9]{2}-[0-9]{2}$' data/make.request || true); fi; days="$days $(cat /tmp/days 2>/dev/null)"      # dates in the file: those days, else tomorrow
