@@ -80,7 +80,12 @@ def fake(s, day, skip, out, tmp):
 
 
 def pair(s, day, skip, out, tmp):
-    its, la = five.gather(s, day, skip, tmp, 6); film('pair', dict(items=its), out, tmp)
+    its, la = five.gather(s, day, skip, tmp, 6)
+    for x in its:                                                            # where the face or the main thing is, so the crop keeps it clear of the words
+        try: x['y'] = max(0, min(100, five.stock.cover.num(five.stock.cover.see(os.path.join(five.LIST, x['photo']), 'Where is the middle of the main face in this photo (or of the main object when there is no face), from top to bottom? 0 is the top edge, 100 the bottom edge. JSON: {"y": 0}')['y'])))
+        except (post.NoWriter, KeyError, TypeError): pass
+        print('subject at', x.get('y'), x['title'])
+    film('pair', dict(items=its), out, tmp)
     return dict(ids=sorted(x['id'] for x in its), title='This or that: ' + la[2:], items=its, label=la, caption='You can only join one of each. Which three?\n\n' + five.caption(its, la).split('\n\n', 1)[1])
 
 

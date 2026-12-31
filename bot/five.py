@@ -48,7 +48,7 @@ def fits(p):
     return isinstance(h, list) and 2 <= len(h) <= 3 and all(isinstance(k, str) and 2 <= len(k) <= 27 for k in h) and 2 <= len(str(p.get('need') or '')) <= 26 and isinstance(p.get('search'), list) and not re.search(r'[—–!#?]|looking for|join us', ' '.join(h) + p['need'], re.I)
 
 
-def plan(s, day, skip):
+def plan(s, day, skip, need=5):
     """-> (label, [(project, words)]) with at least five lines that hold up"""
     xs = {x['id']: x for x in pool(s, day, skip)}; old = s.get('labels', [])[-8:]; print('to choose from', len(xs))
     if len(xs) < 12: raise NoFive('only %d projects' % len(xs))
@@ -62,7 +62,7 @@ def plan(s, day, skip):
         c = post.ask([{'role': 'user', 'content': CHECK % (la, '\n'.join(json.dumps(dict(id=p['id'], line=' '.join(p['hook']), need=p['need'], title=xs[p['id']]['title'], text=text(xs[p['id']])), ensure_ascii=False) for p in ps))}]); good = {a.get('id') for a in c.get('answers', []) if a.get('true') is True}
         for a in c.get('answers', []): a.get('true') is True or print('not true:', a)
         ps = [p for p in ps if p['id'] in good]; print(la, len(ps))
-        if len(ps) >= 5: return la, [(xs[p['id']], p) for p in ps]
+        if len(ps) >= need: return la, [(xs[p['id']], p) for p in ps]
     raise NoFive('no five that hold up')
 
 
@@ -99,7 +99,7 @@ def photos(p, used, tmp):
 
 def gather(s, day, skip, tmp, many=5):
     """-> (items, label): projects with a line and a photo each. Nothing is remembered here: note() does that."""
-    os.makedirs(tmp, exist_ok=True); la, ps = plan(s, day, skip); used = set(s.get('photos', {}))
+    os.makedirs(tmp, exist_ok=True); la, ps = plan(s, day, skip, 5 if many < 6 else many + 1); used = set(s.get('photos', {}))
     with cf.ThreadPoolExecutor(4) as ex: got = list(ex.map(lambda k: photos(k[1], used, tmp), ps))
     good = [(sc, -i, x, p, ns) for i, ((x, p), (ns, sc)) in enumerate(zip(ps, got)) if ns]; its = []            # the five whose photos say it best; the strongest of them opens, earlier ideas win a tie
     for sc, i, x, p, ns in sorted(good, key=lambda g: g[:2], reverse=True):
