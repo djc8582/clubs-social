@@ -113,6 +113,14 @@
 "want": 8,
 "why": "Writers and improvisers can co-write a short script in one day."
 },
+"1ltn2guk": {
+"h": "24875371d578",
+"kind": "project",
+"ok": false,
+"room": 7,
+"want": 6,
+"why": "Several filmmaking roles are open, but the surreal premise is unspecified."
+},
 "1nsc5yqk": {
 "h": "cb081266c798",
 "kind": "project",
@@ -176,6 +184,14 @@
 "room": 0,
 "want": 5,
 "why": "The relationship anthology has a premise but lists no openings."
+},
+"2f9mclxc": {
+"h": "6add4a8e41a5",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 5,
+"why": "Weekly brainstorming for filmmakers and writers, without a defined production."
 },
 "2fnghw8u": {
 "h": "29720d1e40f9",
@@ -795,6 +811,14 @@
 "want": 4,
 "why": "Writer seeks a director to bring the idea for a script."
 },
+"cv69z0nb": {
+"h": "c20ca0a80db2",
+"kind": "social",
+"ok": false,
+"room": 9,
+"want": 5,
+"why": "Poetry readers and writers gather without a shared project."
+},
 "cwj7v5rx": {
 "h": "d0d952ab4da1",
 "kind": "project",
@@ -965,6 +989,16 @@
 "want": 4,
 "why": "Seeks a cinematographer for a narrative film with no premise given."
 },
+"ew8at0w2": {
+"h": "6293b4d1b6e2",
+"kind": "project",
+"ok": true,
+"once": true,
+"room": 8,
+"until": null,
+"want": 7,
+"why": "Beginners can turn movement into a shared poem in one session."
+},
 "fclmgyop": {
 "h": "e16cfccc1542",
 "kind": "person",
@@ -1028,6 +1062,16 @@
 "room": 0,
 "want": 2,
 "why": "Shares finished pool photos without inviting collaborators."
+},
+"go5f9hxl": {
+"h": "e3225f198657",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 9,
+"until": null,
+"want": 8,
+"why": "Actors and writers create original monologues for an online showcase."
 },
 "gvuczsk4": {
 "h": "7845617b030b",
@@ -1365,6 +1409,16 @@
 "want": 1,
 "why": "No creative idea or role is described."
 },
+"lsx67bfs": {
+"h": "a2d1f6099edd",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 7,
+"until": null,
+"want": 7,
+"why": "Photographers can shoot live shows and curate a series together."
+},
 "lxk9oeoa": {
 "h": "f10a5ac77367",
 "kind": "social",
@@ -1380,6 +1434,16 @@
 "room": 9,
 "want": 5,
 "why": "Open jam makes music together but offers little artistic direction."
+},
+"m59ctmih": {
+"h": "8c7422d51017",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 9,
+"until": null,
+"want": 7,
+"why": "Writers tackle a screenplay each month across changing genres."
 },
 "mm1hidpq": {
 "h": "390417d123de",
@@ -1726,14 +1790,14 @@
 "why": "Playful photo shoot casts dancers doing everything but dancing."
 },
 "s71iyad3": {
-"h": "59598d42070f",
+"h": "4c265dccfe1e",
 "kind": "project",
 "ok": true,
 "once": false,
-"room": 7,
+"room": 8,
 "until": null,
 "want": 8,
-"why": "Futuristic New York gives screenwriters and filmmakers a clear setting to explore."
+"why": "Nashville actors and filmmakers can build a futuristic New York dystopia."
 },
 "s77zhpku": {
 "h": "15e5150fe6ce",

@@ -1,6 +1,117 @@
 {
-"read": "2026-12-30T06:05",
+"read": "2026-12-31T06:20",
 "rows": [
+{
+"id": "2f9mclxc",
+"title": "Weekly Film Idea Exchange",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"developing",
+"film",
+"filmmakers",
+"idea exchange",
+"screenwriters",
+"weekly"
+],
+"posted": "2026-12-31",
+"about": "Swap and develop film ideas with a unique theme each week. Perfect for screenwriters and filmmakers eager to push boundaries together.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5553a860-6b0f-4970-af02-19b9204d60db/c56af790-a984-4118-9e89-3f03cb1c9bc7.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "lsx67bfs",
+"title": "Concert photo series",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"concert",
+"curation",
+"music",
+"photo series",
+"photographer"
+],
+"posted": "2026-12-31",
+"about": "Join a team to capture and curate a series of concert photos. Perfect for photographers who love music and want to collaborate.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/71c16c93-be15-44cc-bceb-2dce0151e9b9/5a0eeac9-65bd-448e-be2d-001076a471a8.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "cv69z0nb",
+"title": "Poetry Club (reading & writing)",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"club",
+"poetry",
+"reading",
+"writing"
+],
+"posted": "2026-12-30",
+"about": "we read alone, we read to each other;\nwe write together, we write apart;\nwe feel the words, we fill the pages;",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/70f8de97-2437-4e6c-a835-9ef8a4d5e21d/0aaec044-5cfa-41a2-971c-b2e33083448d.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "ew8at0w2",
+"title": "A Somatic-Poetry Jam Session",
+"place": "Berlin, Germany",
+"format": "Hybrid",
+"tags": [
+"jam session",
+"poetry",
+"somatic movement",
+"writing"
+],
+"posted": "2026-12-30",
+"about": "One jam crafting a poetry piece through and from somatic movement prologue. No experience needed, guidance provided through cues and traces. For the willing and curious.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/70f8de97-2437-4e6c-a835-9ef8a4d5e21d/d70b8b1a-5d50-46b0-b9bf-48563e7c2ea1.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "go5f9hxl",
+"title": "Theater Monologue Series",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"actor",
+"monologue",
+"showcase",
+"theater",
+"writer"
+],
+"posted": "2026-12-30",
+"about": "Creating a series of monologues for an online theater showcase. Looking for actors and writers to bring unique voices to life.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2def7493-19a1-447f-990a-fea075489eb8/a1979fb2-fbfe-4682-a1b5-6537792153eb.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "m59ctmih",
+"title": "Monthly Screenwriting Challenge",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"challenge",
+"genres",
+"screenwriting",
+"storytelling",
+"writing"
+],
+"posted": "2026-12-30",
+"about": "Join me to create a screenplay each month, exploring different genres and themes. Perfect for writers who love a good storytelling challenge.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7ccda574-647c-4795-9b56-a9c917db161f/5a4be9c3-c43d-4fbc-a90d-76b85efb3985.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "1ltn2guk",
+"title": "Helena",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"direction",
+"editing",
+"screenwriting",
+"shooting",
+"short film"
+],
+"posted": "2026-12-30",
+"about": "Crafting a short film with a surreal twist, blending screenwriting and direction. Join me as we script, shoot, and edit a unique vision.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/fabeccf4-7b41-431e-b65e-5b741d356d96/679d47d4-28ed-4ec9-8ca5-6d9fc310f723.jpg?width=1200&resize=contain&quality=75"
+},
 {
 "id": "21n6wmk6",
 "title": "FILM CINEMATOGRAPHER",
@@ -93,18 +204,19 @@
 {
 "id": "s71iyad3",
 "title": "Short Film: Neo-York",
-"place": "Anywhere",
-"format": "Online",
+"place": "Belmont, Nashville",
+"format": "In person",
 "tags": [
+"actors",
 "dystopia",
-"filmmaker",
-"screenwriter",
+"filmmakers",
+"producing",
 "short film",
-"urban"
+"writing"
 ],
 "posted": "2026-12-29",
-"about": "Writing and producing a short film set in a futuristic New York City. Seeking screenwriters and filmmakers excited about urban dystopias.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/46c32f01-afc7-4e6e-8851-377583dbabbf/a770ef62-bf0c-4daf-970d-f8b80479025f.jpg?width=1200&resize=contain&quality=75"
+"about": "Writing and producing a short film set in a futuristic New York City. Seeking actors and filmmakers in the Nashville area interested in government dystopias.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/46c32f01-afc7-4e6e-8851-377583dbabbf/74d33931-d9a5-4f9b-a086-cdbdf0d02ee6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "knf379rk",
@@ -303,7 +415,7 @@
 ],
 "posted": "2026-12-23",
 "about": "Spend a day capturing photos based on a surprise theme we reveal in the morning. Share the results by evening for a mini exhibition.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/3ced75e1-90c9-44ee-88af-3ad205e2b51d/31fff711-afad-4e67-ab53-ddd441e6c13c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "8vjf67ix",
@@ -337,7 +449,7 @@
 ],
 "posted": "2026-12-22",
 "about": "Craft, film, and perform original comedy sketches weekly. Ideal for writers and performers who love satire and silliness.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/81f576bb-1cb2-42be-a4cb-01955e895275/761cb529-c812-4f2c-8ce9-20df15ba8177.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nsuevjgf",
@@ -352,7 +464,7 @@
 ],
 "posted": "2026-12-22",
 "about": "Developing innovative tech solutions for environmental challenges. Ideal for tech enthusiasts passionate about green innovation.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/017e2687-d7cd-471b-a744-fe559e1c1182/c5096e14-c60d-41ab-b16a-bec148fd836c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "v79nes7p",
@@ -362,7 +474,7 @@
 "tags": [],
 "posted": "2026-12-21",
 "about": "test post",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/3b42f0ab-ff02-4d60-9ae3-61603962a4bd/7163e94a-56c1-4878-a80a-944161c95436.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "bv7eso50",
@@ -378,7 +490,7 @@
 ],
 "posted": "2026-12-21",
 "about": "We're compiling a digital photo zine featuring street fashion inspired by personal travel stories. Join us for photography, writing, and editing.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b8d6320f-f826-445a-80a1-9ad9e7d95e37/71ade65c-2381-418e-bd59-2c2ac4f3cf30.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "sdukhbrn",
@@ -394,7 +506,7 @@
 ],
 "posted": "2026-12-19",
 "about": "Let's co-create a short film and explore twists in narratives. Perfect for actors and filmmakers wanting an engaging, flexible project.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/60e9b273-da6b-427f-86c0-763e4cc5c4bf/82a76b4e-fe75-4d8c-b26e-bcdb1c4282a3.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nphi6hf6",
@@ -410,7 +522,7 @@
 ],
 "posted": "2026-12-19",
 "about": "I am a secondary school Drama teacher who also has a passion for acting. I’ve been in many stage projects however I am looking at getting into film. My socials on all platforms are ryanenglish43.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e567ca6f-539c-4353-bbf6-11b16197b889/51fb2363-fb55-4492-a994-f51b2f64bf65.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0nl5qa0y",
@@ -428,7 +540,7 @@
 ],
 "posted": "2026-12-17",
 "about": "Hii! I recently took an acting course at the Barrow Group, and am interested in acting in indie/student films to help build up my experience! I am also into music and sing/play instruments - which is another avenue of interest to explore for me. Please DM If interested !",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/0460cc63-cae0-471c-8065-34d1938f5525/30ce8431-7195-49b1-97ea-769b591d83c3.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "aemsq7cy",
@@ -444,7 +556,7 @@
 ],
 "posted": "2026-12-17",
 "about": "Tackle a UX challenge for two weeks, aiming to create an innovative product prototype. Ideal for designers and coders passionate about UX.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2b668efd-adc5-4544-9263-3a5be0fa9d19/b783a83e-995a-402b-85fa-995ff6b59f8c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "kqxwmkjm",
@@ -458,7 +570,7 @@
 ],
 "posted": "2026-12-16",
 "about": "Let's do a one-day photo challenge using pomegranates as the main subject. All photography enthusiasts encouraged to join.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/19933d4c-1d39-449c-b856-85fc8b109e99/bb05b3f8-a8a9-4def-8045-68f46e5499dc.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0ftwc51x",
@@ -477,7 +589,7 @@
 ],
 "posted": "2026-12-16",
 "about": "CASTING & CREATIVE COLLABORATORS WANTED — NYC\nI’m an independent singer-songwriter currently producing a cinematic music video for one of my original songs, “UNEXPECTED ROADS,” and I’m looking to connect with talented creatives based in New York City who would love to collaborate on an exciting independent project.\nTHE CONCEPT\nA cinematic NYC night, unexpected encounters, spontaneity, romance and adventure. Think high-fashion editorial, 90s supermodel aesthetics, James Bond-inspired glamour and iconic New York nightlife.\nCURRENTLY LOOKING FOR:\n* Film director / videographer\n* Cinematographer / camera operator\n* Video editor\n* Fashion stylist / wardrobe stylist\n* Creative producers and production assistants\n* Makeup artists and hairstylists\nWHAT I’M LOOKING FOR:\nCreative individuals with a strong visual eye, a passion for fashion, film and music, and an interest in creating something beau",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/35044bde-cd41-481e-b9f3-dff1790c1a75/fdcbcc07-4096-4f67-a1b3-4500407d31c1.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "zc64bz8q",
@@ -493,7 +605,7 @@
 ],
 "posted": "2026-12-16",
 "about": "Join a weekend group to explore urban spots and swap video footage. We'll compile clips into a cohesive short film. Open to all with a camera.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/8dda7249-6b81-4c1c-9633-3a12bc7939af/8cc252d9-0a37-4ecb-904d-23991f9a307e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ke7qtar1",
@@ -510,7 +622,7 @@
 ],
 "posted": "2026-12-16",
 "about": "I'm working on ALA, my debut indie short film. It's in post-production and about to hit festivals in February, and I'm looking for someone to run our Instagram and TikTok.\nThe film weaves together two timelines: a night at a club and childhood memories.\nThe idea: show what goes on behind the scenes, cut short videos from our footage, share festival news and build a small community around the film and its main themes. You'd have a lot of creative freedom.\nYou'd be perfect if you:\n• already make content for IG or TikTok or run any promo for indie movies before \n• can edit short videos for social media\n• love film and want to be part of an indie project from the start ✨\nIt's remote and flexible. It's low-budget as the production is independent",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9ef266a7-7f18-4c3b-9242-90b9e833723b/f0ca8535-4a89-4515-a5ea-d545efb8f204.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "i1jg6vh1",
@@ -527,7 +639,7 @@
 ],
 "posted": "2026-12-15",
 "about": "Hey everyone! You put hours of work into your shoots, events, and projects, and by the end of the day, you realize you didn’t get a single photo or clip of the actual process.\nThat’s where I come in. I’m currently building out my behind-the-scenes portfolio here on Clubs and am offering free BTS photo & video coverage for a few upcoming projects.\nWhat you get: Raw, authentic clips for your Reels/TikToks, candid shots of you in your element, and zero extra stress on set.\nWhat I get: Great material for my reel and the chance to connect with cool creators in this club.\nGot a shoot, gig, or session coming up? DM me your dates!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/109b244f-3cd4-46da-831a-f6b661a7a44c/426302da-666a-42c0-9e76-a2aad45ee639.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "rmqko5pb",
@@ -543,7 +655,7 @@
 ],
 "posted": "2026-12-15",
 "about": "Join us for a monthly challenge where we produce short films in just 48 hours. Open to filmmakers and enthusiasts.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d98df0bd-f595-41ba-b886-332961590453/c8c0ba16-cc22-45f9-af8a-a84c6458883f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "s71imfek",
@@ -558,7 +670,7 @@
 ],
 "posted": "2026-12-15",
 "about": "This a project where you can be part of photo shoot where dance performers are doing all kinds activities other than dancing.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5470bfb2-bd5b-4385-8637-0730bd89988b/88b893a3-79d0-45fe-93f0-7e5cd1ba366e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "6c634b90",
@@ -574,7 +686,7 @@
 ],
 "posted": "2026-12-15",
 "about": "Crafting a stylistic stop-motion short in black and white, exploring a compelling story arc. Collaborate on storytelling and animation.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/56ba111d-4ac2-4ad4-b13a-52e435a3eef3/5b0f2fea-879e-4795-a44a-9953e73c8213.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "dh97hgpx",
@@ -589,7 +701,7 @@
 ],
 "posted": "2026-12-14",
 "about": "Write a collection of short stories inspired by unique travel experiences. Seeking writers who love exploring new cultures.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d3f4e6a3-b8b8-4718-9f6c-d61939420207/8345213b-a5ef-457a-bcda-b04f2f1b5f6e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "hcffn307",
@@ -603,7 +715,7 @@
 ],
 "posted": "2026-12-14",
 "about": "Spend a day with us creating shareable content pieces. Perfect for content creators and designers wanting a quick project.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5b5e5d91-759a-415e-9784-7ab89b0005e6/338a9cb8-f80c-42d5-8438-e63a41df5457.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "v7tz7wzv",
@@ -619,7 +731,7 @@
 ],
 "posted": "2026-12-13",
 "about": "Creating a series of comedic sketches inspired by athletic mishaps. Looking for writers and comedians to brainstorm and write with.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/388047ce-b20e-4a92-a207-b40a0344da41/8d23c79b-6f9f-423a-a1e0-797114c46f92.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "vvxs2c1m",
@@ -633,7 +745,7 @@
 ],
 "posted": "2026-12-12",
 "about": "Let's build a themed photo album shared by photographers from different backgrounds. Open to anyone with a camera and a story to tell.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e40f6571-6125-44dc-b039-23e16ecbee45/6144f600-5cfa-40be-a4d8-7fbc00c83f6b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "8yrt6c7e",
@@ -648,7 +760,7 @@
 ],
 "posted": "2026-12-10",
 "about": "Let's explore local streets and take spontaneous photos together, exchanging photography tips and stories. Ideal for those who love socializing and snapping pics.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a2110f20-9b47-4956-a780-df430e811fda/6f16621f-666c-458b-ab7c-a2ec8f012db1.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "jn070lu1",
@@ -662,7 +774,7 @@
 ],
 "posted": "2026-12-09",
 "about": "A featured film.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/869b9414-f632-4d37-8efc-ad6049656743/16883808-3d5c-453e-a7ee-9fbf9fa6edc6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "tebmrmib",
@@ -678,7 +790,7 @@
 ],
 "posted": "2026-12-09",
 "about": "Spend a weekend capturing and sharing hidden gems in your local area. Ideal for anyone who loves photography and discovering new spots.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5ce4f794-329e-4d5a-b85c-1c9f33bf5023/7c05955a-4662-4d5e-8fff-e8259a5a875b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ck8pkxbf",
@@ -694,7 +806,7 @@
 ],
 "posted": "2026-12-07",
 "about": "ISO Artists that need album art - I’m looking to build my portfolio so the first two to respond will get free photos from my catalogue or shots I can do without significant travel. Check out  or  for to get a feel for my style - I have a huge unpublished catalogue.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a0d30b46-e856-48c7-9eeb-d6845cf6d21d/0458a08d-948b-4c19-a0e5-7ac652b88270.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "h72s539a",
@@ -708,7 +820,7 @@
 ],
 "posted": "2026-12-07",
 "about": "Any Dubai street photos from 2026",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/41af265b-534b-4de0-bf31-fba1e8a46e7a/9a42f222-138e-4328-8885-b39f792572b6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "cswab2dt",
@@ -722,7 +834,7 @@
 ],
 "posted": "2026-12-07",
 "about": "Share your vision!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/8a955f68-4fd1-4ab4-aac6-f697e1e96e60/9ab06f9b-8d89-4f64-b566-5750218c6d6f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "kg7f1ktu",
@@ -738,7 +850,7 @@
 ],
 "posted": "2026-12-07",
 "about": "Creating a short film based on a mysterious late-night encounter. Seeking actors and crew to bring the script to life.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/08df90e9-1391-4a0e-bdcf-c38f46315018/917b1384-e364-451e-a344-c1f6d452bdf9.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "hd507psf",
@@ -753,7 +865,7 @@
 ],
 "posted": "2026-12-07",
 "about": "Learn how to write a pop/country song, or if you’re already a writer, come collaborate with me!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/09333a81-5022-4771-81db-2b8644549660/5828fa89-066c-4814-acff-2eef411820aa.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "su69d0x9",
@@ -772,7 +884,7 @@
 ],
 "posted": "2026-12-06",
 "about": "I'm a vocalist and music journalist building a new NYC band that can play any genre: soul, R&B, rock, pop, jazz, country. I'm auditioning drums, bass, keys, and guitar. Multi-instrumentalists very welcome. If you love switching styles and want to rehearse regularly, join and share a clip of your playing. Collaborative, committed, and growth-minded creatives only.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/6ce943e7-5a53-4760-8c43-2dcc4c1521f0/d1e17e04-c648-48eb-b46a-8e84fe75d0e5.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "6ncn5eub",
@@ -1111,7 +1223,7 @@
 ],
 "posted": "2026-12-03",
 "about": "Emerging filmmaker eager to film more projects.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e2a7a06f-b95f-4745-ae34-65e3b44cd67f/b618ac3c-5501-4775-b5c7-45409e77ee3d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "orzzyrth",
@@ -1126,7 +1238,7 @@
 ],
 "posted": "2026-12-03",
 "about": "Looking for a volunteer to score my thesis short film",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e2a7a06f-b95f-4745-ae34-65e3b44cd67f/2387dacf-6c9d-47dd-b925-61fbed948eb6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "7fkdikdb",
@@ -1141,7 +1253,7 @@
 ],
 "posted": "2026-12-03",
 "about": "Are you making a short film soon? BTS is always a great idea and videos are even better. Let me shoot it for… freee",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e2a7a06f-b95f-4745-ae34-65e3b44cd67f/5f2c6c44-c445-4b1f-b80e-ea4620d831db.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "kurbhs8v",
@@ -1158,7 +1270,7 @@
 ],
 "posted": "2026-12-03",
 "about": "Anyone who’s down to collaborate or hang out",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9132e187-763b-4014-85fb-89604ea118f1/9bd0358b-4643-4446-9ca1-b7e16222a5eb.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "uzr2rdub",
@@ -1173,7 +1285,7 @@
 ],
 "posted": "2026-12-03",
 "about": "One evening of shooting as the sun sets. Share your best shots with the group for feedback and inspiration.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9c96076a-ee14-4be8-8144-3534d81d6e2e/4b32877f-ef24-42e1-bc5b-e8c20c1c4e92.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "cx2d2ad1",
@@ -1192,7 +1304,7 @@
 ],
 "posted": "2026-12-03",
 "about": "📸 MELBOURNE–SYDNEY STREET & FASHION PHOTOGRAPHY WORKSHOP 2027\nJoin an international creative photography project across Melbourne and Sydney, Australia, from 18–21 March 2027.\nWe’re bringing together photographers, models, fashion stylists, makeup artists and filmmakers to create compelling street and fashion photography.\n📍 Melbourne: 18–19 March 2027\n📍 Sydney: 20–21 March 2027\nWe’re also looking for local creative collaborators and volunteer coordinators to help make this project a success.\nWhether you’re an emerging talent or an experienced professional, come connect, collaborate and create with us!\nOrganised by Fantasia Travels.\nWorkshop details: fantasiatravels.in/photography-workshops.html",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1bf90e42-f8c6-4a46-aa79-8b7b68dd04b6/05341dee-919f-4f5e-a0cf-3d4c6a74d797.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "vgbzs7ov",
@@ -1207,7 +1319,7 @@
 ],
 "posted": "2026-12-03",
 "about": "A one-day challenge to snap and share our best street photo. Open to anyone with a camera and an eye for interesting city life.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d69cc625-3107-4efb-92ba-1d7e9b65f5fc/a15ab755-26cc-4692-904d-d67de59039e0.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "y2ksykgf",
@@ -1222,7 +1334,7 @@
 ],
 "posted": "2026-12-03",
 "about": "Join us for a casual day of creating a collaborative fashion moodboard. Share your fashion and photography insights in a laid-back group.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/145a704d-b576-425a-a615-bd4b1574cc0e/36cd2009-252d-4028-8313-cc7452a37193.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "w2se61a6",
@@ -1238,7 +1350,7 @@
 ],
 "posted": "2026-12-02",
 "about": "Creating a short art film told through photographic sequences with musical interludes. Directors and musicians invited to add their creative touch.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/85c3f4a4-0756-45c9-9c5a-4951be61fd16/e09b0463-1fe1-4692-b6f0-58681bde0c3e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "t0beqh0d",
@@ -1254,7 +1366,7 @@
 ],
 "posted": "2026-12-02",
 "about": "Creating a short art film told through photographic sequences with musical interludes. Directors and musicians invited to add their creative touch.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/85c3f4a4-0756-45c9-9c5a-4951be61fd16/8baaf5f4-2d83-4b52-88e0-2a571e6d41dc.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "2fnghw8u",
@@ -1271,7 +1383,7 @@
 ],
 "posted": "2026-12-02",
 "about": "Putting together a concept-driven test shoot inspired by classic editorials. Visionary directors and models welcome to bring style to life.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d260cc1c-2d4a-4ac9-8d81-4ad10913f071/45df9d1b-225d-493b-8e8b-4b1046405344.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "g643hfqs",
@@ -1286,7 +1398,7 @@
 ],
 "posted": "2026-12-02",
 "about": "I visited 19 indoor swimming pools across Europe this past summer. Photos available on ig ",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/c22234b9-1519-4ec3-8d1d-fab62a3e5987/a368f0bc-e9bc-4145-bfbd-95eb608f010d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "u9kpt9qw",
@@ -1301,7 +1413,7 @@
 ],
 "posted": "2026-12-02",
 "about": "Are you looking to model? Do you need headshots for your LinkedIn? Or do you simply want shots in your own visual aesthetic you want to bring to life? I can be the photographer to help you with your needs, as we both can help each other branch out.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d964e39d-5330-4471-8464-27a1b4754eba/8b95a332-9e53-4ae8-ae98-976261b70714.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "n4txf3ee",
@@ -1315,7 +1427,7 @@
 ],
 "posted": "2026-12-02",
 "about": "Looking for photographers who want their work featured on clubs",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4353482f-5403-44cd-b034-31dcb4d96150/e1ec984b-b2a6-47bb-bcdb-4b917893005f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "8evgxubk",
@@ -1330,7 +1442,7 @@
 ],
 "posted": "2026-12-02",
 "about": "I write a lot of semi-comedic Existential diatribes. I want to cast a couple of friends and we can create a 5 minute short over a weekend. I have the gear needed.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e424279e-8449-48c1-8699-77955227a4a2/e646302f-01ce-4fb7-863a-d12448b59393.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "sazm4t7f",
@@ -1346,7 +1458,7 @@
 ],
 "posted": "2026-12-01",
 "about": "A weekend brainstorm session on new concepts for live shows. Ideal for writers and creatives eager to explore fresh ideas.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/21127531-e3cf-4a0a-962c-68f7b913ebe7/d3eff183-44b8-4488-92c8-68fde99da575.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "qpesazsh",
@@ -1362,7 +1474,7 @@
 ],
 "posted": "2026-12-01",
 "about": "Looking for someone good at screenwriting and marketing. I am an animator and specialize in horror.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b3d68280-745f-4f85-86dc-f710ef4b3d63/fce8bb9f-634e-4fc4-bf7b-3f53cf1ea237.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "xfj319a0",
@@ -1377,7 +1489,7 @@
 ],
 "posted": "2026-12-01",
 "about": "Hi guys i played electric guitar and would love to form a band with people my age. I’m an NYU student so even better is you live around that area!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b0186e72-86d2-4e4f-b460-3a5114d15bb3/18bbea09-6c64-4890-a0d2-5b34687b3536.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "wpko59s0",
@@ -1393,7 +1505,7 @@
 ],
 "posted": "2026-11-30",
 "about": "I'm looking for someone to make a nice Christmas pop song for my Christmas youtube project with lyrics in sync to the song to go along to it.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/efaf71dd-db76-435c-9e38-577ac9b30180/027fb490-1fb9-4191-95b7-148be6efb268.png?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0qgluz3d",
@@ -1749,7 +1861,7 @@
 ],
 "posted": "2026-11-21",
 "about": "Join a group of creatives to produce short films. Everyone contributes, from acting to filming, perfect for collaborative spirits.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/c80253fa-bd1a-4b46-87c2-155fed0e17c7/abf4b931-39d9-43b1-918c-f16dd8a34f43.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "snlmjsst",
@@ -1767,7 +1879,7 @@
 ],
 "posted": "2026-11-21",
 "about": "We are looking for cast & crew (preferably based in LA) to develop several genre microseries for our independent streaming app Pocket Cinema. We make elevated genre series. Even though we are mostly filming in LA, we'd be interested in connecting with talent and creatives also located in NYC, Atlanta or other places in the US for some of our projects. We have 2 series projects we are independently producing in December as well as more projects for 2027.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/ef1c4fba-8478-4f2e-8dcb-231059482567/5af7f798-fca9-4fbf-a832-c4add8635607.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "d2p097no",
@@ -1781,7 +1893,7 @@
 ],
 "posted": "2026-11-21",
 "about": "Hey I’m Valentin, male, 22 years old, out of Europe. I want to get into modeling. Would be happy to model anything for free",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/cfdc1f5a-339a-46ff-9b0a-ccdc5bc7de1a/4e3fe77d-cf57-4034-955b-67de0c201d82.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "bwn9r4fl",
@@ -1796,7 +1908,7 @@
 ],
 "posted": "2026-11-20",
 "about": "Anything about you that you would like to share on cam. A short documentary-style compilation of people and their lives from around the world.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b3d68280-745f-4f85-86dc-f710ef4b3d63/a8268035-215d-4f36-8700-eba461a0f0ea.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "xe38ki9u",
@@ -1811,7 +1923,7 @@
 ],
 "posted": "2026-11-20",
 "about": "Hey! I’m Natalie. I’m new to NY. I’m an actor and I’m trying this out to meet people and start finding my community. Would love to grab coffee sometime and chat if anyone is interested!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d900883a-cc30-4581-9921-c348cf34c0cd/17f81816-5435-4682-a2e3-509e28f9d768.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "zdw2xjcs",
@@ -1827,7 +1939,7 @@
 ],
 "posted": "2026-11-20",
 "about": "Shooting a short comedy skit for social media! Looking for DPs to film with us (NYC comedians and actors).",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/8cbbf36f-32e4-4c1b-aa1f-c208b23095f8/326acc00-4532-456a-a292-dbebd8928190.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "tctue3je",
@@ -1845,7 +1957,7 @@
 ],
 "posted": "2026-11-19",
 "about": "Looking for crew members for a student short film shooting Monday, November 23. We need DP, Gaffer, Boom Operator, and Assistant Camera Ops! Logline: When Grace, a 20-year-old college student, comes forward about a sexual assault, the man who assaulted her sues her for defamation of character-accusing her of lying about the incident for attention. Grace and her two best friends spend the day before the trial scrolling Pinterest, debating outfits, and imagine a handsome judge with a Columbia law degree, escaping into the playful world of friendship to avoid talking about why one of them has to go to court tomorrow.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/0cfed5e6-437d-4508-9dfa-e8ebae42d8c0/a4e2aa40-d4ee-4ef6-a789-a8d2f8fa9264.png?width=1200&resize=contain&quality=75"
 },
 {
 "id": "vctwba55",
@@ -1861,7 +1973,7 @@
 ],
 "posted": "2026-11-19",
 "about": "Join a collective to explore sound design and auditory experiences. Perfect for anyone keen to blend DJing with tech and design.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/164ec9d1-6ffa-4ec5-b02d-7e46e7a15be1/c1d35056-9dc4-446e-ab71-ad5999761922.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "vs68itbs",
@@ -1877,7 +1989,7 @@
 ],
 "posted": "2026-11-19",
 "about": "Join a one-night jam where we craft and perform mini drag acts. Performers and creatives welcome.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/cf20178f-bab0-4b6b-84f1-b141776bb421/bd384a70-6672-4821-8fe6-08bcca9c2501.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "mt6xuez0",
@@ -1894,7 +2006,7 @@
 ],
 "posted": "2026-11-19",
 "about": "Launch a creative club focuses on mental health and community building in Amsterdam. Join a monthly meetup to collaborate work together in an inspiring environment right in the city center. Ideal for artist, writers, content creators… and maybe you too! Connect and leave with fresh ideas.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f55c2c05-9f57-4cd3-92fd-a037dcc87c8f/e639a29a-b898-46ab-8c90-414baf6925e7.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0m2uyjee",
@@ -1909,7 +2021,7 @@
 ],
 "posted": "2026-11-19",
 "about": "Looking for a guitarist to contribute samples regularly in making diy Midwest emo",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a7be0118-d430-4ce5-b1fa-f73457185abd/e7db326b-e8e6-4e49-8232-d295c00cd21a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "dx7h4nmb",
@@ -1925,7 +2037,7 @@
 ],
 "posted": "2026-11-18",
 "about": "We are working on a cartoon. We already have the script finished, and we are working on storyboards. All we need is an animator!\nUnfortunately, we don't have a budget, so we are looking for unpaid/volunteer work. Any restrictions or anything you have, we can work around!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/afaeffff-8224-422a-802d-4150986b364e/af8ef905-62d0-4647-b0d0-0bf2f1e85c6e.png?width=1200&resize=contain&quality=75"
 },
 {
 "id": "2b0bvqpf",
@@ -1941,7 +2053,7 @@
 ],
 "posted": "2026-11-18",
 "about": "The show features standalone episodes and stories with different casts, settings, and characters. Each episode explores the nature, complexity, transformation and impact that love (and lack thereof) has on relationships. Love has many faces, but it also has many masks.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/c571b676-2128-4342-8302-a76a749eec63/6248ecd4-1e0e-4f5f-b848-617748d9b758.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "xma3qcro",
@@ -1957,7 +2069,7 @@
 ],
 "posted": "2026-11-18",
 "about": "Need dedicated filmmakers who want to be apart of the process in creating a music video. Shooting will begin mid December! LOW STAKES, 2 Days of shooting! \nEquipment: please bring own \nLocation: Downtown Brooklyn, NY \nShooting date: Mid-end of December",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a30f20cb-0efd-44da-9b7e-6e388f72f90b/20e74973-8315-40e1-bac4-3661829a1e86.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "stxqhvz0",
@@ -1971,7 +2083,7 @@
 ],
 "posted": "2026-11-18",
 "about": "Someone who can write stories with me or give their opinion",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/3e019fd4-072f-414f-8a73-95830eb4fc0d/ff25f6eb-9306-42af-8917-1d53d82ef79b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "qq988ze2",
@@ -1981,7 +2093,7 @@
 "tags": [],
 "posted": "2026-11-18",
 "about": "Sitting around miserable,\nwatching ads",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5b348d98-e6a1-4cf4-8742-6d6f1cddf739/b4169257-0cb9-4e8c-bbe3-dafabc384e03.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nluea3bp",
@@ -1996,7 +2108,7 @@
 ],
 "posted": "2026-11-17",
 "about": "Producing a short play titled 'Demarion'. Looking for actors and a director who want to bring this story to life on stage.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9ad3561d-4ed6-48da-9818-f10f7977e173/a06b1981-edd1-4c38-a81b-ce35d7bca886.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "2yux4pxp",
@@ -2011,7 +2123,7 @@
 ],
 "posted": "2026-11-17",
 "about": "I would like to host a 8-week reality show online. We are looking for contestants so that we can begin.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/99a3c20e-efde-4015-a275-8d6c38fd8ed3/94e95d92-4100-4d5a-ac92-4d376010732d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "kyn8ky50",
@@ -2027,7 +2139,7 @@
 ],
 "posted": "2026-11-17",
 "about": "Directing a short film that merges absurd comedy with a mysterious thriller. Seeking collaborators passionate about unique narratives.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f114f494-5626-4b32-a921-306a9484d6b0/b65e442c-0a21-42c5-ac3c-89f728ae3472.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "kjjp3v6q",
@@ -2045,7 +2157,7 @@
 ],
 "posted": "2026-11-17",
 "about": "I'm an editorial illustrator and 2D animator based in Barcelona, Spain. My work blends pop culture, irony, humor and experimental aesthetics.\nI'm looking to collaborate with independent musicians and bands on illustrated music videos, animations and visualizers using traditional frame-by-frame 2D animation, as well as live visuals and cover artwork. I can develop a visual concept from scratch or turn an existing idea into an animated piece.\nGot a track that needs its own visual universe? Let's create something bold, playful and unexpected!\nI'm especially interested in Spanish-speaking collaborations, both in Barcelona and remotely.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/686c7864-7d9a-412c-bc9a-3d5722878272/b6151c35-9cdd-495b-aa52-70107628c4d8.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "zzreo75u",
@@ -2061,7 +2173,7 @@
 ],
 "posted": "2026-11-16",
 "about": "Creativity doesn’t come from acces it comes from perspective. Contemporary Art is valued by its perspective than its aesthetics. This founding principle opens the door to Curating Contemporary Art in a way that values its context and ideas foremost and insights \nThe workshops of the group involve Blue sky thinking, archiving the creativity is more powerful with perspective contemporary art than traditional aesthetics \nPerspective is anEssential community service -This is Arts contemporary responsibility Culture as infrastructure",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e21162cc-beb8-46a1-ad6a-3938af0b83e1/f263cabd-cd4c-4cf9-af4b-99394befbc60.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "zmpwxvvx",
@@ -2076,7 +2188,7 @@
 ],
 "posted": "2026-11-16",
 "about": "Looking for Videographers/film makers\n to help shoot a movie video",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a30f20cb-0efd-44da-9b7e-6e388f72f90b/59eca0dd-91a5-439d-a669-f47ab1548f11.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "2j66iz6d",
@@ -2110,7 +2222,7 @@
 ],
 "posted": "2026-11-14",
 "about": "I am looking to turn my stories into graphic motion shorts for YouTube and need AI, graphic animators and editors.\nLooking for people to collaborate and create value. \n🎬 I HAVE STORies LET'S BRING THEMTO LIFE!\nI am looking to transform my original stories into exciting, visually engaging graphic motion shorts for YouTube.\nI'm looking for creative minds who are passionate about storytelling and interested in collaborating.\nI need:\n- AI enthusiasts and creative AI specialists\n- Motion graphic designers\n- Video editors\nThis is an opportunity to combine creativity, technology and storytelling to build something exciting together.\nI'm interested in creating value, sharing ideas and building a collaborative creative venture.\nLet's collaborate. Let's create. Let's grow.\nIf storytelling and visual creativity excite you, let's connect!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7b7ced74-8dd7-4488-8b1d-b8a6a4fa430c/f8d81644-e245-4fb1-9a30-7f0fc6976f7a.png?width=1200&resize=contain&quality=75"
 },
 {
 "id": "wwk2kxkn",
@@ -2156,7 +2268,7 @@
 ],
 "posted": "2026-11-13",
 "about": "Hi I am DreaM17, a multi-disciplinary creative looking to work with others. I am a songwriter, poet and voice actor (Husna D.S) \nIf you would like to connect and know more about my work or have an opportunity that you believe I would fit please reach out.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e37fc873-ce49-4182-849d-ba2d1c649a16/94d120fd-f2cd-4da9-966e-c0c874202479.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "b307ypl5",
@@ -2206,7 +2318,7 @@
 ],
 "posted": "2026-11-12",
 "about": "I'm an actor and filmmaker looking to connect with a talented writer/producer (or both!) who's passionate about horror, psychological thrillers, and character-driven storytelling. \nI'm interested in building a long-term creative partnership—developing original shorts and features, producing great work, and growing together in the industry.\nIdeally looking for someone who's ambitious, collaborative, and serious about getting projects made.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f22eaf67-9722-42cf-a5fe-7f538fa08e57/994b3f51-3b2c-4424-861b-b36503cf4bdc.webp?width=1200&resize=contain&quality=75"
 },
 {
 "id": "v55shr27",
@@ -2309,7 +2421,7 @@
 "tags": [],
 "posted": "2026-11-10",
 "about": "Hhh",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4319289f-997c-4087-974e-cac91ceffb4e/cb1e1547-2a0c-4f6d-845a-ab3795e83b37.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "0zylrnm7",
@@ -2324,7 +2436,7 @@
 ],
 "posted": "2026-11-10",
 "about": "Join for a night of horror-themed improv games. All levels of improv actors are welcome to play and have fun.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4a37e9c6-73e5-4daf-a0db-9b56da1f8793/802d8990-9b46-4727-83eb-b69209759e22.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nnz2w5bv",
@@ -2390,7 +2502,7 @@
 ],
 "posted": "2026-11-09",
 "about": "Title says it all",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d70d23d2-f0ba-414b-8661-3d83c17c0325/0629d5ef-6bf9-435f-8bd3-f0505462a3b9.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "fgtiblme",
@@ -2407,7 +2519,7 @@
 ],
 "posted": "2026-11-09",
 "about": "Hi everyone!\nI'm Pia, a young writer and director, I'm looking to produce my passion project animated short - Teddy!\nLogline: In a flooded post-apocalyptic mall, Teddy, a lonely six-year-old girl plays with a giant sea leviathan she calls \"Mr. Fishy\" while waiting for her parents to return. But when, Aimee, a human scavenger arrives offering rescue, Teddy's naive bond with the monster leads to a devastating, and possibly fatal miscalculation.\nI'm looking for animators, composers, and more to collaborate with. I have a script ready and I can storyboard by myself or we can collaborate too!\nHopefully my project catches your eye",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9746bab7-5f6d-489f-b5b9-982d80fc5197/efa61fe0-e13d-4175-a31f-74ef3fe7a18c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "xmfx1eud",
@@ -2507,7 +2619,7 @@
 ],
 "posted": "2026-11-08",
 "about": "A short film project that needs active and passionate participants. Let's make something beautiful together!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9c4a8d02-b943-48f6-8831-ec29a87fa8ce/eca78922-065d-49c4-84cc-4d91ca1446a1.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "c7mgo2wm",
@@ -2540,7 +2652,7 @@
 ],
 "posted": "2026-11-07",
 "about": "I'm a guitarist, and I wrote a song called \"Afterglow\" which I'm looking for someone to sing the lead vocals for (soprano / mezzo-soprano range). I attached a demo of the song with my shoddy vocals + a lyrics sheet below!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/bbbebb14-b7ae-4976-af44-2294af201454/ad4ac150-ee53-425e-ad0f-4a6449044769.png?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nul98pjc",
@@ -2556,7 +2668,7 @@
 ],
 "posted": "2026-11-07",
 "about": "In one weekend, we'll produce a short film centered on an overlooked story. Perfect for anyone ready to dive in and create.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e66f51dd-abbf-4e88-ba45-99bf4fd60ed3/80406fba-a87b-4ff1-8998-5ca0bef8e494.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "rag3z1sl",
@@ -2574,7 +2686,7 @@
 ],
 "posted": "2026-11-07",
 "about": "Sound, 1st AC, PA, Producer, Intimacy Coordinator... whatever it may be\nPlease reach out with the role you're interested in filling.\n(unpaid)",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/94c3d873-e2a9-4d95-9ef9-2b7ab80c09c0/526809a0-f48b-4069-9920-053e68f95097.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "wyjrdy1w",
@@ -2587,7 +2699,7 @@
 ],
 "posted": "2026-11-07",
 "about": "Writing my own short film",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/49e93017-c0d5-4328-b1f8-9fc7ef9f6ade/4a19bde7-72aa-4a99-8e72-5fff0f469e9c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "6apfft09",
@@ -2597,7 +2709,7 @@
 "tags": [],
 "posted": "2026-11-07",
 "about": "Starting a collaboration project from scratch. A few people help shape the idea and make it with me.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7979a9e3-0bf2-4edc-b5e3-fdd33380ac3d/c684eaec-a820-49e2-a32f-6070ddef7e03.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "wzplwejl",
@@ -2613,7 +2725,7 @@
 ],
 "posted": "2026-11-07",
 "about": "Join and write or perform a monologue within 24 hours. Perfect for actors and voice performers looking for a quick challenge.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1a3b1ef3-b05e-4b80-9933-298efae75580/fca8bc2a-48eb-4475-aee7-909a7570a778.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "rebfu1ao",
@@ -2629,7 +2741,7 @@
 ],
 "posted": "2026-11-06",
 "about": "Join a one-day design sprint to create a collaborative art piece. Perfect for illustrators and designers eager to experiment.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/90e7a9bc-caf8-42cf-9090-40f2c368e59e/c2abb674-68ba-4871-b7b8-41adc3ce71ae.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "yu7gkklz",
@@ -2644,7 +2756,7 @@
 ],
 "posted": "2026-11-06",
 "about": "other musicians/producers etc in LA needed!!! Really want to make a song but keep getting stuck. Lets have fun and make one together",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1f1dfd8a-3955-4e0b-8bd4-e2be22399bd9/b34741c6-9742-4af8-b651-c9f171d0833a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nb3b6kas",
@@ -2660,7 +2772,7 @@
 ],
 "posted": "2026-11-06",
 "about": "Craft a single experimental short film over a weekend with a small team. Great for anyone wanting to dip their toes into creative filmmaking.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7018ebf7-1a44-469e-bf32-d30f0ae88723/c2d9f147-8c98-4dd9-b1e3-c84aa7319588.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "3vabvc4x",
@@ -2674,7 +2786,7 @@
 ],
 "posted": "2026-11-06",
 "about": "A space for Philly-based artists to connect and share work",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9cbea94d-d99d-4505-a8b8-128bd6377440/3206508f-cd3b-4257-ad94-aeae13c9544c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ie8fehf6",
@@ -2691,7 +2803,7 @@
 ],
 "posted": "2026-11-06",
 "about": "Creating a short film about vampires. It’s a prequel. Looking for actors, crew, film enthusiasts.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/75da53a9-dd99-4eca-9bbc-05afc51f01d0/c500a35b-0283-47d4-bf6a-7238fd521bec.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "9evbw1ri",
@@ -2707,7 +2819,7 @@
 ],
 "posted": "2026-11-06",
 "about": "A 5 minute silent film about a 20-something who obsesses over a local runner, eventually taking actions to replace him\nLooking for runners and joggers for background",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/20dedb46-419a-4ba1-809f-b2394de5d124/640248f6-dc5a-4bd2-9b3d-0620d0069a7c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ew342937",
@@ -2722,7 +2834,7 @@
 ],
 "posted": "2026-11-05",
 "about": "Let make a beautiful film together!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/e467f13f-9a1e-40a6-aa9f-5a7f84de33bd/38670c75-737c-4e51-921d-47679d673b0b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "d4kh971v",
@@ -2732,7 +2844,7 @@
 "tags": [],
 "posted": "2026-11-05",
 "about": "Collecting people who hate owen",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f2615d60-54aa-452b-a1a8-39ac04763fb3/30510e6a-c21f-4308-84ff-2f2297048ba5.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "dl03vr56",
@@ -2746,7 +2858,7 @@
 ],
 "posted": "2026-11-05",
 "about": "Looking to collaborate with Actors to create projects. Stage Plays and Original works",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b4971078-d890-45e5-9c22-def8e339fc2f/3a5df008-ab5e-455d-b6ef-bfd3819b1c5d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "kprofax5",
@@ -2763,7 +2875,7 @@
 ],
 "posted": "2026-11-05",
 "about": "Forming an audio storytelling group to create episodes featuring 'Lucas Lee' as the mystery lead. Writers, sound designers, and actors join us!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/6aefb074-0586-4684-9cbb-f295aa380840/4fb24cdc-9195-4209-b26b-5480ac9e0ebf.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "jwg9k7w7",
@@ -2780,7 +2892,7 @@
 ],
 "posted": "2026-11-05",
 "about": "Deep work, then a 15-minute hype session. We show up, we get stuff done, we cheer each other on like champions. Solutions only, drama-free, and fueled by good vibes.\nHow it goes\nFocus mode: We mute our mics, put on our favorite sounds, and settle into our own worlds. \nPainters, reseachers, actors, athletes, authors, news anchors, sous chef de cuisine or singers - everyone who works in the creative industries or other high-expectation environments. \nIt’s just amazing to have good company while we all happily mind our own craft.\nPause mode: Praise! Ideas! Gratitude! High fives through the screen! We send each other off with rocket fuel for the next round.\nThis is a room for people who can truly commit to those 15 minutes: lifting yourself and others up with your whole heart. \nWe’re a solutions-first crowd, so we give our energy to ideas, perspective, and next steps, not to making problems ",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/423ed2e8-c031-4a4c-8b80-8258825b9b3a/a772d08f-1eef-4734-b162-2f85f8c7e04c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "xrw5rz9r",
@@ -2797,7 +2909,7 @@
 ],
 "posted": "2026-11-05",
 "about": "4d Gaussian splatting and world models will change how we interact with stories. It is almost exactly like traveling into another space and time. But, the way we prepare to tell stories, scriptwriting, hasn’t been developed enough for the new possibilities. This project/group is to come up with some ways that will grow the art of scripting to include another dimension.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1f72d14e-c917-42b1-b43f-b223e409eef1/3517e0ad-f959-4d1c-9f50-eeaa7f4ded11.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "t0cezkul",
@@ -2815,7 +2927,7 @@
 ],
 "posted": "2026-11-05",
 "about": "Creating a monthly comedy video series with urban themes and fresh talent. Writers and actors with a taste for humor, join me to bring this to life.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b2e1ee86-25de-4907-9f8f-c45bc480b893/ae02c846-daee-4ab7-9ae5-fd507e0246b1.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "4nfk8ls9",
@@ -2829,7 +2941,7 @@
 ],
 "posted": "2026-11-05",
 "about": "DP needed for short film shooting November 14th-15th. \nDetails\n-unpaid\n-meals provided \n-IMDB credit provided",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4353482f-5403-44cd-b034-31dcb4d96150/e5ff4518-e066-44a5-a9ed-598810fe1b9c.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "e27kv6qo",
@@ -2845,7 +2957,7 @@
 ],
 "posted": "2026-11-05",
 "about": "Forming a club where we improvise and create new tunes every week. Perfect for musicians ready to experiment and collaborate.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4f2c4369-7d99-4f2c-adf8-664e9eb24215/91e0ea2e-c9e9-41c3-87f7-421ee55d1764.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ymzbknle",
@@ -2862,7 +2974,7 @@
 ],
 "posted": "2026-11-04",
 "about": "Let's create a series of short films exploring different styles and genres. Directors, writers, actors—bring your ideas!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b35c3cd6-f9d8-4dec-babf-4e055ebdb08b/635d18e7-f9e9-4a6c-95bf-3d8b4b5f2740.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "d37zp8ko",
@@ -2881,7 +2993,7 @@
 ],
 "posted": "2026-11-04",
 "about": "A comedy short that’s Disgustingly cinematic, like too cinematic, almost on the verge of cinematic slop that make you want to puke… the comedy punches hard at the end when we make the reveal.\nShould only be a 1/2 day shoot.\nLocations: \nInterior of a studio apt.\nSome shots in the streets and subway.\nFinal shots at a park.\nWho we’ll need:\nLead actor\nDisgustingly cinematic DP\nGrip/electic (tbd)\nSound\nPost:\nEditor\nColor Grade\nScore\nI will send the screenplay if requested! It’s only a few pages",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/c60ad152-8a44-4f87-a090-6a51dee8e17c/ef22dce4-e90c-4490-b3e1-eaab01628449.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "u14jnhkr",
@@ -2912,7 +3024,7 @@
 ],
 "posted": "2026-11-04",
 "about": "I am in pre-production for a 25 min. Short film. Seeking producers and cinematographers!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a3732f36-c489-4b42-a62c-34848e38fec0/9e1c0e12-f658-4e91-8282-1f288a3e081b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ft06xary",
@@ -2926,7 +3038,7 @@
 ],
 "posted": "2026-11-04",
 "about": "If you working on something let’s meet up and write and talk it through. All my ideas are existing in a vacuum right now…do you have the same problem?! let’s share our ideas and actually get these scripts to place where they can be made!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f785ccde-a35f-43c3-9bbd-32a9bdb64ef1/886e4392-19ed-4f2f-aecd-d433b02805f2.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "05gg6zi9",
@@ -3010,7 +3122,7 @@
 ],
 "posted": "2026-11-04",
 "about": "Join a writers' room to brainstorm and script a new comedy web series pilot. All story and humor enthusiasts welcome.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/381fd731-eae2-46d7-baf9-3e684967d405/674935ac-dfc8-4001-9709-03c3149db4cb.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "3tt8u2eq",
@@ -3026,7 +3138,7 @@
 ],
 "posted": "2026-11-04",
 "about": "Join us in creating a series of short travel films. Filmmakers, editors, and narrators welcome.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/db0b8e91-2f98-4454-b797-40ca449c35c6/0d8df8bd-22e7-489b-ae20-438e508474b5.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ufxaga7l",
@@ -3169,7 +3281,7 @@
 ],
 "posted": "2026-11-03",
 "about": "Creating a series of short comedic sketches. Need actors and writers to collaborate on scripts and filming.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7cd18e66-a966-4ebc-9cad-6995e4ee3a69/ad799f65-542d-4c06-9fa8-ef5f22581d3e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "bkcouce6",
@@ -3202,7 +3314,7 @@
 ],
 "posted": "2026-11-03",
 "about": "A socially anxious comic nerd found himself inside a herd of party people in masquerades. After a roller coaster of camouflage, fitting in, messing up, and finally confronting and overcoming his fear by proving himself to be a party animal, we won praises by the host and got invited to be his company CFO.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/c352af9f-79ac-42d6-a089-46d72e6db800/be3ff3de-4d67-4151-971c-bf2ad6d82020.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "n2qkobfh",
@@ -3267,7 +3379,7 @@
 ],
 "posted": "2026-11-03",
 "about": "Join a group to create short improv skits set to music. Perfect for actors and musicians looking to experiment in comedy.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/73757327-26d7-45a2-920f-e99afd54e6fd/6eb204b7-5d08-4aac-9010-8fe7e3fe9704.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "nsxuatd1",
@@ -3310,7 +3422,7 @@
 ],
 "posted": "2026-11-02",
 "about": "Voice acting casting calls",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/aa123825-0cbc-4f0d-8a89-16865cf4d33a/57c0ba83-0041-4bbc-9e84-9acf6a81b69a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "z0yup15i",
@@ -3356,7 +3468,7 @@
 ],
 "posted": "2026-11-02",
 "about": "Gather with film enthusiasts to watch and discuss comedic films weekly. Each session, a guest curates films based on their travel experiences.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/c233c366-1b01-4ddf-935b-b3e5a150220d/5326056b-3165-43f6-8fe6-6a9ddca30142.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "r98xiftd",
@@ -3371,7 +3483,7 @@
 ],
 "posted": "2026-11-02",
 "about": "Join us to film street interviews exploring diverse opinions on social justice. Open to anyone passionate about change.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f9cf5b81-db11-4add-ad86-4f9e75270531/abceddee-5739-48e4-94af-5ebca2d3594a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "26cu9043",
@@ -3388,7 +3500,7 @@
 ],
 "posted": "2026-11-02",
 "about": "Creating an experimental film and photo series inspired by the cosmos. Join to explore abstract concepts through multimedia. Ideal for artists and filmmakers.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/fa06ac6d-3678-4eca-b20d-1c9a5281f8f1/f4302923-f8c5-4317-a387-d8012648279d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "tjey68l2",
@@ -3405,7 +3517,7 @@
 ],
 "posted": "2026-11-01",
 "about": "Directing and writing a five-episode series of comedic sketches. Need actors and a small crew. Share your humor and creativity.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/67c8b501-9b05-4bcd-9079-be13fe8412e9/7f3fcdae-2a2a-4e55-b903-6c1bce93904d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "9197ncvt",
@@ -3421,7 +3533,7 @@
 ],
 "posted": "2026-11-01",
 "about": "Share and discuss weekly DJ mixes. Great way to meet fellow DJs and explore new sounds together.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2ea19825-5736-42ff-b91d-2a1664b8d8c6/48f85558-6bcb-4a9b-8592-5ed4689e4f72.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "mm1hidpq",
@@ -3435,7 +3547,7 @@
 ],
 "posted": "2026-11-01",
 "about": "I'm starting something new and want people who are into it as much as I am. Ideas welcome — let's make it together.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/8738c688-879d-474c-8abc-9482d8c27ae7/8fc43aae-e44d-4833-a151-7ff6f702e55e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "unv5wimv",
@@ -3450,7 +3562,7 @@
 ],
 "posted": "2026-11-01",
 "about": "Join a group where each week we rotate writing prompts and critique in a supportive circle. Great for sparking ideas and refining skills.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f7a0dea9-fb0e-488d-b8ee-e708118a76e5/d228d484-92cb-44fc-b5a1-be9754b892f3.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "6h4v92bh",
@@ -3466,7 +3578,7 @@
 ],
 "posted": "2026-10-31",
 "about": "Join a TFP collective for monthly shoots where everyone trades skills and ideas. Perfect for creatives looking to expand portfolios and networks.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/417cd4e5-aee2-4879-9d14-b2b149d19ebd/b58c651c-81c3-4f43-a6c4-55ed3be8af64.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "wsm3c87t",
@@ -3476,7 +3588,7 @@
 "tags": [],
 "posted": "2026-10-31",
 "about": "WARNING! Material may not be suitable for all ages in the audience members, must be +21 and over to participate. Rated M for motherfucker…",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7abf4096-110d-42ef-880b-dcdbffc9353d/503e64e9-1573-4267-a630-f2b5df98137b.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "iucabro6",
@@ -3490,7 +3602,7 @@
 ],
 "posted": "2026-10-30",
 "about": "Looking to songwrite and record produce songs with you guys",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/99a3c20e-efde-4015-a275-8d6c38fd8ed3/d527a5a3-80bd-4d8b-9a03-683c5fc1ac9a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "3ilssput",
@@ -3508,7 +3620,7 @@
 ],
 "posted": "2026-10-30",
 "about": "i’m a singer/beginner bassist \nwanting to jam with a few musicians weekly and maybe play some shows !! styles: rock, alt, indie (inspo: destroy boys, paramore, janine berdin)",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/69aa10a6-1b11-4fc2-9e32-2ae19c1c2543/3101d66b-af83-455e-b644-aa4d36820170.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "qilrg2se",
@@ -3525,7 +3637,7 @@
 ],
 "posted": "2026-10-30",
 "about": "Crafting a pilot script for an original comedy web series. Looking for a team of writers and a director to bring it to life.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5e4e409e-2705-48d2-af3b-968173c5ac5b/40a848c7-1d8a-4d43-a992-4d40fdbf0426.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "1zdr0iih",
@@ -3540,7 +3652,7 @@
 ],
 "posted": "2026-10-30",
 "about": "Make a short film in one weekend using a shared prompt. Great for experimenting with quick storytelling skills.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/21e97efe-dc26-46d2-b403-260ec10d3be3/eb5bd9b0-bc79-4874-bdc7-0242bb28d70f.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "u83xk3up",
@@ -3558,7 +3670,7 @@
 ],
 "posted": "2026-10-30",
 "about": "FAMOUX NG is an early-stage MediaTech and entertainment company developing original reality competitions for creative talent.\nWe’re looking for creative collaborators in AI storytelling, digital culture and editorial content, social media growth, and graphic and motion design to help build our brand, digital presence and audience.\nThis is an unpaid, flexible collaboration at our current stage, with opportunities for creative contribution, public credit and portfolio development. Future paid projects are not guaranteed.\nCan you make Nigeria care about you?",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5e65eaac-18dd-4ed5-82ea-2aec72b85db3/0f4024f1-1d79-4517-b588-8097c075dc88.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "9kl2z8np",
@@ -3572,7 +3684,7 @@
 ],
 "posted": "2026-10-29",
 "about": "A NY based actor looking to increase his resume",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1f84201b-002a-4077-9c86-76978b77bee9/1418fffc-2095-49fc-ad91-188450c29402.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "2sdncybe",
@@ -3588,7 +3700,7 @@
 ],
 "posted": "2026-10-29",
 "about": "One weekend workshop to storyboard a collaborative short film concept. Ideal for aspiring filmmakers and storytellers.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/7dc88961-218e-46d7-ac75-d67daa84404a/aa9bef36-0113-4536-8e41-bd8cc6a56faa.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "dhs2m8jw",
@@ -3606,7 +3718,7 @@
 ],
 "posted": "2026-10-29",
 "about": "Creatives needed! Story ideas brewing. Seeking actors/writers/camera crew/producers.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f7e4a52f-537c-48a8-af98-d33ea18348f9/bbb9974b-85b3-4f03-9af6-a339f30cb870.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "9mh6oljf",
@@ -3621,7 +3733,7 @@
 ],
 "posted": "2026-10-29",
 "about": "Join a one-day challenge where each participant creates a piece based on a shared theme. Open to artists of all levels.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f13873e5-658b-4416-919e-24e65c344e7a/27fb5be8-8757-40fe-98dc-02038b2daab4.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "yp5qexhx",
@@ -3637,7 +3749,7 @@
 ],
 "posted": "2026-10-29",
 "about": "Swap and critique scripts once a month. Open to screenwriters of all levels, offering feedback and insights.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/8826a6dd-85a5-4842-b019-13da63d8e8ae/5de8ee2a-b292-4791-947d-e02da8d2283e.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "sg0y4u6q",
@@ -3654,7 +3766,7 @@
 ],
 "posted": "2026-10-28",
 "about": "Directing a short film about modern-day urban myths. Looking for a writer and a cast. Let's bring spooky tales to life.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/29366ea6-3ac3-4c11-9e96-ffba257cef2e/9265fed2-77dd-440e-9e49-ee432c15b99d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "4a5iav6d",
@@ -3670,7 +3782,7 @@
 ],
 "posted": "2026-10-28",
 "about": "Creating a short film inspired by devised theatre methods. Looking for actors, writers, and creatives to push the boundaries of storytelling.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/df3d7aea-d5b2-4fb8-a75e-718f0b9d038e/02b1f946-10e9-46e6-b043-cde9b9bd0a97.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "h5h5ssq6",
@@ -3688,7 +3800,7 @@
 ],
 "posted": "2026-10-28",
 "about": "Leading a solo project, electronic ambient and new wave, vocal-led, inspired by films and ups and downs of menstruation, collaborating with visual artist and also playing live. Looking for mentoring and development opportunities.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d0e86c8d-fe2c-49b2-adbe-bb20837384a7/019dcf3a-7e4d-4494-af8c-c2bb365db086.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "tthrpov8",
@@ -3705,7 +3817,7 @@
 ],
 "posted": "2026-10-28",
 "about": "We’re building the visual identity of a music and freeski event driven by creativity, community and mountain culture.\nOur art direction is already in place, but we’re looking to take it further by developing a stronger and more recognizable visual universe. We’re looking for creative people who want to experiment, bring fresh ideas and help us build a distinctive graphic identity rooted in freeski, skate, underground music and street culture.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9cecac8d-67f5-470a-93fb-fd10795cda86/721964ba-738c-49f6-8519-57208bc5a863.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "6fsjo9zq",
@@ -3722,7 +3834,7 @@
 ],
 "posted": "2026-10-28",
 "about": "Creating a series of short films based on improvised scenes drawn from collaboration. Actors and filmmakers welcome.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d11cd269-66b7-41c8-9235-766679706a98/f9eea5be-823a-4863-ae07-430b66823cca.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "4at96tx2",
@@ -3737,7 +3849,7 @@
 ],
 "posted": "2026-10-28",
 "about": "Calice here. I’ve been recently working on scene studies to develop my acting skills. I’d love to collab with other emerging actors/actresses who might be interested in mutually challenging each other! Also would appreciate feedback as well. \nYou can see my recent work here: \nLooking forward to hearing from you \nC.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f77370a5-43af-473d-843f-c490dc3806d4/e7d89002-6281-4e00-ac59-256c1c5975de.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "7trc6wia",
@@ -3810,7 +3922,7 @@
 ],
 "posted": "2026-10-27",
 "about": "Pick a film, watch it, and join a single session discussion. Great for anyone interested in films.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/203f3c59-6eb9-48ea-ad8a-46568819505b/a047c364-85a7-4fd9-927a-b608a3dbe5a0.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "bucd68ws",
@@ -3826,7 +3938,7 @@
 ],
 "posted": "2026-10-27",
 "about": "Creating a site-specific dance and theater piece blending music and choreography. Seeking actors and choreographers passionate about innovative performance.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/f4627c4f-d0fa-4057-ac0e-1a9e7a07a95f/2f5ae862-2ea7-4eb4-b8de-1c0ba3cc7a0a.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "lz73n94h",
@@ -3857,7 +3969,7 @@
 ],
 "posted": "2026-10-27",
 "about": "Creating a short documentary series focusing on local activism movements. Looking for filmmakers and photographers passionate about social change.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/5268990b-2931-4904-98cf-9bfcdb1975d1/f96ea24a-08bc-414c-ae9a-5a808a5d0371.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "a1xu2fav",
@@ -3993,7 +4105,7 @@
 ],
 "posted": "2026-10-21",
 "about": "Shooting a short 3-5 page scene outdoors to upload to social media, emphasis on cinematography and acting",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/82b71043-6014-4475-909b-76cfe2062cf3/b68e9b22-d278-486e-ab15-954e4cffb397.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "3gxlkjik",
@@ -4023,7 +4135,7 @@
 ],
 "posted": "2026-10-20",
 "about": "Sales should feel more like falling in love than falling into a deal cycle. This project flirts with the idea of sales as an authentic expression of human connection.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a7fcdca2-11c1-45a4-9387-a3d519b60c26/54575dce-2cf4-49e8-bf46-82b6b2efa481.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "49q4x8m8",
@@ -4088,7 +4200,7 @@
 ],
 "posted": "2026-10-19",
 "about": "NYU Tisch Directing the Actor scene project\nCasting Call:\nJake: a struggling graphic novelist who moved to New York city, but returned home when his mother got sick. younger brother. mature, kind. Age 18-26 \nBlake: divorced from an ex-wife he still loves and living with his parents in their small town. older brother. immature, means well. Age 18-26\n1:30-2:45 Thursday October 22nd with a brief Zoom call on Wednesday October 21st\nRehearse and perform for NYU student film directors! \nPlease submit a short comedic monologue to  ASAP",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/abcc87ce-3b26-40a6-9b67-85ca7fe93d9c/2bf631e2-631f-417a-aaf6-8b7ae06d645d.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "ek15bx59",
@@ -4155,7 +4267,7 @@
 ],
 "posted": "2026-10-18",
 "about": "Write articles and make social media content about pop culture news amd economic news for a magazine that combines both. For women in university only!",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9fd001d2-e8bd-4056-9c22-559d8cf8c6b6/a28f42f7-5c60-4c41-aaf4-65a72bc997b6.jpg?width=1200&resize=contain&quality=75"
 },
 {
 "id": "u1pdvjsy",
@@ -4186,7 +4298,7 @@
 ],
 "posted": "2026-10-17",
 "about": "Njeri – Activist, ambitious, clever.\nIshak Juwara – Gay dreamer, childlike, many hustles.\nFleur Sanogo – Transgender spiritual optimist, jazz lover.\nAlmasi Kwamboka – Fashionista, confident in style, insecure in love.",
-"cover": ""
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b01d3c52-a513-46dd-b70d-12f078c49d9e/7861c332-5dee-4fc4-8022-a1513d2f7f3b.jpg?width=1200&resize=contain&quality=75"
 }
 ]
 }
