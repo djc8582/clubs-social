@@ -35,7 +35,7 @@ def pool(s, day, skip):
     for x in json.load(open(os.path.join(ROOT, 'data', 'projects.json')))['rows']:
         if x['id'] in skip or not worth.score(x) or pick.blocked(x, day) or pick.has(pick.SELF, x['title'] + ' . ' + x['about']) or not pick.place(x): continue
         u = s['used'].get(x['id']); f = s.get('fived', {}).get(x['id'])
-        if u and abs((day - dt.date.fromisoformat(u)).days) < 1 or f and abs((day - dt.date.fromisoformat(f)).days) < 30: continue
+        if u and abs((day - dt.date.fromisoformat(u)).days) < 1 or f and abs((day - dt.date.fromisoformat(f)).days) < 10: continue
         out.append(x)
     return sorted(out, key=lambda x: -worth.score(x))[:60]
 
@@ -97,8 +97,8 @@ def photos(p, used, tmp):
     return max(got, photo(dict(p, search=[str(k) for k in q][:3]), used, tmp), key=lambda g: g[1])
 
 
-def make(s, day, skip, out, tmp='/tmp/five'):
-    """-> (items, label). The video is at out. Nothing is remembered here: note() does that."""
+def gather(s, day, skip, tmp, many=5):
+    """-> (items, label): projects with a line and a photo each. Nothing is remembered here: note() does that."""
     os.makedirs(tmp, exist_ok=True); la, ps = plan(s, day, skip); used = set(s.get('photos', {}))
     with cf.ThreadPoolExecutor(4) as ex: got = list(ex.map(lambda k: photos(k[1], used, tmp), ps))
     good = [(sc, -i, x, p, ns) for i, ((x, p), (ns, sc)) in enumerate(zip(ps, got)) if ns]; its = []            # the five whose photos say it best; the strongest of them opens, earlier ideas win a tie
@@ -106,14 +106,19 @@ def make(s, day, skip, out, tmp='/tmp/five'):
         n = next((n for n in ns if n not in [k['px'] for k in its]), None); im = n and pic(n, 1080, 1920)
         if not im: continue
         im.save(os.path.join(LIST, 'p%d.jpg' % n), quality=93); its.append(dict(id=x['id'], hook=p['hook'], need=p['need'], where=pick.place(x), title=pick.title(x['title']), photo='p%d.jpg' % n, px=n))
-        if len(its) == 5: break
-    if len(its) < 5: raise NoFive('photos for only %d' % len(its))
+        if len(its) == many: break
+    if len(its) < many: raise NoFive('photos for only %d' % len(its))
+    return its, la
+
+
+def make(s, day, skip, out, tmp='/tmp/five'):
+    its, la = gather(s, day, skip, tmp)
     job = os.path.join(tmp, 'job.json'); json.dump(dict(label=la, end=['All five are', 'open right now'], items=its), open(job, 'w'), ensure_ascii=False, indent=1); subprocess.run([sys.executable, os.path.join(LIST, 'five.py'), job, out], check=True); return its, la
 
 
 def note(s, its, la, day):
-    for i in its: s.setdefault('photos', {})[str(i['px'])] = day.isoformat(); s.setdefault('fived', {})[i['id']] = day.isoformat()
-    s['labels'] = (s.get('labels', []) + [la])[-20:]
+    for i in its: i.get('px') and s.setdefault('photos', {}).update({str(i['px']): day.isoformat()}); s.setdefault('fived', {})[i['id']] = day.isoformat()
+    s['labels'] = (s.get('labels', []) + [la] * bool(la))[-20:]
 
 
 def caption(its, la):
