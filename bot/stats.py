@@ -62,7 +62,7 @@ def main(out):
                 except ig.IG as e: print('not read', x['id'], str(e)[:100])
         for m in med:
             mine = q.get(m['id'], {}); title = mine.get('title') or (m.get('caption') or '').split('\n')[0][:110]
-            posts.append(dict(id=m['id'], a=a, t=m['timestamp'], title=title, kind='trial reel' if mine and mine.get('style') != 'carousel' else 'reel' if m.get('media_product_type') == 'REELS' else 'carousel' if m['media_type'] == 'CAROUSEL_ALBUM' else 'photo', auto=bool(mine), link=m.get('permalink'), pic=thumb(m, folder), m=numbers(a, m)))
+            posts.append(dict(id=m['id'], a=a, t=m['timestamp'], title=title, kind='trial reel' if mine and mine.get('style') != 'carousel' else 'reel' if m.get('media_product_type') == 'REELS' else 'carousel' if m['media_type'] == 'CAROUSEL_ALBUM' else 'photo', auto=bool(mine), style=mine.get('style', ''), link=m.get('permalink'), pic=thumb(m, folder), m=numbers(a, m)))
             if m.get('comments_count'):
                 c, after = [], ''
                 try:

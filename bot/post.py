@@ -83,7 +83,7 @@ def ask(messages):
                     s = json.loads(urllib.request.urlopen(q, timeout=180).read())['choices'][0]['message']['content']; v = json.loads(re.sub(r'^\s*```(?:json)?|```\s*$', '', s)); return v[0] if isinstance(v, list) and v else v
                 except urllib.error.HTTPError as e:
                     err = '%s %d %s' % (name[:6], e.code, re.sub(r'(sk-|AIza)\S+', '***', re.sub(r'\s+', ' ', e.read()[:260].decode('utf8', 'replace'))))
-                    if e.code == 429 and 'credit' in err: _dry.add(name); print('out of credit:', name); open('/tmp/dry', 'a').write(name + '\n')
+                    if e.code in (402, 429) and 'credit' in err: _dry.add(name); print('out of credit:', name); open('/tmp/dry', 'a').write(name + '\n')
                     elif e.code in (429, 500, 503): time.sleep(4 * (turn + 1)); continue
                 except (OSError, ValueError, KeyError, IndexError, TypeError) as e: err = type(e).__name__
                 break

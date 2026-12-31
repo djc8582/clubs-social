@@ -27,11 +27,30 @@ def walk(x, texts, urls):
 def gemini(prompt, models=None, wait=240):
     """-> (text, [(url, title)] it really looked at)"""
     key = (os.environ.get('GEMINI_API_KEY') or '').strip(); err = ''
-    if not key: raise NoFinder('there is no GEMINI_API_KEY yet')
-    for m in models or MODELS:
+    for m in (models or MODELS) if key and 'gemini' not in _dry else []:
         q = urllib.request.Request('https://generativelanguage.googleapis.com/v1beta/interactions', json.dumps(dict(model=m, input=prompt, tools=[{'type': 'google_search'}])).encode(), {'x-goog-api-key': key, 'Content-Type': 'application/json'})
         try: r = json.loads(urllib.request.urlopen(q, timeout=wait).read())
-        except urllib.error.HTTPError as e: e_ = 'Gemini %s %d %s' % (m, e.code, e.read()[:500].decode('utf8', 'replace').replace(key, '***').replace('\n', ' ')); print(e_); err += e_; continue
+        except urllib.error.HTTPError as e: e_ = 'Gemini %s %d %s' % (m, e.code, e.read()[:500].decode('utf8', 'replace').replace(key, '***').replace('\n', ' ')); print(e_); err += e_
+            if e.code in (402, 429) and 'credit' in e_: _dry.add('gemini'); open('/tmp/dry', 'a').write('GEMINI_API_KEY\n'); break
+            continue
+        except OSError as e: err = type(e).__name__; continue
+        t, u = [], []; walk(r, t, u); return '\n'.join(t), list(dict.fromkeys(u))
+    return openai(prompt, wait, err)
+
+
+_dry = set()
+
+
+def openai(prompt, wait, err=''):
+    """The same search done by OpenAI, for when Gemini is out of credit or down."""
+    import post
+    key = (os.environ.get('OPENAI_API_KEY') or '').strip()
+    if not key: raise NoFinder(err or 'no key')
+    tool = dict(type='web_search', **({'filters': {'allowed_domains': ['pexels.com']}} if 'pexels.com' in prompt else {}))
+    for m in post.MODELS:
+        q = urllib.request.Request('https://api.openai.com/v1/responses', json.dumps(dict(model=m, input=prompt, tools=[tool], include=['web_search_call.action.sources'], **({} if m.startswith('gpt-4') else {'reasoning': {'effort': 'low'}}))).encode(), {'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
+        try: r = json.loads(urllib.request.urlopen(q, timeout=max(wait, 150)).read()).get('output')
+        except urllib.error.HTTPError as e: err = 'OpenAI %s %d %s' % (m, e.code, re.sub(r'sk-\S+', '***', e.read()[:300].decode('utf8', 'replace').replace(key, '***').replace('\n', ' '))); print(err); continue
         except OSError as e: err = type(e).__name__; continue
         t, u = [], []; walk(r, t, u); return '\n'.join(t), list(dict.fromkeys(u))
     raise NoFinder(err)
