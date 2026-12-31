@@ -81,7 +81,7 @@
   "bucd68ws": "2026-01-01",
   "cjfoenm3": "2026-01-01",
   "wzplwejl": "2026-01-01",
-  "zb3wlm3e": "2026-01-01",
+  "zb3wlm3e": "2027-01-04",
   "0qgluz3d": "2027-01-01",
   "3tt8u2eq": "2027-01-03",
   "4a5iav6d": "2027-01-03",
@@ -1734,6 +1734,20 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-03-pair-0.mp4",
    "caption": "You can only join one of each. Which three?\n\n1. Urban Legends Short Film Series: writers and filmmakers (Online)\n2. Concert photo series: photographers (Online)\n3. Roderick Goes To Work: animators and writers (Online)\n4. Bedroom Concert Series: crew (Online)\n5. Sketch Comedy Short Series: actors and crew (Brooklyn)\n6. Improvised Film Anthology: actors and filmmakers (New York)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
    "status": "new"
+  },
+  {
+   "id": "2027-01-04-chat-1",
+   "account": "nickbenakcasting",
+   "style": "chat",
+   "topic": "chat",
+   "title": "Chat: short improv skits set to music",
+   "ids": [
+    "zb3wlm3e"
+   ],
+   "slot": "2027-01-04T23:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/media/2027-01-04-chat-1.mp4",
+   "caption": "The chat is made up. The project is real.\n\nImprov Comedy Musical: actors and musicians (New York)\n\nSearch the title on Clubs to apply. It’s free.\nMore on @clubs.create\n\n#creatives #collaboration #filmmakers #actors",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -1903,7 +1917,8 @@
   "3938456": "2027-01-03",
   "27028309": "2027-01-03",
   "18652033": "2027-01-03",
-  "6896328": "2027-01-03"
+  "6896328": "2027-01-03",
+  "10063045": "2027-01-04"
  },
  "low": "2026-12-30",
  "fived": {
@@ -1932,7 +1947,8 @@
   "djr3mrdp": "2027-01-03",
   "lsx67bfs": "2027-01-03",
   "tjey68l2": "2027-01-03",
-  "6fsjo9zq": "2027-01-03"
+  "6fsjo9zq": "2027-01-03",
+  "zb3wlm3e": "2027-01-04"
  },
  "labels": [
   "5 offbeat films you can join",
@@ -1947,6 +1963,7 @@
   "A silent film about replacing a local runner"
  ],
  "chatted": [
-  "Mockumentary About Morning Routines"
+  "Mockumentary About Morning Routines",
+  "Improv Comedy Musical"
  ]
 }
