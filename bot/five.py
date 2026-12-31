@@ -37,7 +37,7 @@ def pool(s, day, skip):
         u = s['used'].get(x['id']); f = s.get('fived', {}).get(x['id'])
         if u and abs((day - dt.date.fromisoformat(u)).days) < pick.REST or f and abs((day - dt.date.fromisoformat(f)).days) < 30: continue
         out.append(x)
-    return sorted(out, key=lambda x: (-worth.score(x), x['posted']), reverse=False)[:60]
+    return sorted(out, key=lambda x: -worth.score(x))[:60]
 
 
 def text(x): return re.sub(r'\S+@\S+|https?:\S+|@\w+', '', x['about'])[:700]
