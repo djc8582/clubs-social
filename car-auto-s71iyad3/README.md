@@ -46,8 +46,4 @@ Link in bio to post your first project.
 
 
 
-Photo: Anthony Quintano, CC BY 2.0, via Wikimedia Commons
-
-
-
 [short film, indie film, actors, filmmakers, nashville actors, nashville film, casting call, filmmaking, government dystopia, dystopian fiction, futuristic new york, new york city, dystopia, film collaboration, indie filmmakers, speculative fiction, film production, actors wanted, gen z creatives, find collaborators, clubs app]
