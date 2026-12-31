@@ -1,0 +1,23 @@
+name: photo sheets
+# Finds photos for a new idea and puts them on the `samples` branch to choose from. Nothing here posts.
+on:
+  push:
+    paths: [casting-list/five.request, .github/workflows/sheet.yml]
+permissions:
+  contents: write
+concurrency: sheets
+jobs:
+  sheet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: pip install -q --break-system-packages pillow numpy && python3 -u tools/sheet.py casting-list/five.request /tmp/o
+      - run: |
+          cd /tmp/o && git init -q -b samples && git config user.name clubs-social && git config user.email clubs-social@users.noreply.github.com && git add -A && git commit -qm samples
+          git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY" samples
