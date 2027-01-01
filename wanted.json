@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "id": "ek15bx59",
+   "hook": [
+    "for a family drama",
+    "with body horror"
+   ],
+   "need": "A horror writer",
+   "where": "Brooklyn",
+   "title": "Screenwriting partner",
+   "reward": [
+    "you cut a limb",
+    "to fix the pacing"
+   ]
+  },
+  {
+   "id": "8vjf67ix",
+   "hook": [
+    "for remote table reads",
+    "of new scripts"
+   ],
+   "need": "Actors",
+   "where": "Online",
+   "title": "Screenplay Table Read Series",
+   "reward": [
+    "you stay in character",
+    "while finding unmute"
+   ]
+  },
+  {
+   "id": "0ftwc51x",
+   "hook": [
+    "for a music video",
+    "with supermodel glamour"
+   ],
+   "need": "A stylist",
+   "where": "New York",
+   "title": "NYC Music Video — Crew Wanted",
+   "reward": [
+    "you judge a jacket",
+    "by how it broods"
+   ]
+  },
+  {
+   "id": "nkr9pvdw",
+   "hook": [
+    "for a community",
+    "poetry pamphlet"
+   ],
+   "need": "Poets",
+   "where": "Online",
+   "title": "Creating a poetry pamphlet",
+   "reward": [
+    "a grudge against",
+    "a perfectly good word"
+   ]
+  }
+ ]
+}
