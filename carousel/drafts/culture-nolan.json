@@ -100,5 +100,6 @@
    "file": "fixed-download.jpg"
   }
  ],
- "hold": true
+ "hold": true,
+ "dropped": true
 }

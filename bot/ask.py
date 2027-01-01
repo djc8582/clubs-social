@@ -14,16 +14,16 @@ def bare(s):
         d = json.load(open(f)); q = next((q for q in s['queue'] if q['id'] == 'car-' + d['id']), None)
         if (q and q['status'] not in ('new', 'waiting')) or d.get('dropped') or glob.glob(os.path.join(ROOT, 'data', 'covers', d['id'], 'main.*')): continue
         out.append(d)
-    return out
+    return sorted(out, key=lambda d: (bool(d.get('hold')), d.get('when') or '9'))          # the next to go out first
 
 
 def sunday(s, force=False):
-    t = now(); day = t.date().isoformat()
+    t = now(); day = t.date().isoformat(); force = force or s.get('ask_now')
     if s['paused'] or s.get('asked') == day or not force and (t.weekday() != 6 or not 11 <= t.hour < 21): return
-    ds = bare(s)[:7]; s['asked'] = day; state.save(s, True, 'asked for photos')              # written first, so nobody is asked twice
+    late = (t.date() - dt.timedelta(days=3)).isoformat(); ds = [d for d in bare(s) if s.get('asked_for', {}).get(d['id'], '') <= late][:8]; s['asked'] = day; s['ask_now'] = False; s.setdefault('asked_for', {}).update({d['id']: day for d in ds}); state.save(s, True, 'asked for photos')              # written first, so nobody is asked twice
     if not ds: return
-    tg.call('sendMessage', chat_id=s['chat'], text='cover photos for this week’s culture posts (%d)\n\nreply to each message below with a photo. tall is best, face in the top half, no text on it. send it as a file if you can, Telegram shrinks photos' % len(ds))
-    for d in ds: s.setdefault('asks', {})[str(tg.call('sendMessage', chat_id=s['chat'], text='%s\n\nphoto of: %s' % (d['title'], d.get('photo_of') or 'the person or film in the headline'), link_preview_options={'is_disabled': True})['message_id'])] = d['id']
+    tg.call('sendMessage', chat_id=s['chat'], text='cover photos for the next culture posts (%d). none of them goes out without one\n\nreply to each message below with a photo. tall is best, face in the top half, no text on it. send it as a file if you can, Telegram shrinks photos' % len(ds))
+    for d in ds: s.setdefault('asks', {})[str(tg.call('sendMessage', chat_id=s['chat'], text='%s\n\nphoto of: %s%s' % (d['title'], d.get('photo_of') or 'the person or film in the headline', '' if d.get('hold') or not d.get('when') else '\nposts ' + dt.datetime.fromisoformat(d['when']).strftime('%A, %B %-d')), link_preview_options={'is_disabled': True})['message_id'])] = d['id']
     state.save(s, True, 'asked for photos')
 
 
@@ -55,6 +55,10 @@ def answer(s, m):
     o = os.path.join(ROOT, 'data', 'covers', i); shutil.rmtree(o, True); os.makedirs(o); im.thumbnail((3000, 3000)); im.save(os.path.join(o, 'main.jpg'), quality=94)
     d = json.load(open(path(i))); ready = not any(x.get('ai') for x in d['slides'][1:])
     if d.get('hold') and ready: d['when'] = '%sT%d:00' % (free_day(s, i).isoformat(), HOUR); d.pop('hold'); json.dump(d, open(path(i), 'w'), indent=1, ensure_ascii=False)
+    elif not q:                                                                        # it was only waiting for this photo: its own day, or the next free one when that day has passed or is taken
+        w = dt.datetime.fromisoformat(d['when']).replace(tzinfo=NY) if d.get('when') else now()
+        if w < now() + dt.timedelta(hours=2) or any(k['style'] == 'carousel' and k['status'] in ('new', 'waiting', 'posting', 'posted') and dt.datetime.fromisoformat(k['slot']).astimezone(NY).date() == w.date() for k in s['queue']):
+            d['when'] = '%sT%d:00' % (free_day(s, i).isoformat(), HOUR); json.dump(d, open(path(i), 'w'), indent=1, ensure_ascii=False)
     state.save(s, True, 'cover photo for ' + i); subprocess.run(['gh', 'workflow', 'run', 'drafts.yml', '--ref', 'main'], capture_output=True)
     say('got it, making the cover'); return True
 

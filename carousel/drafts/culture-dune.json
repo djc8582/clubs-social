@@ -16,12 +16,7 @@
    "type": "cover",
    "kicker": "Culture",
    "text": "Denis Villeneuve\nStarted Dune at 13.\nHis Best Friend\nDrew It.",
-   "commons": {
-    "id": "edeb1518",
-    "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L3Vwd2s2MTkxODE3NC13aWtpbWVkaWEtaW1hZ2Uta293ZWJzdXAuanBn.jpg",
-    "page": "https://www.rawpixel.com/image/3285486/free-photo-image-desert-public-domain-desert-travel",
-    "credit": ""
-   }
+   "photo_given": true
   },
   {
    "type": "intro",

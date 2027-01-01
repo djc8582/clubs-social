@@ -14,6 +14,6 @@ Taken from the ones @clubs.create posted by hand. A new one has to sit next to t
 
 **Headline.** Two short sentences. First how small or how stuck they were, then what it turned into. Someone who knows nothing about the story understands it at once. A surprising detail is fine (the shared PlayStation, Nosferatu in high school) when it is really where the thing started and the slides explain it. Never one that has nothing to do with it (the sandwiches).
 
-**Cover.** A real photo of the people the headline is about, faces in the top half. Two people when it is about two. Without one, a strong photo of what the headline is about works too (the desert for Dune, a wolf for Werwulf).
+**Cover.** A real photo of the people the headline is about, faces in the top half. Two people when it is about two. Always asked for in Telegram (`"photo_given": true` on the cover), and no culture post goes out without it. Never a stock photo on the cover, and never a pun on the name (a goose for Geese). Without a photo the day gets a casting call.
 
 **Story.** Friends or strangers who made something together before anybody cared, tied to something in the news now. Not the same movie or person as a post from the last month.
