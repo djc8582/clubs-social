@@ -2039,6 +2039,15 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_K_clerks.mp4",
    "caption": "He worked the register by day and made a movie in the store by night.\n\nTen credit cards, a sold comic book collection, 21 nights and almost no sleep. That’s Clerks.\n\nYou need friends who show up at midnight. Find them on Clubs.\n\n#clerks #kevinsmith #indiefilm #filmmaking #collaboration",
    "status": "new"
+  },
+  {
+   "id": "story-vampire-weekend",
+   "account": "clubs.create",
+   "style": "story",
+   "slot": "2027-01-03T18:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_L_vampire_weekend.mp4",
+   "caption": "Vampire Weekend is named after a movie that never got finished.\n\nA college kid filmed it for two days on summer break and quit. Years later his band needed a name.\n\nWhat’s the thing you never finished? Find your band on Clubs.\n\n#vampireweekend #bandnames #musichistory #indierock #collaboration",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -2054,7 +2063,8 @@
   "story-napoleon",
   "story-guess-the-band-2",
   "story-superbad",
-  "story-clerks"
+  "story-clerks",
+  "story-vampire-weekend"
  ],
  "ai": {
   "2026-12-29": 69
