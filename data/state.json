@@ -2030,6 +2030,15 @@
    "caption": "In 1999, Mary McCormack set her brother Will up with Rashida Jones and told her he was her soulmate. He left her for an ex three weeks later.\n\nThey stayed friends, and it turned out they both wanted to write. They finished their first script in their 30s. This year they wrote The Invite, which got seven Golden Globe nominations.\n\nYour writing partner could be someone you already know. Or someone you haven’t met yet. Comment CREATE and we’ll send you the invite to Clubs.\n\n[the invite, rashida jones, will mccormack, olivia wilde, seth rogen, screenwriting, celeste and jesse forever, golden globes]",
    "slot": "2027-01-17T22:00:00+00:00",
    "status": "new"
+  },
+  {
+   "id": "story-clerks",
+   "account": "clubs.create",
+   "style": "story",
+   "slot": "2027-01-02T18:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_K_clerks.mp4",
+   "caption": "He worked the register by day and made a movie in the store by night.\n\nTen credit cards, a sold comic book collection, 21 nights and almost no sleep. That’s Clerks.\n\nYou need friends who show up at midnight. Find them on Clubs.\n\n#clerks #kevinsmith #indiefilm #filmmaking #collaboration",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -2044,7 +2053,8 @@
   "story-talking-heads",
   "story-napoleon",
   "story-guess-the-band-2",
-  "story-superbad"
+  "story-superbad",
+  "story-clerks"
  ],
  "ai": {
   "2026-12-29": 69

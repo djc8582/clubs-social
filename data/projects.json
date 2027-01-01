@@ -1,6 +1,128 @@
 {
-"read": "2026-12-31T13:24",
+"read": "2027-01-01T22:44",
 "rows": [
+{
+"id": "h78ut39n",
+"title": "Monthly Mix Meetup",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"collaboration",
+"dj",
+"mix",
+"music"
+],
+"posted": "2027-01-01",
+"about": "Crafting a themed DJ mix each month, collaborating with fellow music lovers. Perfect for DJs and audiophiles passionate about creative sets.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/a034ddec-01b8-4241-90b9-b89005583866/62dfeea2-1b99-4b27-a701-2246cff22dbc.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "feavomf9",
+"title": "Mystery Short Film Anthology",
+"place": "Las Vegas",
+"format": "Hybrid",
+"tags": [
+"anthology",
+"filmmaker",
+"mystery",
+"short film",
+"writer"
+],
+"posted": "2027-01-01",
+"about": "Kicking off a series of short films exploring mystery themes. Perfect for filmmakers and writers keen on collaboration.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/fe747f59-11fe-4f8a-82f1-38a81c149a85/bc9ab313-77da-4326-8dbf-e873b2b7b55b.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "3fvo73mq",
+"title": "Musik",
+"place": "Boston, MA",
+"format": "Hybrid",
+"tags": [
+"artist",
+"hip-hop",
+"melodic rap",
+"music",
+"r&b"
+],
+"posted": "2027-01-01",
+"about": "genre-bending artist with 800+ songs in the vault. Blending R&B, hip-hop, melodic rap and nostalgic influences into a sound of his own. Versatile, melody-driven, and constantly evolving. Definitely one to keep an eye on.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/d31d19bc-d0a3-449a-88d0-4057c0d18160/c3f7a203-1f19-438b-8779-f796647e7b20.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "hsgbjmzd",
+"title": "One-Night Script Reading",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"discussion",
+"film",
+"script reading",
+"writing"
+],
+"posted": "2027-01-01",
+"about": "Host an evening to read and discuss a short script with fellow enthusiasts. Perfect for film and writing buffs.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4174fe60-990a-4225-a754-07d98249cf09/9af38e82-5706-4501-b36e-a9c6e662c430.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "ssleayme",
+"title": "Chip boy",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"adventure",
+"animation",
+"character design",
+"storytelling"
+],
+"posted": "2026-12-31",
+"about": "A show about a chip who lost his parents so he goes on adventures to find them meeting weird foods, and creatures along the way.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2e71a9cf-c968-4e94-9907-e831c5249124/5bbaed86-3baf-431b-9d1a-12a5b7f22b4a.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "een9aik7",
+"title": "One-Day Film Scene Workshop",
+"place": "Manila",
+"format": "Hybrid",
+"tags": [
+"actor",
+"creating",
+"film",
+"filmmaker",
+"scene",
+"workshop"
+],
+"posted": "2026-12-31",
+"about": "Join a single day workshop to create a quick film scene. Great for actors and filmmakers wanting a fun challenge!",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/86ebc699-cbb9-4e0b-b30d-f35629436d7c/5a29a0dd-84eb-4801-bfed-32dbdeab7568.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "g0hiupox",
+"title": "Cinematic Dreams Anthology",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"anthology",
+"director",
+"film",
+"short films",
+"writer"
+],
+"posted": "2026-12-31",
+"about": "Crafting a series of short films based on dreams. Each collaborator will direct and write one piece.",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/1c2d2b77-c3e5-4c8e-8ed8-3d5cb6932813/7be29d5f-fff0-4911-af3c-8d5df40f8f7f.jpg?width=1200&resize=contain&quality=75"
+},
+{
+"id": "7kmkp8bs",
+"title": "Pica St",
+"place": "Anywhere",
+"format": "Online",
+"tags": [
+"book"
+],
+"posted": "2026-12-31",
+"about": "Its a book",
+"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/2e625c11-8657-4f05-b861-280842222abb/2f662cf6-6b2b-4360-a522-1f521725811e.jpg?width=1200&resize=contain&quality=75"
+},
 {
 "id": "2f9mclxc",
 "title": "Weekly Film Idea Exchange",
@@ -100,15 +222,9 @@
 "title": "Helena",
 "place": "Anywhere",
 "format": "Online",
-"tags": [
-"direction",
-"editing",
-"screenwriting",
-"shooting",
-"short film"
-],
+"tags": [],
 "posted": "2026-12-30",
-"about": "Crafting a short film with a surreal twist, blending screenwriting and direction. Join me as we script, shoot, and edit a unique vision.",
+"about": "",
 "cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/fabeccf4-7b41-431e-b65e-5b741d356d96/679d47d4-28ed-4ec9-8ca5-6d9fc310f723.jpg?width=1200&resize=contain&quality=75"
 },
 {
@@ -4267,37 +4383,6 @@
 "posted": "2026-10-18",
 "about": "Write articles and make social media content about pop culture news amd economic news for a magazine that combines both. For women in university only!",
 "cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/9fd001d2-e8bd-4056-9c22-559d8cf8c6b6/a28f42f7-5c60-4c41-aaf4-65a72bc997b6.jpg?width=1200&resize=contain&quality=75"
-},
-{
-"id": "u1pdvjsy",
-"title": "Looking for actors in Brooklyn",
-"place": "Brooklyn",
-"format": "In person",
-"tags": [
-"actors",
-"bushwick",
-"reading",
-"screenplay"
-],
-"posted": "2026-10-17",
-"about": "Looking for actors for screenplay reading in bushwick",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/4353482f-5403-44cd-b034-31dcb4d96150/ca89d393-6e75-4abe-8b04-e7fccd9c9fcf.jpg?width=1200&resize=contain&quality=75"
-},
-{
-"id": "jc2mzn5c",
-"title": "Actors for web series I M HERE",
-"place": "Anywhere",
-"format": "Online",
-"tags": [
-"activism",
-"actor",
-"fashion",
-"jazz",
-"web series"
-],
-"posted": "2026-10-17",
-"about": "Njeri – Activist, ambitious, clever.\nIshak Juwara – Gay dreamer, childlike, many hustles.\nFleur Sanogo – Transgender spiritual optimist, jazz lover.\nAlmasi Kwamboka – Fashionista, confident in style, insecure in love.",
-"cover": "https://nqcwbvjwqrgfnjdtyixe.supabase.co/storage/v1/render/image/public/project-images/b01d3c52-a513-46dd-b70d-12f078c49d9e/7861c332-5dee-4fc4-8022-a1513d2f7f3b.jpg?width=1200&resize=contain&quality=75"
 }
 ]
 }

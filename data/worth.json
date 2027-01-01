@@ -114,12 +114,12 @@
 "why": "Writers and improvisers can co-write a short script in one day."
 },
 "1ltn2guk": {
-"h": "24875371d578",
-"kind": "project",
+"h": "3a0947fa5bbd",
+"kind": "unclear",
 "ok": false,
-"room": 7,
-"want": 6,
-"why": "Several filmmaking roles are open, but the surreal premise is unspecified."
+"room": 0,
+"want": 0,
+"why": "A title alone gives no idea or invitation."
 },
 "1nsc5yqk": {
 "h": "cb081266c798",
@@ -260,6 +260,14 @@
 "room": 0,
 "want": 3,
 "why": "Writer seeks portfolio opportunities without naming a project or collaborator."
+},
+"3fvo73mq": {
+"h": "ad6dfbf4290f",
+"kind": "person",
+"ok": false,
+"room": 0,
+"want": 3,
+"why": "Describes a musician’s sound and catalog without inviting collaborators."
 },
 "3gxlkjik": {
 "h": "19495173b333",
@@ -504,6 +512,14 @@
 "room": 0,
 "want": 5,
 "why": "Videographer offers free behind-the-scenes coverage for someone else’s film."
+},
+"7kmkp8bs": {
+"h": "30aa15f934ef",
+"kind": "unclear",
+"ok": false,
+"room": 0,
+"want": 2,
+"why": "Mentions a book without describing it or inviting anyone to contribute."
 },
 "7trc6wia": {
 "h": "a94e5d2d4a86",
@@ -955,6 +971,14 @@
 "want": 8,
 "why": "Eclectic indie band with clear openings across instruments and vocals."
 },
+"een9aik7": {
+"h": "5e45f530a466",
+"kind": "service",
+"ok": false,
+"room": 7,
+"want": 6,
+"why": "A one-day filmmaking workshop invites actors and filmmakers to shoot a scene."
+},
 "ejd5nth7": {
 "h": "2038d708a66b",
 "kind": "project",
@@ -1007,6 +1031,16 @@
 "want": 3,
 "why": "A cinematographer seeks industry contacts, not collaborators for a specific production."
 },
+"feavomf9": {
+"h": "9c59403bfd14",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 9,
+"until": null,
+"want": 7,
+"why": "Writers and filmmakers can contribute to a mystery short film anthology."
+},
 "fg4xkt8r": {
 "h": "9f02587b68ca",
 "kind": "project",
@@ -1044,6 +1078,16 @@
 "room": 9,
 "want": 6,
 "why": "Screenwriters meet to write and share feedback on separate scripts."
+},
+"g0hiupox": {
+"h": "63b47aa3843f",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 10,
+"until": null,
+"want": 8,
+"why": "Each collaborator writes and directs a dream-inspired short for the anthology."
 },
 "g5pimxtv": {
 "h": "848e69d37b81",
@@ -1115,6 +1159,16 @@
 "want": 2,
 "why": "Offers intimacy coordination support rather than inviting collaborators to a production."
 },
+"h78ut39n": {
+"h": "7f73b5816b20",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 9,
+"until": null,
+"want": 7,
+"why": "DJs and music lovers collaborate on a themed mix each month."
+},
 "hcffn307": {
 "h": "d951a5f4c261",
 "kind": "project",
@@ -1130,6 +1184,14 @@
 "room": 8,
 "want": 6,
 "why": "Songwriting workshop welcomes beginners and co-writers."
+},
+"hsgbjmzd": {
+"h": "214958c8ee19",
+"kind": "project",
+"ok": false,
+"room": 7,
+"want": 6,
+"why": "Film and writing enthusiasts are invited to a one-night script reading."
 },
 "hwaprj9y": {
 "h": "b4abc09ea8ba",
@@ -1192,16 +1254,6 @@
 "room": 6,
 "want": 5,
 "why": "Writing and filming are signaled, but the shorts lack specific stories."
-},
-"jc2mzn5c": {
-"h": "016c89395926",
-"kind": "project",
-"ok": true,
-"once": false,
-"room": 7,
-"until": null,
-"want": 7,
-"why": "Four distinct web series roles, though the plot is unspecified."
 },
 "jn070lu1": {
 "h": "df46d3911353",
@@ -1869,6 +1921,16 @@
 "want": 5,
 "why": "Practical effects artist seeks collaborators without naming a specific production."
 },
+"ssleayme": {
+"h": "eeace51aa10d",
+"kind": "project",
+"ok": true,
+"once": false,
+"room": 7,
+"until": null,
+"want": 8,
+"why": "A lost chip’s animated adventure invites character design and storytelling collaborators."
+},
 "stxqhvz0": {
 "h": "9c33de8f55fc",
 "kind": "unclear",
@@ -1966,14 +2028,6 @@
 "until": null,
 "want": 7,
 "why": "Earnest, catchy indie pop gives producers a clear musical direction."
-},
-"u1pdvjsy": {
-"h": "04eca1053805",
-"kind": "project",
-"ok": false,
-"room": 7,
-"want": 5,
-"why": "Bushwick screenplay reading seeks actors but gives no character details."
 },
 "u83xk3up": {
 "h": "ed4348bd01ab",
