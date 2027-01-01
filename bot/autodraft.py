@@ -146,10 +146,11 @@ def written(d):
 
 
 def main():
-    """One casting call and one project post for tomorrow (or for the day given)."""
+    """One casting call for tomorrow (or for the day given), unless that day already has a carousel."""
     s = state.load(); AI['ai'] = dict(s.get('ai', {})); day = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else (dt.datetime.now(NY) + dt.timedelta(days=1)).date()
     got = [dt.datetime.fromisoformat(q['slot']).astimezone(NY).strftime('%H:%M') for q in s['queue'] if q['style'] == 'carousel' and q['status'] != 'dropped' and dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() == day]
     missing = []
+    if got: print('one carousel a day: %s already has its post' % day); return        # casting and culture take turns (Jan 2027). A culture post waiting for that day takes it, a day without one gets a casting call
     for casting in (True,):                                                 # one call a day; 5 PM belongs to the culture post
         name = 'casting call' if casting else 'project post'
         if WHEN[casting] in got: print(name, 'is already there'); continue
