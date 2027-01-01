@@ -1,4 +1,4 @@
-# Robert Eggers’ High School Play Was Nosferatu. Werwulf Just Opened to $20M.
+# Robert Eggers’ High School Play Was Nosferatu. Werwulf Opened to $20M.
 
 ![1](slide_01.jpg)
 
@@ -30,7 +30,7 @@ At 17, Robert Eggers and his friend Ashley Kelly-Tata put on Nosferatu at their 
 
 
 
-Later, a short film introduced him to cinematographer Jarin Blaschke and editor Louise Ford. The Witch took four years to finance, and they waited together. They’ve now made five features with him, and Werwulf just opened to about $20 million.
+Later, a short film introduced him to cinematographer Jarin Blaschke and editor Louise Ford. The Witch took four years to finance, and they waited together. They’ve now made five features with him, and Werwulf opened to about $20 million.
 
 
 
