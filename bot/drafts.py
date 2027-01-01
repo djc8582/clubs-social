@@ -30,10 +30,10 @@ def main():
         if d['id'] in have and d['id'] not in redo and (d['id'] not in soon or os.path.exists(mf) and open(mf).read() == mark): continue      # a queued one is redrawn when its look changes, never within an hour of posting
         day = dt.datetime.fromisoformat(d['when']).date() if d.get('when') else dt.date.today()
         real = os.path.join(ROOT, 'data', 'covers', d['id'][4:] + '.jpg')                     # the real photo of the person or film, when somebody has given one
-        if os.path.exists(real): [d['slides'][0].pop(k, None) for k in ('ai', 'img')]; d['slides'][0]['photo'] = real
+        if os.path.exists(real): [d['slides'][0].pop(k, None) for k in ('ai', 'img', 'pexels', 'commons')]; d['slides'][0]['photo'] = real
         elif os.path.isdir(real[:-4]):                                              # photos put there by a person or by their own finder: the whole photo is the cover
             import collage
-            try: d['slides'][0]['photo'] = collage.make(real[:-4], '/tmp/collage-%s.jpg' % d['id']); [d['slides'][0].pop(k, None) for k in ('ai', 'img')]
+            try: d['slides'][0]['photo'] = collage.make(real[:-4], '/tmp/collage-%s.jpg' % d['id']); [d['slides'][0].pop(k, None) for k in ('ai', 'img', 'pexels', 'commons')]
             except Exception as e: print('SKIPPED', d['id'], 'the cover photos do not work:', e); continue
         try:
             for x in d['slides']:

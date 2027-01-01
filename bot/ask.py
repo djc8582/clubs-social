@@ -28,13 +28,14 @@ def sunday(s, force=False):
 
 
 def free_day(s, mine):
-    """The next day, from tomorrow, with nothing at 5 PM."""
-    full = {dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() for q in s['queue'] if q['style'] == 'carousel' and q['status'] in ('new', 'waiting', 'posted', 'posting') and dt.datetime.fromisoformat(q['slot']).astimezone(NY).hour == HOUR}
-    for f in glob.glob(path('*')):
-        d = json.load(open(f))
-        if d['id'] != mine and not d.get('hold') and d.get('when') and d['when'][11:13] == str(HOUR): full.add(dt.date.fromisoformat(d['when'][:10]))
-    x = now().date() + dt.timedelta(days=1)
-    while x in full: x += dt.timedelta(days=1)
+    """The next day without a carousel and with no culture post the day before or after: one carousel a day, casting and culture in turns."""
+    days = lambda f: {dt.datetime.fromisoformat(q['slot']).astimezone(NY).date() for q in s['queue'] if q['style'] == 'carousel' and q['status'] in ('new', 'waiting', 'posted', 'posting') and q['id'] != 'car-' + mine and f(q)}
+    full, cult = days(lambda q: True), days(lambda q: '-culture-' in q['id'])
+    for f in glob.glob(path('culture-*')):
+        d = json.load(open(f)); q = next((q for q in s['queue'] if q['id'] == 'car-' + d['id']), None)
+        if d['id'] != mine and not d.get('hold') and not d.get('dropped') and not q and d.get('when'): cult.add(dt.date.fromisoformat(d['when'][:10]))
+    one = dt.timedelta(days=1); x = now().date() + one
+    while x in full or x in cult or x - one in cult or x + one in cult: x += one
     return x
 
 
