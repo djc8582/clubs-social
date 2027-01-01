@@ -2105,5 +2105,16 @@
   "Mockumentary About Morning Routines",
   "Improv Comedy Musical"
  ],
- "ask_now": true
+ "ask_now": false,
+ "asked": "2027-01-01",
+ "asked_for": {
+  "culture-dune": "2027-01-01",
+  "culture-eggers": "2027-01-01",
+  "culture-evil-dead": "2027-01-01",
+  "culture-obsession": "2027-01-01",
+  "culture-geese": "2027-01-01",
+  "culture-hail-mary": "2027-01-01",
+  "culture-the-invite": "2027-01-01",
+  "culture-justin-lin": "2027-01-01"
+ }
 }
