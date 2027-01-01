@@ -2048,6 +2048,15 @@
    "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/clubs_L_vampire_weekend.mp4",
    "caption": "Vampire Weekend is named after a movie that never got finished.\n\nA college kid filmed it for two days on summer break and quit. Years later his band needed a name.\n\nWhat’s the thing you never finished? Find your band on Clubs.\n\n#vampireweekend #bandnames #musichistory #indierock #collaboration",
    "status": "new"
+  },
+  {
+   "id": "story-told-owen",
+   "account": "clubs.create",
+   "style": "story",
+   "slot": "2027-01-04T18:00:00+00:00",
+   "url": "https://raw.githubusercontent.com/djc8582/clubs-social/story-videos/told_owen.mp4",
+   "caption": "Owen Wilson and Wes Anderson sat in the same college class all semester and never spoke.\n\nThen they were roommates. Then they wrote Bottle Rocket. That movie got Owen in a room with Ben Stiller, and he blew it.\n\nWho’s the quiet one in your class? Find your people on Clubs.\n\n#owenwilson #wesanderson #benstiller #filmschool #collaboration",
+   "status": "new"
   }
  ],
  "keys_made": "2026-12-28",
@@ -2064,7 +2073,8 @@
   "story-guess-the-band-2",
   "story-superbad",
   "story-clerks",
-  "story-vampire-weekend"
+  "story-vampire-weekend",
+  "story-told-owen"
  ],
  "ai": {
   "2026-12-29": 69
