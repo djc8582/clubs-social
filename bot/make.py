@@ -4,7 +4,7 @@ import datetime as dt, json, os, random, re, subprocess, sys, urllib.request, zo
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 import five, formats, photos, pick, post, state, tg
-STYLES = ['five', 'fake', 'dealer', 'chat', 'list', 'pair']                             # a new style joins the turn by being added here and in main()
+STYLES = ['five', 'fake', 'dealer', 'chat', 'wanted', 'search', 'list', 'pair']                             # a new style joins the turn by being added here and in main()
 NY = zoneinfo.ZoneInfo('America/New_York'); MEDIA = os.path.join(ROOT, 'media'); RAW = 'https://raw.githubusercontent.com/djc8582/clubs-social/'
 SLOTS = {'nickbenakcasting': [(12, 0), (18, 0)], 'clubs.create': [(13, 0), (20, 0)]}
 WORD = ['no', 'one', 'two', 'three', 'four', 'five']

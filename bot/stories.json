@@ -1,52 +1,107 @@
 [
-{
-"id": "story-room-712",
-"file": "clubs_A_room712_claymation.mp4",
-"caption": "One of the biggest labels in hip hop started in an NYU dorm room.\n\nRoom 712, 1984. Rick Rubin had the drum machines. He still needed one other person.\n\nWho’s yours? Find them on Clubs.\n\n#hiphophistory #defjam #nyu #musichistory #collaboration"
-},
-{
-"id": "story-the-building",
-"file": "clubs_B_building_papercut.mp4",
-"caption": "Nobody in this building is famous yet.\n\nEvery one of them found their people early. The top floor’s still empty. Who are you bringing?\n\nFind your people on Clubs.\n\n#indiemusic #filmmakers #collegelife #musichistory #collaboration"
-},
-{
-"id": "story-swiped-up",
-"file": "clubs_C_swipe_ink.mp4",
-"caption": "You would’ve scrolled right past this student film.\n\nOne guy didn’t. Sixteen years later, they both have Oscars.\n\nFind the next one on Clubs.\n\n#ryancoogler #ludwiggoransson #filmmaking #filmscore #collaboration"
-},
-{
-"id": "story-guess-the-band",
-"file": "clubs_D_guess_band_1930s.mp4",
-"caption": "Four students. One dorm. Guess the band.\n\nTell us which clue you got it on.\n\n#guesstheband #musictrivia #musichistory #bandmates #collaboration"
-},
-{
-"id": "story-christmas-tape",
-"file": "clubs_F_christmas_tape_paper.mp4",
-"caption": "South Park started as a Christmas video made for one guy’s friends.\n\nTrey Parker and Matt Stone met in film class. One of them was a math major.\n\nWho did you meet in class? Tag them.\n\nFind your people on Clubs.\n\n#southpark #animation #filmschool #filmmaking #collaboration"
-},
-{
-"id": "story-bad-review",
-"file": "clubs_E_bad_review_popart.mp4",
-"caption": "Daft Punk got their name from a bad review.\n\nBefore that, they were two school friends in a rock band called Darlin’. The guitarist ended up in Phoenix.\n\nWhat’s the worst thing anyone’s said about your music? That might be your band name.\n\nFind your band on Clubs.\n\n#daftpunk #phoenix #musichistory #bandname #collaboration"
-},
-{
-"id": "story-talking-heads",
-"file": "clubs_H_talking_heads.mp4",
-"caption": "This band couldn’t find a bass player. So they made one.\n\nNobody they asked wanted to play bass, so the drummer asked his girlfriend. Five months later they were opening for the Ramones.\n\nWho would you ask? Find your band on Clubs.\n\n#talkingheads #startaband #musichistory #bassplayer #collaboration"
-},
-{
-"id": "story-napoleon",
-"file": "clubs_I_napoleon.mp4",
-"caption": "Napoleon Dynamite started as homework.\n\nA film student needed a lead for his class short, so he asked a guy from his classes. The movie made more than $40 million.\n\nLook around your class. Then find the rest of them on Clubs.\n\n#napoleondynamite #filmschool #filmstudent #indiefilm #collaboration"
-},
-{
-"id": "story-guess-the-band-2",
-"file": "clubs_G_guess_band_silent.mp4",
-"caption": "Guess the band, round 2.\n\nFive kids, one school, and a very patient harmonica player.\n\nTell us which clue you got it on. No spoilers.\n\n#guesstheband #musictrivia #musichistory #bandmates #collaboration"
-},
-{
-"id": "story-superbad",
-"file": "clubs_J_superbad.mp4",
-"caption": "Two 13 year olds started writing this movie.\n\nThey named the main characters after themselves, as a placeholder. They never changed it.\n\nWhat’s the dumb idea you and your friend never finished? Find your people on Clubs.\n\n#superbad #screenwriting #comedywriting #filmmaking #collaboration"
-}
+ {
+  "id": "story-room-712",
+  "file": "clubs_A_room712_claymation.mp4",
+  "caption": "One of the biggest labels in hip hop started in an NYU dorm room.\n\nRoom 712, 1984. Rick Rubin had the drum machines. He still needed one other person.\n\nWho’s yours? Find them on Clubs.\n\n#hiphophistory #defjam #nyu #musichistory #collaboration"
+ },
+ {
+  "id": "story-the-building",
+  "file": "clubs_B_building_papercut.mp4",
+  "caption": "Nobody in this building is famous yet.\n\nEvery one of them found their people early. The top floor’s still empty. Who are you bringing?\n\nFind your people on Clubs.\n\n#indiemusic #filmmakers #collegelife #musichistory #collaboration"
+ },
+ {
+  "id": "story-swiped-up",
+  "file": "clubs_C_swipe_ink.mp4",
+  "caption": "You would’ve scrolled right past this student film.\n\nOne guy didn’t. Sixteen years later, they both have Oscars.\n\nFind the next one on Clubs.\n\n#ryancoogler #ludwiggoransson #filmmaking #filmscore #collaboration"
+ },
+ {
+  "id": "story-guess-the-band",
+  "file": "clubs_D_guess_band_1930s.mp4",
+  "caption": "Four students. One dorm. Guess the band.\n\nTell us which clue you got it on.\n\n#guesstheband #musictrivia #musichistory #bandmates #collaboration"
+ },
+ {
+  "id": "story-christmas-tape",
+  "file": "clubs_F_christmas_tape_paper.mp4",
+  "caption": "South Park started as a Christmas video made for one guy’s friends.\n\nTrey Parker and Matt Stone met in film class. One of them was a math major.\n\nWho did you meet in class? Tag them.\n\nFind your people on Clubs.\n\n#southpark #animation #filmschool #filmmaking #collaboration"
+ },
+ {
+  "id": "story-bad-review",
+  "file": "clubs_E_bad_review_popart.mp4",
+  "caption": "Daft Punk got their name from a bad review.\n\nBefore that, they were two school friends in a rock band called Darlin’. The guitarist ended up in Phoenix.\n\nWhat’s the worst thing anyone’s said about your music? That might be your band name.\n\nFind your band on Clubs.\n\n#daftpunk #phoenix #musichistory #bandname #collaboration"
+ },
+ {
+  "id": "story-talking-heads",
+  "file": "clubs_H_talking_heads.mp4",
+  "caption": "This band couldn’t find a bass player. So they made one.\n\nNobody they asked wanted to play bass, so the drummer asked his girlfriend. Five months later they were opening for the Ramones.\n\nWho would you ask? Find your band on Clubs.\n\n#talkingheads #startaband #musichistory #bassplayer #collaboration"
+ },
+ {
+  "id": "story-napoleon",
+  "file": "clubs_I_napoleon.mp4",
+  "caption": "Napoleon Dynamite started as homework.\n\nA film student needed a lead for his class short, so he asked a guy from his classes. The movie made more than $40 million.\n\nLook around your class. Then find the rest of them on Clubs.\n\n#napoleondynamite #filmschool #filmstudent #indiefilm #collaboration"
+ },
+ {
+  "id": "story-guess-the-band-2",
+  "file": "clubs_G_guess_band_silent.mp4",
+  "caption": "Guess the band, round 2.\n\nFive kids, one school, and a very patient harmonica player.\n\nTell us which clue you got it on. No spoilers.\n\n#guesstheband #musictrivia #musichistory #bandmates #collaboration"
+ },
+ {
+  "id": "story-superbad",
+  "file": "clubs_J_superbad.mp4",
+  "caption": "Two 13 year olds started writing this movie.\n\nThey named the main characters after themselves, as a placeholder. They never changed it.\n\nWhat’s the dumb idea you and your friend never finished? Find your people on Clubs.\n\n#superbad #screenwriting #comedywriting #filmmaking #collaboration"
+ },
+ {
+  "id": "story-clerks",
+  "file": "clubs_K_clerks.mp4",
+  "caption": "He worked the register by day and made a movie in the store by night.\n\nTen credit cards, a sold comic book collection, 21 nights and almost no sleep. That’s Clerks.\n\nYou need friends who show up at midnight. Find them on Clubs.\n\n#clerks #kevinsmith #indiefilm #filmmaking #collaboration"
+ },
+ {
+  "id": "story-vampire-weekend",
+  "file": "clubs_L_vampire_weekend.mp4",
+  "caption": "Vampire Weekend is named after a movie that never got finished.\n\nA college kid filmed it for two days on summer break and quit. Years later his band needed a name.\n\nWhat’s the thing you never finished? Find your band on Clubs.\n\n#vampireweekend #bandnames #musichistory #indierock #collaboration"
+ },
+ {
+  "id": "story-told-owen",
+  "file": "told_owen.mp4",
+  "caption": "Owen Wilson and Wes Anderson sat in the same college class all semester and never spoke.\n\nThen they were roommates. Then they wrote Bottle Rocket. That movie got Owen in a room with Ben Stiller, and he blew it.\n\nWho’s the quiet one in your class? Find your people on Clubs.\n\n#owenwilson #wesanderson #benstiller #filmschool #collaboration"
+ },
+ {
+  "id": "story-told-dune",
+  "file": "told_dune.mp4",
+  "caption": "Denis Villeneuve storyboarded Dune at 13. His best friend did the drawings, because he was the one who could draw.\n\nDecades later he got to make it for real, and the old drawings were still in his dad’s desk.\n\nWho’s the friend who can draw? Find them on Clubs.\n\n#dune #denisvilleneuve #filmmaking #storyboard #collaboration"
+ },
+ {
+  "id": "story-told-fire",
+  "file": "told_fire.mp4",
+  "caption": "Phil Lord and Chris Miller got close in college after Miller set Lord’s girlfriend’s hair on fire.\n\nThen came 40 pitches that never aired, and then Project Hail Mary.\n\nStay friends with the weird one. Or find a new one on Clubs.\n\n#projecthailmary #philandchris #lordandmiller #filmmaking #collaboration"
+ },
+ {
+  "id": "story-told-eggers",
+  "file": "told_eggers.mp4",
+  "caption": "Robert Eggers played the vampire in his own high school Nosferatu. He was 17.\n\nThe people he met on his first shorts are still his crew, five movies later.\n\nYour first crew could be your forever crew. Find them on Clubs.\n\n#roberteggers #nosferatu #thewitch #horror #collaboration"
+ },
+ {
+  "id": "story-told-geese",
+  "file": "told_geese.mp4",
+  "caption": "Geese was supposed to end at graduation.\n\nThey recorded in a basement with sneakers for mic stands, put one song online, and a manager emailed.\n\nNow they’re up for five Grammys. Post the song. Find your band on Clubs.\n\n#geese #geeseband #gettingkilled #grammys #bandmates #collaboration"
+ },
+ {
+  "id": "story-told-evil",
+  "file": "told_evil.mp4",
+  "caption": "Sam Raimi and Bruce Campbell made a $1,600 short just to beg people for money. It became The Evil Dead.\n\nThirteen people, one cabin, no plumbing, and they ran out of furniture to burn.\n\nMake the small one first. Find your crew on Clubs.\n\n#evildead #samraimi #brucecampbell #horror #indiefilm #collaboration"
+ },
+ {
+  "id": "story-told-lin",
+  "file": "told_lin.mp4",
+  "caption": "Justin Lin put Better Luck Tomorrow on 10 credit cards and ran out. So he called MC Hammer, who he’d met once.\n\nHammer wired the money.\n\nMake the weird phone call. Find your people on Clubs.\n\n#justinlin #betterlucktomorrow #mchammer #fastandfurious #indiefilm #collaboration"
+ },
+ {
+  "id": "story-told-roomies",
+  "file": "told_roomies.mp4",
+  "caption": "Curry Barker and Cooper Tomlinson met in the first week of film school and both dropped out.\n\nTheir $800 movie went up on YouTube for free. The next one was Obsession.\n\nPut it online anyway. Find your roommate on Clubs.\n\n#obsession #currybarker #milkandserial #horror #indiefilm #collaboration"
+ },
+ {
+  "id": "story-told-invite",
+  "file": "told_invite.mp4",
+  "caption": "Rashida Jones and Will McCormack dated for three weeks in 1999. They’ve been writing together ever since.\n\nThe Invite is up for seven Golden Globes.\n\nIt doesn’t have to work out the first time. Find your co-writer on Clubs.\n\n#theinvite #rashidajones #screenwriting #cowriters #collaboration"
+ }
 ]
